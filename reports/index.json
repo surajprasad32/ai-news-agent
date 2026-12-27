@@ -1,0 +1,13 @@
+{
+ "reports": [
+  {
+   "id": "2026-12-27_evening",
+   "date": "2026-12-27",
+   "slot": "evening",
+   "generated_at": "2026-12-27T20:51+05:30",
+   "file": "2026-12-27_evening.json",
+   "stories": 15,
+   "top": "Dedicated cryptanalysis safeguards for Gemini"
+  }
+ ]
+}
