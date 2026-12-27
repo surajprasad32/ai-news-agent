@@ -23,6 +23,8 @@ class ModelLimitConfig(BaseModel):
 
 class RoleModelConfig(ModelLimitConfig):
     fallbacks: list[ModelLimitConfig] = Field(default_factory=list)
+    # How long the model may think. Empty means the model's own default, which can take minutes.
+    thinking_level: Literal["", "minimal", "low", "medium", "high"] = ""
 
 
 class ApiConfig(BaseModel):
@@ -30,7 +32,10 @@ class ApiConfig(BaseModel):
     max_retries: int = Field(default=3, ge=0, le=10)
     base_backoff_seconds: float = Field(default=2.0, gt=0)
     max_backoff_seconds: float = Field(default=60.0, gt=0)
-    timeout_seconds: float = Field(default=90.0, gt=0)
+    timeout_seconds: float = Field(default=120.0, gt=0)
+    max_server_retries: int = Field(default=2, ge=0, le=5)
+    server_backoff_seconds: float = Field(default=8.0, gt=0)
+    cooldown_seconds: float = Field(default=600.0, ge=0)
 
 
 class PipelineConfig(BaseModel):
@@ -38,7 +43,8 @@ class PipelineConfig(BaseModel):
     lookback_overlap_hours: int = Field(default=6, ge=0, le=48)
     resume_max_age_hours: float = Field(default=3.0, gt=0)
     seen_retention_days: int = Field(default=30, ge=7)
-    search_delay_seconds: float = Field(default=6.0, ge=0)
+    search_delay_seconds: float = Field(default=10.0, ge=0)
+    second_source_window_hours: int = Field(default=72, ge=6, le=168)
     top_n_stories: int = Field(default=15, ge=1, le=100)
     junk_reject_threshold: float = Field(default=0.90, ge=0.0, le=1.0)
     bypass_source_count: int = Field(default=3, ge=1)
@@ -114,6 +120,8 @@ class SourceConfig(BaseModel):
     primary_domain: str | None = None
     ai_filter_keywords: list[str] = Field(default_factory=list)
     min_points: int | None = None
+    # Read only to find second sources for stories from the other feeds.
+    corroborate_only: bool = False
     max_items: int = Field(default=40, ge=1, le=200)
     notes: str = ""
 

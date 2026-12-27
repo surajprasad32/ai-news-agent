@@ -4,7 +4,7 @@ An AI news digest that checks its facts before you read them. Three times a day 
 
 It runs on free tiers: the Gemini API for the language models and GitHub Actions for the schedule.
 
-> **Status:** early version. The logic is covered by 74 automated tests that use simulated API responses. Treat the first live reports with care, and please open an issue if something looks wrong.
+> **Status:** early version. The logic is covered by 81 automated tests that use simulated API responses. Treat the first live reports with care, and please open an issue if something looks wrong.
 
 ## Why another news bot?
 
@@ -108,9 +108,10 @@ python -m news_agent check             # is the key found, do the models exist, 
 python -m news_agent run --dry-run     # collect and group only, uses no API calls
 python -m news_agent run --limit 3     # small test with 3 stories
 python -m news_agent run               # full run
+python -m news_agent app               # read the reports in your browser
 ```
 
-Reports are saved in `reports/` as Markdown and HTML. A `--limit` run saves a separate `-test` report and does not affect later runs. Stories rejected by the filter are listed in `logs/rejected_*.csv`, so you can check its decisions.
+Reports are saved in `reports/` as Markdown, HTML and JSON. A `--limit` run saves a separate `-test` report and does not affect later runs. Stories rejected by the filter are listed in `logs/rejected_*.csv`, so you can check its decisions.
 
 ## Run it automatically with GitHub Actions
 
@@ -125,6 +126,17 @@ This works while your computer is off.
 After that it runs at about 07:55, 13:55 and 19:55 India time. To change this, edit the `cron` lines in `.github/workflows/news.yml`. They use UTC.
 
 Reports and state are saved to a separate `data` branch. In a public repository, **everyone can read those reports**. Article text is removed from the database before it is saved.
+
+### Read the news on your phone
+
+The `docs/` folder holds a small reader page that installs like an app. It shows the latest reports, all earlier ones, and stories you saved, and it keeps the last reports for offline reading.
+
+1. In your repository open **Settings → Pages**.
+2. Under **Build and deployment** choose **Deploy from a branch**, then branch `main` and folder `/docs`, and save.
+3. After a minute open `https://YOUR-USERNAME.github.io/ai-news-agent/` in Chrome on your phone.
+4. Choose **Install**, or **Add to Home screen** in the Chrome menu.
+
+The page reads the public `data` branch, so it needs no login and no key. New reports can take up to 5 minutes to appear.
 
 ### Or use Windows Task Scheduler
 
@@ -159,7 +171,8 @@ Free-tier limits differ between accounts and change over time. Compare the numbe
 ## Known limits
 
 - Models can still misread an article. A label lowers the risk but is not a guarantee, so open the sources for anything important.
-- Second sources come from the configured feeds and the free [GDELT](https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/) search. If GDELT is unavailable, more stories stay `NOT CONFIRMED YET`.
+- Free Gemini models are sometimes overloaded. The agent then waits, tries another model, and in the worst case labels stories `UNCHECKED`.
+- Second sources come from the feeds in `sources.yaml` first, then from the free [GDELT](https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/) search. If GDELT is unavailable, more stories stay `NOT CONFIRMED YET`.
 - Anthropic, Mistral, DeepSeek and Reuters have no usable public RSS feed, so their news arrives through other sources.
 
 ## Development
@@ -177,7 +190,8 @@ python -m pytest
 | `enricher.py` | Read full articles and find second sources |
 | `summarizer.py` | Summaries and the quote check |
 | `crosscheck.py` | Comparison and trust labels |
-| `reporter.py` | Report, critic and HTML |
+| `reporter.py` | Report, critic, HTML and data for the reader page |
+| `docs/` | Reader page |
 | `rate_limiter.py`, `gemini_client.py` | API limits, retries and fallbacks |
 | `security.py` | Key masking and safe downloads |
 | `pipeline.py`, `db.py` | Order of steps and saved state |

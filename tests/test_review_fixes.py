@@ -224,7 +224,7 @@ def test_b5_search_returns_real_publishers_about_the_same_event(monkeypatch):
     assert not any("news.google.com" in r for r in requests)
 
 
-def test_b5_search_gives_up_after_three_failures(monkeypatch):
+def test_b5_search_gives_up_after_two_failures(monkeypatch):
     monkeypatch.setattr("news_agent.security.validate_public_url", lambda url, resolve_dns=True: url)
     calls = [0]
 
@@ -239,7 +239,7 @@ def test_b5_search_gives_up_after_three_failures(monkeypatch):
     errors: list[str] = []
     with httpx.Client(transport=httpx.MockTransport(handler)) as client:
         enricher.enrich_stories(stories, HttpConfig(user_agent="t"), PipelineConfig(), client=client, errors=errors, sleep_fn=lambda _: None)
-    assert calls[0] == 3 and len(errors) == 1
+    assert calls[0] == 2 and len(errors) == 1
 
 
 # --- C: lost news and broken runs ---
@@ -276,10 +276,12 @@ def test_c2_batches_stay_under_the_token_limit(snippet_len):
         assert RateLimiter.estimate_tokens(text) < cfg.models["filter"].tpm
 
 
-@pytest.mark.parametrize("error", [SimpleNamespace(code=503), SimpleNamespace(code=429)])
-def test_c3_busy_server_is_retried_then_fallback_is_used(error, tmp_path):
+@pytest.mark.parametrize(("code", "tries"), [(503, 3), (504, 2), (429, 4)])
+def test_c3_busy_server_is_retried_then_fallback_is_used(code, tries, tmp_path):
     class Busy(Exception):
-        code = error.code
+        pass
+
+    Busy.code = code
 
     models = {"r": RoleModelConfig(model_id="main", rpm=99, tpm=9999, rpd=99, fallbacks=[ModelLimitConfig(model_id="spare", rpm=99, tpm=9999, rpd=99)])}
     used: list[str] = []
@@ -293,7 +295,9 @@ def test_c3_busy_server_is_retried_then_fallback_is_used(error, tmp_path):
     with StateDB(tmp_path / "d.db") as db:
         limiter = RateLimiter(db=db, models=models, api_config=ApiConfig(max_retries=3), sleep_fn=lambda _: None)
         assert limiter.execute("r", 10, call) == ("ok", "spare", True)
-        assert used == ["main"] * 4 + ["spare"]
+        assert used == ["main"] * tries + ["spare"]
+        # A model that just failed is left alone for a while.
+        assert limiter.execute("r", 10, call)[1] == "spare" and used.count("main") == tries
         with pytest.raises(Busy):
             limiter.execute("r", 10, lambda _m: (_ for _ in ()).throw(Busy("all down")))
 
@@ -415,3 +419,89 @@ def test_c7_limited_run_does_not_hide_news(project):
     assert "Acme opens" in full["md_path"].read_text(encoding="utf-8")
     assert full["md_path"] != test_run["md_path"]
     assert project.since[-1] == NOW + timedelta(minutes=5) - timedelta(hours=24)
+
+
+# --- D: problems found in the first live run ---
+
+
+def test_d1_timeout_of_the_google_sdk_is_retried_and_falls_back(tmp_path):
+    from google.genai import _api_client
+
+    sdk_httpx = getattr(_api_client, "httpx2", None) or _api_client.httpx
+    models = {"r": RoleModelConfig(model_id="slow", rpm=99, tpm=9999, rpd=99, fallbacks=[ModelLimitConfig(model_id="spare", rpm=99, tpm=9999, rpd=99)])}
+
+    def call(model: str) -> str:
+        if model == "slow":
+            raise sdk_httpx.ReadTimeout("The read operation timed out")
+        return "ok"
+
+    with StateDB(tmp_path / "d.db") as db:
+        limiter = RateLimiter(db=db, models=models, api_config=ApiConfig(), sleep_fn=lambda _: None)
+        assert limiter.execute("r", 10, call) == ("ok", "spare", True)
+
+
+def test_d2_every_writing_role_ends_with_a_light_model_and_thinks_briefly():
+    cfg = load_config(ROOT)
+    for role in ("crosscheck", "report", "critic"):
+        assert cfg.models[role].fallbacks[-1].model_id == "gemini-3.5-flash-lite"
+        assert cfg.models[role].thinking_level == "low"
+
+
+def test_d3_second_source_is_found_in_the_downloaded_feeds(monkeypatch):
+    monkeypatch.setattr(enricher, "extract_article_text", lambda *a, **k: ("Body " * 80, False))
+    monkeypatch.setattr(enricher.CorroborationSearch, "find", lambda *a, **k: pytest.fail("no outside search needed"))
+    story = deduplicate_and_cluster([art("Anthropic sued by music publishers over song lyrics", "https://techcrunch.com/a")])[0][0]
+    pool = [
+        art("Anthropic opens an office in Tokyo", "https://cnbc.com/1"),
+        art("Music publishers sue Anthropic over lyrics", "https://techcrunch.com/other"),
+        art("Music publishers sue Anthropic over lyrics in AI training", "https://cnbc.com/2"),
+    ]
+    enricher.enrich_stories([story], HttpConfig(user_agent="t"), PipelineConfig(), client=object(), pool=pool)
+    assert [a.normalized_url for a in story.corroborating_sources] == ["https://cnbc.com/2"]
+    assert story.independent_source_count == 2
+
+
+def test_d4_corroborate_only_feeds_add_no_stories(monkeypatch):
+    from news_agent.collector import collect_from_sources
+    from news_agent.config import SourceConfig
+
+    monkeypatch.setattr("news_agent.security.validate_public_url", lambda url, resolve_dns=True: url)
+    rss = """<rss version="2.0"><channel><item><title>Old bank news</title><link>https://cnbc.com/{0}</link>
+    <pubDate>Fri, 25 Dec 2026 10:00:00 +0000</pubDate></item></channel></rss>"""
+
+    def handler(req: httpx.Request) -> httpx.Response:
+        return httpx.Response(404) if "robots" in str(req.url) else httpx.Response(200, text=rss.format(req.url.path.strip("/")))
+
+    sources = [
+        SourceConfig(name="A", type="news", url="https://a.com/a", ai_filter_keywords=["ai"]),
+        SourceConfig(name="B", type="news", url="https://b.com/b", corroborate_only=True),
+    ]
+    pool: list[m.RawArticle] = []
+    with httpx.Client(transport=httpx.MockTransport(handler)) as client:
+        found, checked, errors = collect_from_sources(
+            sources, HttpConfig(user_agent="t"), since_dt=NOW - timedelta(hours=6), client=client,
+            pool=pool, pool_since=NOW - timedelta(hours=72),
+        )
+    assert (found, checked, errors) == ([], 2, [])
+    assert len(pool) == 2
+
+
+def test_d5_reader_page_data_and_index(project):
+    import json
+
+    project.feed[:] = [art("Acme opens a lab", "https://techcrunch.com/a")]
+    _run(project)
+    project.feed[:] = [art("Robots learn to cook", "https://theverge.com/b")]
+    _run(project, now=NOW + timedelta(hours=14))
+    reports = project.root / "reports"
+    index = json.loads((reports / "index.json").read_text(encoding="utf-8"))["reports"]
+    assert [(e["date"], e["slot"]) for e in index] == [("2026-12-28", "morning"), ("2026-12-27", "evening")]
+    story = json.loads((reports / index[0]["file"]).read_text(encoding="utf-8"))["stories"][0]
+    assert story["headline"] == "Robots learn to cook" and story["top"] == 1
+    assert "FULLTEXTMARKER" not in (reports / index[0]["file"]).read_text(encoding="utf-8")
+
+
+def test_d6_reader_page_never_builds_html_from_news_text():
+    code = (ROOT / "docs/app.js").read_text(encoding="utf-8")
+    assert not re.search(r"innerHTML|outerHTML|insertAdjacentHTML|document\.write|eval\(", code)
+    assert "script-src 'self'" in (ROOT / "docs/index.html").read_text(encoding="utf-8")

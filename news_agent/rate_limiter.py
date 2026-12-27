@@ -11,8 +11,6 @@ from datetime import datetime
 from typing import Any, Callable
 from zoneinfo import ZoneInfo
 
-import httpx
-
 from news_agent.config import ApiConfig, ModelLimitConfig, RoleModelConfig
 from news_agent.db import StateDB
 
@@ -45,6 +43,7 @@ class RateLimiter:
     run_id: str | None = None
     _windows: dict[str, deque[_WindowEntry]] = field(default_factory=dict)
     fallback_notes: list[str] = field(default_factory=list)
+    _down_until: dict[str, float] = field(default_factory=dict)
 
     def current_quota_date(self) -> str:
         """Daily quotas reset at midnight Pacific time."""
@@ -73,6 +72,12 @@ class RateLimiter:
         candidates: list[tuple[ModelLimitConfig, bool]] = [(role_cfg, False)]
         for fb in role_cfg.fallbacks:
             candidates.append((fb, True))
+
+        # Skip models that just failed, unless nothing else is left.
+        now = self.clock()
+        resting = {m for m, until in self._down_until.items() if until > now}
+        if any(c.model_id not in unavailable | resting and self._has_daily_quota(c) for c, _ in candidates):
+            unavailable = unavailable | resting
 
         for cfg, is_fallback in candidates:
             if cfg.model_id not in unavailable and self._has_daily_quota(cfg):
@@ -191,26 +196,32 @@ class RateLimiter:
                         self._mark_daily_exhausted(limit)
                         break  # Try fallback in outer loop
 
-                    if is_rate_limit_error(exc) or is_transient_error(exc):
-                        if attempt >= self.api_config.max_retries:
+                    limited = is_rate_limit_error(exc)
+                    if limited or is_transient_error(exc):
+                        if limited:
+                            allowed, base, reason = self.api_config.max_retries, self.api_config.base_backoff_seconds, "Rate limit"
+                        elif is_timeout_error(exc):
+                            # A call that already used its full time will rarely work the third time.
+                            allowed, base, reason = 1, self.api_config.base_backoff_seconds, "Timeout"
+                        else:
+                            allowed, base, reason = (
+                                self.api_config.max_server_retries,
+                                self.api_config.server_backoff_seconds,
+                                "Server busy",
+                            )
+                        if attempt >= allowed:
                             last_error = exc
                             unavailable.add(limit.model_id)
+                            self._down_until[limit.model_id] = self.clock() + self.api_config.cooldown_seconds
                             break  # Try fallback in outer loop
                         delay = extract_retry_delay_seconds(exc)
                         if delay is None:
-                            delay = min(
-                                self.api_config.max_backoff_seconds,
-                                self.api_config.base_backoff_seconds * (2 ** attempt),
-                            )
+                            delay = base * (2 ** attempt)
                         delay = min(delay, self.api_config.max_backoff_seconds)
                         attempt += 1
                         logger.warning(
                             "%s on model '%s' (retry %d/%d); sleeping %.2fs.",
-                            "Rate limit" if is_rate_limit_error(exc) else "Temporary server error",
-                            limit.model_id,
-                            attempt,
-                            self.api_config.max_retries,
-                            delay,
+                            reason, limit.model_id, attempt, allowed, delay,
                         )
                         self.sleep_fn(delay)
                         continue
@@ -228,12 +239,22 @@ def is_rate_limit_error(exc: Exception) -> bool:
     return "429" in msg or "resource_exhausted" in msg or "rate limit" in msg or "too many requests" in msg
 
 
+def _error_names(exc: Exception) -> set[str]:
+    """Class names, because the Google SDK raises its own copy of the httpx errors (httpx2)."""
+    return {cls.__name__ for cls in type(exc).__mro__}
+
+
+def is_timeout_error(exc: Exception) -> bool:
+    code = getattr(exc, "code", None) or getattr(exc, "status_code", None)
+    return code == 504 or isinstance(exc, TimeoutError) or "TimeoutException" in _error_names(exc)
+
+
 def is_transient_error(exc: Exception) -> bool:
-    """Server overload and network timeouts, which usually pass after a short wait."""
+    """Server overload, timeouts and dropped connections, which usually pass after a short wait."""
     code = getattr(exc, "code", None) or getattr(exc, "status_code", None)
     if code in (500, 502, 503, 504):
         return True
-    return isinstance(exc, (TimeoutError, ConnectionError, httpx.TimeoutException, httpx.TransportError))
+    return is_timeout_error(exc) or isinstance(exc, ConnectionError) or "TransportError" in _error_names(exc)
 
 
 def is_daily_quota_error(exc: Exception) -> bool:

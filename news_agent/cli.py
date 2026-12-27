@@ -3,7 +3,10 @@
 from __future__ import annotations
 
 import argparse
+import functools
+import http.server
 import sys
+import webbrowser
 from datetime import datetime, timedelta, timezone
 
 import httpx
@@ -21,6 +24,7 @@ from news_agent.db import StateDB
 from news_agent.gemini_client import GeminiClient
 from news_agent.pipeline import RunLockError, run_pipeline
 from news_agent.rate_limiter import RateLimiter
+from news_agent.reporter import rebuild_reader_index
 from news_agent.security import configure_logging, mask_secrets, register_secret, safe_fetch
 
 
@@ -57,6 +61,8 @@ def cmd_check() -> int:
                         configured_ids.append(fb.model_id)
                 for mid in dict.fromkeys(configured_ids):
                     exists = mid in available
+                    if not exists and mid == cfg.models["filter"].model_id:
+                        exists = client.decision_model_works()
                     status = "OK" if exists else "NOT FOUND"
                     if not exists:
                         model_ok = False
@@ -79,6 +85,10 @@ def cmd_check() -> int:
     ) as client:
         robots = RobotsCache(cfg.http, client=client)
         for src in sources:
+            if src.corroborate_only and src.enabled:
+                kind_note = " (second sources only)"
+            else:
+                kind_note = ""
             if not src.enabled:
                 print(f"  - [DISABLED] {src.name}: {src.notes or 'no native feed'}")
                 continue
@@ -106,7 +116,7 @@ def cmd_check() -> int:
                     if resp.status_code == 200:
                         parsed = parse_feed_xml(resp.content, src, since_dt=cutoff)
                         feed_ok += 1
-                        print(f"  - [OK] {src.name} (HTTP 200, {len(parsed)} recent items)")
+                        print(f"  - [OK] {src.name} (HTTP 200, {len(parsed)} recent items){kind_note}")
                     else:
                         feed_fail += 1
                         print(f"  - [FAIL] {src.name} (HTTP {resp.status_code})")
@@ -130,7 +140,7 @@ def cmd_run(*, dry_run: bool = False, limit: int | None = None, no_resume: bool 
 
     if dry_run:
         clusters = result["clusters"]
-        print(f"=== DRY RUN COMPLETE (no API calls made) ===")
+        print("=== DRY RUN COMPLETE (no API calls made) ===")
         print(f"Sources checked: {result['sources_checked']}")
         print(f"Raw articles fetched: {result['raw_articles']}")
         print(f"Dropped duplicates/seen: {result['dropped_duplicates_or_seen']}")
@@ -164,10 +174,46 @@ def cmd_run(*, dry_run: bool = False, limit: int | None = None, no_resume: bool 
     return 0
 
 
+def cmd_app(port: int) -> int:
+    """Show the reader page with the reports on this computer. Reachable from this computer only."""
+
+    class Handler(http.server.SimpleHTTPRequestHandler):
+        def translate_path(self, path: str) -> str:
+            name = path.split("?", 1)[0].split("#", 1)[0]
+            if name.startswith("/reports/"):
+                file = name.removeprefix("/reports/")
+                # Only plain report files, never another path in the project.
+                safe = file.endswith(".json") and "/" not in file and "\\" not in file and ".." not in file and "%" not in file
+                return str(PROJECT_ROOT / "reports" / file) if safe else str(PROJECT_ROOT / "docs" / "missing")
+            return super().translate_path(path)
+
+        def end_headers(self) -> None:
+            self.send_header("Cache-Control", "no-store")
+            super().end_headers()
+
+        def log_message(self, *_args: object) -> None:
+            pass
+
+    handler = functools.partial(Handler, directory=str(PROJECT_ROOT / "docs"))
+    with http.server.ThreadingHTTPServer(("127.0.0.1", port), handler) as server:
+        url = f"http://localhost:{port}/"
+        print(f"Reader page: {url}  (press Ctrl+C to stop)")
+        webbrowser.open(url)
+        try:
+            server.serve_forever()
+        except KeyboardInterrupt:
+            print("Stopped.")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="python -m news_agent", description="Fact-checked AI News Agent")
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("check", help="Verify API key presence, available models, and news feeds")
+    app_p = sub.add_parser("app", help="Open the reader page with the reports on this computer")
+    app_p.add_argument("--port", type=int, default=8765)
+    idx = sub.add_parser("build-index", help="List all reports in a folder for the reader page")
+    idx.add_argument("folder", nargs="?", default="reports", help="Path inside this project")
     exp = sub.add_parser("export-state", help="Write a copy of the state database without article text")
     exp.add_argument("target", help="Path inside this project")
     run_p = sub.add_parser("run", help="Run the AI news pipeline")
@@ -182,6 +228,11 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     if args.command == "check":
         return cmd_check()
+    if args.command == "app":
+        return cmd_app(args.port)
+    if args.command == "build-index":
+        print(f"Written: {rebuild_reader_index(resolve_inside_project(args.folder, PROJECT_ROOT)).name}")
+        return 0
     if args.command == "export-state":
         cfg = load_config(PROJECT_ROOT)
         with StateDB(resolve_inside_project(cfg.paths.db_file, PROJECT_ROOT)) as db:

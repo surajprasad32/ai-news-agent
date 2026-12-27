@@ -66,6 +66,15 @@ class GeminiClient:
                 names.add(raw)
         return names
 
+    def decision_model_works(self) -> bool:
+        """Decision models are missing from the model list, so ask one tiny question instead."""
+        answers = self.decide(
+            role="filter",
+            input_text="The sky is blue.",
+            questions={"ok": {"type": "noul", "instructions": "Does the text mention a color?"}},
+        )
+        return "ok" in answers
+
     def decide(
         self,
         *,
@@ -95,7 +104,6 @@ class GeminiClient:
         prompt: str,
         response_model: type[T],
         system_instruction: str = "",
-        temperature: float = 0.0,
     ) -> T:
         """Call generate_content with strict Pydantic JSON schema (NO tools/code execution).
 
@@ -104,6 +112,7 @@ class GeminiClient:
         max_json_retries = self.config.pipeline.max_json_retries
         est_tokens = self.rate_limiter.estimate_tokens(system_instruction + "\n" + prompt) + 500
         last_error: Exception | None = None
+        level = self.config.models[role].thinking_level
 
         for attempt in range(max_json_retries + 1):
             active_prompt = prompt
@@ -119,7 +128,8 @@ class GeminiClient:
                     system_instruction=system_instruction or None,
                     response_mime_type="application/json",
                     response_schema=response_model,
-                    temperature=temperature,
+                    # Temperature is left at its default, as Google advises for Gemini 3 and later.
+                    thinking_config=types.ThinkingConfig(thinking_level=level.upper()) if level else None,
                     # Explicitly no tools, no function calling, no code execution.
                 )
                 return self._client.models.generate_content(

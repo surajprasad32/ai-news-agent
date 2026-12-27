@@ -324,8 +324,13 @@ def collect_from_sources(
     since_dt: datetime | None = None,
     default_min_hn_points: int = 100,
     client: httpx.Client | None = None,
+    pool: list[RawArticle] | None = None,
+    pool_since: datetime | None = None,
 ) -> tuple[list[RawArticle], int, list[str]]:
-    """Collect from all enabled sources. One failing source never stops the run."""
+    """Collect from all enabled sources. One failing source never stops the run.
+
+    `pool` receives older and general news too. It is used only to find second sources.
+    """
     cutoff = since_dt or (datetime.now(timezone.utc) - timedelta(hours=24))
     all_articles: list[RawArticle] = []
     errors: list[str] = []
@@ -371,6 +376,11 @@ def collect_from_sources(
                         msg = f"Source '{source.name}' returned HTTP {resp.status_code}"
                         logger.warning(msg)
                         errors.append(msg)
+                        continue
+                    if pool is not None and source.type in ("news", "official"):
+                        wide = source.model_copy(update={"ai_filter_keywords": [], "max_items": 200})
+                        pool.extend(parse_feed_xml(resp.content, wide, since_dt=pool_since or cutoff))
+                    if source.corroborate_only:
                         continue
                     found = parse_feed_xml(resp.content, source, since_dt=cutoff)
 

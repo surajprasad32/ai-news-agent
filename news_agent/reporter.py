@@ -664,3 +664,91 @@ def write_report_files(
     md_path.write_text(markdown_text, encoding="utf-8")
     html_path.write_text(html_text, encoding="utf-8")
     return md_path, html_path
+
+
+def _https(url: str) -> str:
+    return url if url.startswith(("https://", "http://")) else ""
+
+
+def write_reader_data(
+    reports_dir: Path,
+    base_name: str,
+    report: FinalReportLLM,
+    checked: list[CheckedStory],
+    also_seen: list[StoryCluster],
+    *,
+    date: str,
+    slot: str,
+    generated_at: datetime,
+    sources_checked: int,
+    stories_found: int,
+    errors: list[str],
+) -> Path:
+    """Save the same report as JSON for the reader page. All text is shown there as plain text only."""
+    by_id = {s.story_id: s for s in checked}
+    top = {line: i for i, line in enumerate(report.top_three_one_liners)}
+    stories = []
+    for entry in [*report.main_stories, *report.unconfirmed_or_disputed]:
+        cs = by_id.get(entry.story_id)
+        if cs is None:
+            continue
+        stories.append(
+            {
+                "id": cs.story_id,
+                "headline": entry.headline,
+                "original_headline": cs.original_headline if cs.headline_corrected else "",
+                "status": entry.status,
+                "status_reason": cs.status_reason,
+                "summary": entry.summary,
+                "why": entry.why_it_matters,
+                "unknown": entry.what_is_unknown,
+                "conflict": entry.conflict_details,
+                "differences": [f"{d.field}: {d.details}".strip(": ") for d in cs.differences],
+                "partial": cs.partial_text,
+                "top": top.get(f"[{entry.status}] {entry.headline}", -1) + 1,
+                "quotes": [{"claim": c.claim, "quote": c.supporting_quote[:300]} for c in cs.claims[:5]],
+                "sources": [
+                    {"name": s["source_name"], "url": _https(s["url"])} for s in cs.source_urls if _https(s["url"])
+                ],
+            }
+        )
+    data = {
+        "id": base_name,
+        "date": date,
+        "slot": slot,
+        "generated_at": generated_at.isoformat(timespec="minutes"),
+        "sources_checked": sources_checked,
+        "stories_found": stories_found,
+        "stories": stories,
+        "also": [
+            {"title": s.canonical_title, "source": s.lead_article.source_name, "url": _https(s.lead_article.normalized_url)}
+            for s in also_seen
+        ],
+        # Only a count: error texts are for the log, not for readers.
+        "problems": len(errors),
+    }
+    safe_base = re.sub(r"[^A-Za-z0-9_\-]", "_", base_name)
+    path = reports_dir / f"{safe_base}.json"
+    path.write_text(mask_secrets(json.dumps(data, ensure_ascii=False, indent=1)), encoding="utf-8")
+    return path
+
+
+def rebuild_reader_index(reports_dir: Path, *, keep: int = 400) -> Path:
+    """List all saved reports, newest first, for the reader page."""
+    order = {"morning": 0, "afternoon": 1, "evening": 2}
+    entries = []
+    for file in reports_dir.glob("*.json"):
+        if file.name == "index.json":
+            continue
+        try:
+            data = json.loads(file.read_text(encoding="utf-8"))
+            entries.append(
+                {k: data[k] for k in ("id", "date", "slot", "generated_at")}
+                | {"file": file.name, "stories": len(data["stories"]), "top": next((s["headline"] for s in data["stories"] if s["top"] == 1), "")}
+            )
+        except (OSError, ValueError, KeyError, TypeError) as exc:
+            logger.warning("Skipped unreadable report file %s: %s", file.name, type(exc).__name__)
+    entries.sort(key=lambda e: (e["date"], order.get(e["slot"].split("-")[0], 3), e["generated_at"]), reverse=True)
+    path = reports_dir / "index.json"
+    path.write_text(json.dumps({"reports": entries[:keep]}, ensure_ascii=False, indent=1), encoding="utf-8")
+    return path

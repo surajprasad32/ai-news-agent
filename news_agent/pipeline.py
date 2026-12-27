@@ -25,13 +25,15 @@ from news_agent.dedup import content_hash_for_cluster, deduplicate_and_cluster, 
 from news_agent.enricher import enrich_stories
 from news_agent.filter import run_loose_filter
 from news_agent.gemini_client import GeminiClient
-from news_agent.models import CheckedStory, StoryCluster, StorySummaryResult
+from news_agent.models import CheckedStory, RawArticle, StoryCluster, StorySummaryResult
 from news_agent.ranker import rank_and_select_stories
 from news_agent.rate_limiter import RateLimiter
 from news_agent.reporter import (
     generate_and_critique_report,
+    rebuild_reader_index,
     render_html_report,
     render_markdown_report,
+    write_reader_data,
     write_report_files,
 )
 from news_agent.security import configure_logging, mask_secrets, register_secret
@@ -159,6 +161,7 @@ def run_pipeline(
             raw_count = int(step2_saved["raw_count"])
             dropped_count = int(step2_saved["dropped_count"])
             errors.extend(step2_saved.get("errors", []))
+            pool = [RawArticle.model_validate(a) for a in step2_saved.get("pool", [])]
             logger.info("Loaded Step 2 checkpoint (%d clusters).", len(clusters))
         else:
             last_ok = db.get_last_successful_run_time()
@@ -170,12 +173,15 @@ def run_pipeline(
                 else now_utc - timedelta(hours=cfg.pipeline.initial_lookback_hours)
             )
             logger.info("Collecting news since %s (dry_run=%s)", since_dt.isoformat(), dry_run)
+            pool: list[RawArticle] = []
             articles, sources_checked, collect_errors = collect_from_sources(
                 sources,
                 cfg.http,
                 since_dt=since_dt,
                 default_min_hn_points=cfg.pipeline.min_hn_points,
                 client=http_client,
+                pool=pool,
+                pool_since=now_utc - timedelta(hours=cfg.pipeline.second_source_window_hours),
             )
             errors.extend(collect_errors)
             raw_count = len(articles)
@@ -197,6 +203,7 @@ def run_pipeline(
                         "raw_count": raw_count,
                         "dropped_count": dropped_count,
                         "errors": errors,
+                        "pool": [a.model_dump(mode="json") for a in pool],
                     },
                 )
 
@@ -272,7 +279,7 @@ def run_pipeline(
             top_stories = [StoryCluster.model_validate(c) for c in step5_saved["top_stories"]]
             logger.info("Loaded Step 5 checkpoint (%d enriched stories).", len(top_stories))
         else:
-            enrich_stories(top_stories, cfg.http, cfg.pipeline, client=http_client, errors=errors)
+            enrich_stories(top_stories, cfg.http, cfg.pipeline, client=http_client, errors=errors, pool=pool)
             db.save_checkpoint(
                 run_id,
                 "step5_enriched",
@@ -391,6 +398,20 @@ def run_pipeline(
             second_source_count=second_sources,
         )
         md_path, html_path = write_report_files(reports_dir, report_base, md_text, html_text)
+        write_reader_data(
+            reports_dir,
+            report_base,
+            final_report,
+            checked,
+            also_seen,
+            date=date_str,
+            slot=slot,
+            generated_at=local_now,
+            sources_checked=sources_checked,
+            stories_found=len(clusters),
+            errors=errors,
+        )
+        rebuild_reader_index(reports_dir)
 
         # Remember every story that was shown or rejected, with all of its URLs.
         if not is_test_run:

@@ -105,14 +105,31 @@ class CorroborationSearch:
         self.failures = 0
         self.last_problem = ""
 
+    @staticmethod
+    def find_in_feeds(
+        story: StoryCluster, pool: list[RawArticle], *, max_needed: int, existing_domains: set[str], title_threshold: float
+    ) -> list[RawArticle]:
+        """Other publishers' reports about the same event, from feeds that were already downloaded."""
+        found: list[RawArticle] = []
+        seen_domains = set(existing_domains)
+        for art in pool:
+            if len(found) >= max_needed:
+                break
+            if _domain_key(art) in seen_domains or classify_source(story.lead_article) == "research":
+                continue
+            if titles_same_event(story.canonical_title, art.title, title_threshold=title_threshold):
+                seen_domains.add(_domain_key(art))
+                found.append(art.model_copy(update={"normalized_url": normalize_url(art.url)}))
+        return found
+
     def find(self, story: StoryCluster, *, max_needed: int, existing_domains: set[str]) -> list[RawArticle]:
         query = build_search_query(story.canonical_title)
-        if not query or self.failures >= 3:
+        if not query or self.failures >= 2:
             return []
         url = build_gdelt_search_url(query)
         try:
             if not self.robots.allowed(url):
-                self.failures = 3
+                self.failures = 2
                 self.last_problem = "not allowed by robots.txt"
                 return []
             if self.searches:
@@ -125,7 +142,7 @@ class CorroborationSearch:
         except Exception as exc:
             self.failures += 1
             self.last_problem = f"{type(exc).__name__}: {exc}"[:160]
-            logger.warning("Corroboration search failed (%d/3): %s", self.failures, self.last_problem)
+            logger.warning("Corroboration search failed (%d/2): %s", self.failures, self.last_problem)
             return []
         self.failures = 0
 
@@ -168,6 +185,7 @@ def enrich_stories(
     *,
     client: httpx.Client | None = None,
     errors: list[str] | None = None,
+    pool: list[RawArticle] | None = None,
     sleep_fn: Callable[[float], None] = time.sleep,
 ) -> None:
     """Populate full text for lead + corroborating sources and locate primary sources."""
@@ -228,7 +246,16 @@ def enrich_stories(
             # 3. If the group has too few other sources, search for more.
             needed = pipeline_cfg.max_extra_sources_per_story - len(extra_sources)
             if needed > 0:
-                found = search.find(story, max_needed=needed, existing_domains=existing_domains)
+                found = search.find_in_feeds(
+                    story,
+                    pool or [],
+                    max_needed=needed,
+                    existing_domains=existing_domains,
+                    title_threshold=pipeline_cfg.cluster_title_similarity,
+                )
+                # Ask the slower outside search only when no second source is known yet.
+                if not found and not extra_sources:
+                    found = search.find(story, max_needed=needed, existing_domains=existing_domains)
                 for art in found:
                     extra_text, extra_partial = extract_article_text(
                         art.normalized_url, http_config, client=client

@@ -1,7 +1,8 @@
 # News sources for AI News Agent
 # Valid types: official | research | news | community
 # Valid kinds: rss | arxiv_api | hn_algolia
-# Every enabled URL below was tested against live endpoints during setup, unless its notes say otherwise.
+# Every enabled URL below was tested against live endpoints during setup.
+# The "second sources only" feeds were added later: run `python -m news_agent check` to test them.
 # Sites without an official native RSS feed are marked enabled: false with notes & alternatives.
 
 sources:
@@ -171,7 +172,6 @@ sources:
     url: "https://www.theguardian.com/technology/artificialintelligenceai/rss"
     primary_domain: "theguardian.com"
     enabled: true
-    notes: "Added in review, not tested yet. Run `python -m news_agent check`."
 
   - name: "Wired AI"
     type: news
@@ -179,7 +179,6 @@ sources:
     url: "https://www.wired.com/feed/tag/ai/latest/rss"
     primary_domain: "wired.com"
     enabled: true
-    notes: "Added in review, not tested yet. Run `python -m news_agent check`."
 
   - name: "BBC Technology"
     type: news
@@ -188,7 +187,6 @@ sources:
     primary_domain: "bbc.com"
     ai_filter_keywords: ["ai", "artificial intelligence", "chatbot", "openai", "chatgpt", "anthropic", "claude", "gemini", "deepseek", "nvidia", "deepfake"]
     enabled: true
-    notes: "Added in review, not tested yet. Run `python -m news_agent check`."
 
   - name: "Reuters Technology"
     type: news
@@ -225,6 +223,105 @@ sources:
     max_items: 15
     enabled: false
     notes: "Disabled because news.google.com/robots.txt disallows automated access to /rss/search."
+
+  # ---------------- SECOND SOURCES ONLY ----------------
+  # Read once per run to check whether another publisher reports the same story.
+  # They add no stories of their own. A feed that stops working is skipped.
+  - name: "CNBC Technology"
+    type: news
+    kind: rss
+    url: "https://www.cnbc.com/id/19854910/device/rss/rss.html"
+    primary_domain: "cnbc.com"
+    corroborate_only: true
+    enabled: true
+
+  - name: "New York Times Technology"
+    type: news
+    kind: rss
+    url: "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
+    primary_domain: "nytimes.com"
+    corroborate_only: true
+    enabled: true
+
+  - name: "Bloomberg Technology"
+    type: news
+    kind: rss
+    url: "https://feeds.bloomberg.com/technology/news.rss"
+    primary_domain: "bloomberg.com"
+    corroborate_only: true
+    enabled: true
+
+  - name: "The Register"
+    type: news
+    kind: rss
+    url: "https://www.theregister.com/headlines.atom"
+    primary_domain: "theregister.com"
+    corroborate_only: true
+    enabled: true
+
+  - name: "Engadget"
+    type: news
+    kind: rss
+    url: "https://www.engadget.com/rss.xml"
+    primary_domain: "engadget.com"
+    corroborate_only: true
+    enabled: true
+
+  - name: "The Decoder"
+    type: news
+    kind: rss
+    url: "https://the-decoder.com/feed/"
+    primary_domain: "the-decoder.com"
+    corroborate_only: true
+    enabled: true
+
+  - name: "SiliconANGLE"
+    type: news
+    kind: rss
+    url: "https://siliconangle.com/feed/"
+    primary_domain: "siliconangle.com"
+    corroborate_only: true
+    enabled: true
+
+  - name: "ZDNET"
+    type: news
+    kind: rss
+    url: "https://www.zdnet.com/news/rss.xml"
+    primary_domain: "zdnet.com"
+    corroborate_only: true
+    enabled: true
+
+  - name: "Guardian Technology"
+    type: news
+    kind: rss
+    url: "https://www.theguardian.com/technology/rss"
+    primary_domain: "theguardian.com"
+    corroborate_only: true
+    enabled: true
+
+  - name: "TechCrunch (all)"
+    type: news
+    kind: rss
+    url: "https://techcrunch.com/feed/"
+    primary_domain: "techcrunch.com"
+    corroborate_only: true
+    enabled: true
+
+  - name: "Wired (all)"
+    type: news
+    kind: rss
+    url: "https://www.wired.com/feed/rss"
+    primary_domain: "wired.com"
+    corroborate_only: true
+    enabled: true
+
+  - name: "Economic Times Tech"
+    type: news
+    kind: rss
+    url: "https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms"
+    primary_domain: "economictimes.indiatimes.com"
+    corroborate_only: true
+    enabled: true
 
   # ---------------- COMMUNITY ----------------
   - name: "Hacker News (AI)"

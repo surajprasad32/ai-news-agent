@@ -17,6 +17,7 @@ models:
     rpm: 15
     tpm: 250000
     rpd: 500
+    thinking_level: "low"       # "high" is slower and often times out on the free tier
     fallbacks:
       - model_id: "gemini-3.1-flash-lite"
         rpm: 15
@@ -27,31 +28,49 @@ models:
     rpm: 5
     tpm: 250000
     rpd: 20
+    thinking_level: "low"       # "high" is slower and often times out on the free tier
     fallbacks:
       - model_id: "gemini-3.8-flash"
         rpm: 5
         tpm: 250000
         rpd: 20
+      # Last resort: smaller, but rarely overloaded and with a large daily quota.
+      - model_id: "gemini-3.5-flash-lite"
+        rpm: 15
+        tpm: 250000
+        rpd: 500
   report:
     model_id: "gemini-helium"
     rpm: 5
     tpm: 250000
     rpd: 20
+    thinking_level: "low"       # "high" is slower and often times out on the free tier
     fallbacks:
       - model_id: "gemini-3.8-flash"
         rpm: 5
         tpm: 250000
         rpd: 20
+      # Last resort: smaller, but rarely overloaded and with a large daily quota.
+      - model_id: "gemini-3.5-flash-lite"
+        rpm: 15
+        tpm: 250000
+        rpd: 500
   critic:
     model_id: "gemini-3.8-flash"
     rpm: 5
     tpm: 250000
     rpd: 20
+    thinking_level: "low"       # "high" is slower and often times out on the free tier
     fallbacks:
       - model_id: "gemini-4-hydrogen"
         rpm: 5
         tpm: 250000
         rpd: 20
+      # Last resort: smaller, but rarely overloaded and with a large daily quota.
+      - model_id: "gemini-3.5-flash-lite"
+        rpm: 15
+        tpm: 250000
+        rpd: 500
 
 # Gemini API client settings
 api:
@@ -59,7 +78,10 @@ api:
   max_retries: 3
   base_backoff_seconds: 2.0
   max_backoff_seconds: 60.0
-  timeout_seconds: 90.0
+  timeout_seconds: 120.0
+  max_server_retries: 2         # when Google's servers are overloaded
+  server_backoff_seconds: 8.0
+  cooldown_seconds: 600         # do not ask an unresponsive model again for 10 minutes
 
 # Pipeline settings
 pipeline:
@@ -67,7 +89,8 @@ pipeline:
   lookback_overlap_hours: 6       # look back a little extra, because feeds publish late
   resume_max_age_hours: 3         # older unfinished runs are never resumed
   seen_retention_days: 30
-  search_delay_seconds: 6         # pause between GDELT searches (their limit is 1 per 5 s)
+  search_delay_seconds: 10        # pause between GDELT searches
+  second_source_window_hours: 72  # how far back to look in the feeds for a second source
   top_n_stories: 15
   junk_reject_threshold: 0.90
   bypass_source_count: 3
