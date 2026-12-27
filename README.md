@@ -181,3 +181,7 @@ python -m pytest
 | `rate_limiter.py`, `gemini_client.py` | API limits, retries and fallbacks |
 | `security.py` | Key masking and safe downloads |
 | `pipeline.py`, `db.py` | Order of steps and saved state |
+
+## License
+
+[MIT](LICENSE). You may use, change and share this code. Please keep the copyright notice.
