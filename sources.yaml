@@ -2,7 +2,7 @@
 # Valid types: official | research | news | community
 # Valid kinds: rss | arxiv_api | hn_algolia
 # Every enabled URL below was tested against live endpoints during setup.
-# The "second sources only" feeds were added later: run `python -m news_agent check` to test them.
+# Run `python -m news_agent check` to test them again.
 # Sites without an official native RSS feed are marked enabled: false with notes & alternatives.
 
 sources:
@@ -248,14 +248,6 @@ sources:
     kind: rss
     url: "https://feeds.bloomberg.com/technology/news.rss"
     primary_domain: "bloomberg.com"
-    corroborate_only: true
-    enabled: true
-
-  - name: "The Register"
-    type: news
-    kind: rss
-    url: "https://www.theregister.com/headlines.atom"
-    primary_domain: "theregister.com"
     corroborate_only: true
     enabled: true
 

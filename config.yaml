@@ -95,7 +95,7 @@ pipeline:
   junk_reject_threshold: 0.90
   bypass_source_count: 3
   filter_batch_target_tokens: 30000   # stories plus their questions
-  crosscheck_batch_size: 3
+  crosscheck_batch_size: 5      # stories per call: 3 calls for 15 stories, to save the daily quota of 20
   max_extra_sources_per_story: 3
   min_hn_points: 100
   dedup_title_similarity: 0.62
