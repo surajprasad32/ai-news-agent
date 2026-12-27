@@ -1,0 +1,143 @@
+# AI News Agent configuration
+# Edit model IDs or limits on one line without changing Python code.
+
+report_language: "English"
+timezone: "Asia/Kolkata"
+quota_reset_timezone: "America/Los_Angeles"
+
+models:
+  filter:
+    model_id: "gemini-decision-2"
+    rpm: 200
+    tpm: 50000
+    rpd: 10000
+    fallbacks: []
+  summary:
+    model_id: "gemini-3.5-flash-lite"
+    rpm: 15
+    tpm: 250000
+    rpd: 500
+    fallbacks:
+      - model_id: "gemini-3.1-flash-lite"
+        rpm: 15
+        tpm: 250000
+        rpd: 500
+  crosscheck:
+    model_id: "gemini-4-hydrogen"
+    rpm: 5
+    tpm: 250000
+    rpd: 20
+    fallbacks:
+      - model_id: "gemini-3.8-flash"
+        rpm: 5
+        tpm: 250000
+        rpd: 20
+  report:
+    model_id: "gemini-helium"
+    rpm: 5
+    tpm: 250000
+    rpd: 20
+    fallbacks:
+      - model_id: "gemini-3.8-flash"
+        rpm: 5
+        tpm: 250000
+        rpd: 20
+  critic:
+    model_id: "gemini-3.8-flash"
+    rpm: 5
+    tpm: 250000
+    rpd: 20
+    fallbacks:
+      - model_id: "gemini-4-hydrogen"
+        rpm: 5
+        tpm: 250000
+        rpd: 20
+
+# Gemini API client settings
+api:
+  decisions_api_version: "v1beta"
+  max_retries: 3
+  base_backoff_seconds: 2.0
+  max_backoff_seconds: 60.0
+  timeout_seconds: 90.0
+
+# Pipeline settings
+pipeline:
+  initial_lookback_hours: 24
+  lookback_overlap_hours: 6       # look back a little extra, because feeds publish late
+  resume_max_age_hours: 3         # older unfinished runs are never resumed
+  seen_retention_days: 30
+  search_delay_seconds: 6         # pause between GDELT searches (their limit is 1 per 5 s)
+  top_n_stories: 15
+  junk_reject_threshold: 0.90
+  bypass_source_count: 3
+  filter_batch_target_tokens: 30000   # stories plus their questions
+  crosscheck_batch_size: 3
+  max_extra_sources_per_story: 3
+  min_hn_points: 100
+  dedup_title_similarity: 0.62
+  cluster_title_similarity: 0.42
+  reprint_similarity_threshold: 0.85
+  max_article_chars_for_llm: 12000
+  max_source_chars_for_crosscheck: 6000
+  max_json_retries: 1
+
+# CONFIRMED needs at least one source that is a feed in sources.yaml or one of these sites.
+# This stops two copy-paste websites from "confirming" each other.
+trusted_domains:
+  - apnews.com
+  - arstechnica.com
+  - axios.com
+  - bbc.co.uk
+  - bbc.com
+  - bloomberg.com
+  - cnbc.com
+  - economist.com
+  - ft.com
+  - nature.com
+  - nytimes.com
+  - reuters.com
+  - science.org
+  - technologyreview.com
+  - techcrunch.com
+  - theguardian.com
+  - theinformation.com
+  - theverge.com
+  - venturebeat.com
+  - washingtonpost.com
+  - wired.com
+  - wsj.com
+
+# Step 4 ranking weights (must be non-negative floats)
+ranking_weights:
+  importance: 4.0
+  independent_sources: 2.5
+  source_type:
+    official: 3.0
+    research: 2.2
+    news: 1.8
+    community: 1.0
+  freshness: 1.5
+  clickbait_penalty: 0.0
+
+# HTTP fetching safety limits
+http:
+  user_agent: "ai-news-agent/0.1 (+https://github.com/surajprasad32/ai-news-agent; personal fact-checked digest)"
+  timeout_seconds: 15.0
+  max_download_bytes: 5242880   # 5 MB
+  max_redirects: 5
+  respect_robots_txt: true
+
+# Run schedule labels (IST hours)
+schedule:
+  morning_end_hour: 12
+  afternoon_end_hour: 18
+
+# Paths (always resolved strictly inside the project root)
+paths:
+  db_file: "news_agent.db"
+  logs_dir: "logs"
+  reports_dir: "reports"
+  lock_file: ".run.lock"
+  max_log_bytes: 5242880
+  log_backup_count: 5

@@ -1,0 +1,32 @@
+title = "ai-news-agent gitleaks config"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "google-ai-studio-api-key"
+description = "Google AI Studio / Gemini API Key"
+regex = '''AIza[0-9A-Za-z\-_]{35}'''
+tags = ["key", "gemini", "google"]
+
+[[rules]]
+id = "gemini-env-assignment"
+description = "Non-placeholder GEMINI_API_KEY assignment"
+regex = '''GEMINI_API_KEY\s*=\s*[A-Za-z0-9._\-]{16,}'''
+tags = ["key", "gemini", "env"]
+
+[[rules]]
+id = "google-ai-studio-auth-key"
+description = "Google AI Studio auth key (newer AQ. format)"
+regex = '''\bAQ\.[A-Za-z0-9_\-]{20,}'''
+tags = ["key", "gemini", "google"]
+
+[allowlist]
+description = "Allow placeholder example file and test fixtures"
+paths = [
+  '''^\.env\.example$''',
+]
+regexes = [
+  '''PASTE_YOUR_KEY_HERE''',
+  '''FAKE_TEST_KEY_[A-Za-z0-9_]+''',
+]

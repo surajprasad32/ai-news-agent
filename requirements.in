@@ -1,0 +1,8 @@
+google-genai
+pydantic
+python-dotenv
+PyYAML
+httpx
+defusedxml
+trafilatura
+tzdata

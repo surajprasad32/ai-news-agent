@@ -1,0 +1,238 @@
+# News sources for AI News Agent
+# Valid types: official | research | news | community
+# Valid kinds: rss | arxiv_api | hn_algolia
+# Every enabled URL below was tested against live endpoints during setup, unless its notes say otherwise.
+# Sites without an official native RSS feed are marked enabled: false with notes & alternatives.
+
+sources:
+  # ---------------- OFFICIAL ----------------
+  - name: "OpenAI News"
+    type: official
+    kind: rss
+    url: "https://openai.com/news/rss.xml"
+    primary_domain: "openai.com"
+    enabled: true
+
+  - name: "Google DeepMind Blog"
+    type: official
+    kind: rss
+    url: "https://deepmind.google/blog/rss.xml"
+    primary_domain: "deepmind.google"
+    enabled: true
+
+  - name: "Google AI Blog"
+    type: official
+    kind: rss
+    url: "https://blog.google/technology/ai/rss/"
+    primary_domain: "blog.google"
+    enabled: true
+
+  - name: "NVIDIA Blog"
+    type: official
+    kind: rss
+    url: "https://blogs.nvidia.com/feed/"
+    primary_domain: "blogs.nvidia.com"
+    ai_filter_keywords: ["ai", "gpu", "llm", "model", "neural", "inference", "blackwell", "cuda", "nemotron", "robot", "agent"]
+    enabled: true
+
+  - name: "NVIDIA Newsroom"
+    type: official
+    kind: rss
+    url: "https://nvidianews.nvidia.com/rss.xml"
+    primary_domain: "nvidianews.nvidia.com"
+    ai_filter_keywords: ["ai", "gpu", "model", "inference", "blackwell", "data center", "agent", "robotics"]
+    enabled: true
+
+  - name: "Microsoft AI & Cloud Blog"
+    type: official
+    kind: rss
+    url: "https://www.microsoft.com/en-us/microsoft-cloud/blog/feed/"
+    primary_domain: "microsoft.com"
+    ai_filter_keywords: ["ai", "copilot", "azure ai", "openai", "phi", "model", "agent", "llm"]
+    enabled: true
+
+  - name: "Meta Engineering (AI/ML)"
+    type: official
+    kind: rss
+    url: "https://engineering.fb.com/feed/"
+    primary_domain: "engineering.fb.com"
+    ai_filter_keywords: ["ai", "llm", "llama", "model", "inference", "training", "gpu", "pytorch", "neural", "ml"]
+    enabled: true
+    notes: "ai.meta.com has no official native RSS feed; Meta Engineering & Meta Research cover technical AI posts."
+
+  - name: "Hugging Face Blog"
+    type: official
+    kind: rss
+    url: "https://huggingface.co/blog/feed.xml"
+    primary_domain: "huggingface.co"
+    enabled: true
+
+  # Sites without a verified official native RSS feed (alternatives documented below):
+  - name: "Anthropic News"
+    type: official
+    kind: rss
+    url: "https://www.anthropic.com/news"
+    primary_domain: "anthropic.com"
+    enabled: false
+    notes: "No official native RSS feed found. Alternative: monitor via Google News RSS query `site:anthropic.com/news`."
+
+  - name: "Mistral AI News"
+    type: official
+    kind: rss
+    url: "https://mistral.ai/news"
+    primary_domain: "mistral.ai"
+    enabled: false
+    notes: "No official native RSS feed found. Alternative: monitor via Google News RSS query `site:mistral.ai/news`."
+
+  - name: "DeepSeek News"
+    type: official
+    kind: rss
+    url: "https://www.deepseek.com"
+    primary_domain: "deepseek.com"
+    enabled: false
+    notes: "No official native RSS feed found. Alternative: monitor via GitHub releases or Google News RSS query `\"DeepSeek\"`."
+
+  - name: "Qwen Blog"
+    type: official
+    kind: rss
+    url: "https://qwenlm.github.io/blog/index.xml"
+    primary_domain: "qwenlm.github.io"
+    enabled: true
+    notes: "Qwen official GitHub Pages blog feed (tested during setup)."
+
+  # ---------------- RESEARCH ----------------
+  - name: "arXiv cs.AI"
+    type: research
+    kind: rss
+    url: "https://rss.arxiv.org/rss/cs.AI"
+    primary_domain: "arxiv.org"
+    max_items: 25
+    enabled: true
+    notes: "Official arXiv RSS feed (allowed by robots.txt; export.arxiv.org API is blocked by robots.txt for generic bots)."
+
+  - name: "arXiv cs.CL"
+    type: research
+    kind: rss
+    url: "https://rss.arxiv.org/rss/cs.CL"
+    primary_domain: "arxiv.org"
+    max_items: 25
+    enabled: true
+
+  - name: "arXiv cs.LG"
+    type: research
+    kind: rss
+    url: "https://rss.arxiv.org/rss/cs.LG"
+    primary_domain: "arxiv.org"
+    max_items: 25
+    enabled: true
+
+  # ---------------- NEWS ----------------
+  - name: "TechCrunch AI"
+    type: news
+    kind: rss
+    url: "https://techcrunch.com/category/artificial-intelligence/feed/"
+    primary_domain: "techcrunch.com"
+    enabled: true
+
+  - name: "The Verge AI"
+    type: news
+    kind: rss
+    url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+    primary_domain: "theverge.com"
+    enabled: true
+
+  - name: "Ars Technica"
+    type: news
+    kind: rss
+    url: "https://feeds.arstechnica.com/arstechnica/index"
+    primary_domain: "arstechnica.com"
+    ai_filter_keywords: ["ai", "artificial intelligence", "llm", "openai", "anthropic", "google", "gemini", "chatgpt", "claude", "meta", "nvidia", "model", "machine learning"]
+    enabled: true
+
+  - name: "MIT Technology Review AI"
+    type: news
+    kind: rss
+    url: "https://www.technologyreview.com/topic/artificial-intelligence/feed/"
+    primary_domain: "technologyreview.com"
+    enabled: true
+
+  - name: "VentureBeat AI"
+    type: news
+    kind: rss
+    url: "https://feeds.feedburner.com/venturebeat/SZYF"
+    primary_domain: "venturebeat.com"
+    ai_filter_keywords: ["ai", "artificial intelligence", "llm", "openai", "anthropic", "google", "gemini", "chatgpt", "claude", "meta", "nvidia", "model", "agent", "machine learning"]
+    enabled: true
+    notes: "Official FeedBurner mirror (venturebeat.com/category/ai/feed/ returned HTTP 429 during testing)."
+
+  - name: "The Guardian AI"
+    type: news
+    kind: rss
+    url: "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+    primary_domain: "theguardian.com"
+    enabled: true
+    notes: "Added in review, not tested yet. Run `python -m news_agent check`."
+
+  - name: "Wired AI"
+    type: news
+    kind: rss
+    url: "https://www.wired.com/feed/tag/ai/latest/rss"
+    primary_domain: "wired.com"
+    enabled: true
+    notes: "Added in review, not tested yet. Run `python -m news_agent check`."
+
+  - name: "BBC Technology"
+    type: news
+    kind: rss
+    url: "https://feeds.bbci.co.uk/news/technology/rss.xml"
+    primary_domain: "bbc.com"
+    ai_filter_keywords: ["ai", "artificial intelligence", "chatbot", "openai", "chatgpt", "anthropic", "claude", "gemini", "deepseek", "nvidia", "deepfake"]
+    enabled: true
+    notes: "Added in review, not tested yet. Run `python -m news_agent check`."
+
+  - name: "Reuters Technology"
+    type: news
+    kind: rss
+    url: "https://www.reuters.com/technology/"
+    primary_domain: "reuters.com"
+    enabled: false
+    notes: "Reuters retired its public native RSS feeds. Note: news.google.com/rss/search disallows bots in robots.txt."
+
+  # Google News RSS alternatives are disabled by default because news.google.com/robots.txt disallows /rss/search.
+  - name: "Google News — Anthropic"
+    type: news
+    kind: rss
+    url: "https://news.google.com/rss/search?q=site:anthropic.com/news&hl=en-US&gl=US&ceid=US:en"
+    primary_domain: "anthropic.com"
+    max_items: 15
+    enabled: false
+    notes: "Disabled because news.google.com/robots.txt disallows automated access to /rss/search."
+
+  - name: "Google News — Mistral AI"
+    type: news
+    kind: rss
+    url: "https://news.google.com/rss/search?q=site:mistral.ai/news&hl=en-US&gl=US&ceid=US:en"
+    primary_domain: "mistral.ai"
+    max_items: 15
+    enabled: false
+    notes: "Disabled because news.google.com/robots.txt disallows automated access to /rss/search."
+
+  - name: "Google News — Reuters Tech AI"
+    type: news
+    kind: rss
+    url: "https://news.google.com/rss/search?q=site:reuters.com/technology+AI&hl=en-US&gl=US&ceid=US:en"
+    primary_domain: "reuters.com"
+    max_items: 15
+    enabled: false
+    notes: "Disabled because news.google.com/robots.txt disallows automated access to /rss/search."
+
+  # ---------------- COMMUNITY ----------------
+  - name: "Hacker News (AI)"
+    type: community
+    kind: hn_algolia
+    url: "https://hn.algolia.com/api/v1/search_by_date"
+    primary_domain: "news.ycombinator.com"
+    min_points: 100
+    ai_filter_keywords: ["ai", "llm", "gpt", "claude", "gemini", "openai", "anthropic", "deepmind", "llama", "mistral", "deepseek", "qwen", "hugging face", "nvidia", "transformer", "diffusion", "model", "machine learning", "neural"]
+    max_items: 50
+    enabled: true
