@@ -1,15 +1,7 @@
 name: AI News Agent
 
 on:
-  schedule:
-    # India Standard Time (IST) is UTC+05:30.
-    # Minutes are offset slightly before the target hour to avoid GitHub cron queues.
-    # 07:55 IST (target: 08:00 IST morning run)
-    - cron: "25 2 * * *"
-    # 13:55 IST (target: 14:00 IST afternoon run)
-    - cron: "25 8 * * *"
-    # 19:55 IST (target: 20:00 IST evening run)
-    - cron: "25 14 * * *"
+  # Started three times a day by timer.yml, which copes with GitHub starting schedules late.
   workflow_dispatch:
   push:
     branches: ["main"]

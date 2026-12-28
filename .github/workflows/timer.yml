@@ -1,0 +1,30 @@
+name: Timer
+
+# One line per report would be enough if GitHub kept to the schedule, but it often starts hours
+# late. So this asks every 20 minutes, and start_if_due.sh makes sure each report is made once.
+on:
+  schedule:
+    - cron: "3,23,43 0-17 * * *" # 5:33 am to 11:13 pm in India
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: timer
+
+jobs:
+  start-if-due:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - run: .github/scripts/start_if_due.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TZ: Asia/Kolkata
+          WORKFLOW: news.yml
+          SLOTS: "0730-1150 1330-1750 1930-2350"
