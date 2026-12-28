@@ -1,0 +1,542 @@
+{
+ "id": "2026-12-28_morning",
+ "date": "2026-12-28",
+ "slot": "morning",
+ "generated_at": "2026-12-28T09:52+05:30",
+ "sources_checked": 32,
+ "stories_found": 18,
+ "stories": [
+  {
+   "id": "8437ca8bcbda",
+   "headline": "Trump says he will not veto bill to toughen controls on AI chip exports",
+   "original_headline": "",
+   "status": "CONFIRMED",
+   "status_reason": "At least 2 independent sources support the same key claim.",
+   "summary": "Donald Trump announced he will not sign the Export Controls Modernization Act of 2026, allowing it to become law without his signature. The legislation targeting AI chip exports passed the House of Representatives with a 331-0 vote and unanimously in the Senate. China's commerce ministry condemned the legislation and threatened to take countermeasures. The European Union expressed regret regarding the passage of the bill.",
+   "why": "The legislation impacts US relations with China and international trade, prompting threats of countermeasures from China and criticism from the European Union.",
+   "unknown": "The text does not specify the exact timeline for when the bill will officially take effect or the precise nature of the countermeasures China plans to implement.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 1,
+   "quotes": [
+    {
+     "claim": "Donald Trump stated he will not sign the Export Controls Modernization Act of 2026 and will allow it to become law without his signature.",
+     "quote": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China"
+    },
+    {
+     "claim": "The legislation was approved unanimously by the Senate and by a 331-0 vote in the House of Representatives.",
+     "quote": "were approved by the House of Representatives in a 331-0 vote last week. It also passed the Senate unanimously."
+    },
+    {
+     "claim": "China's commerce ministry criticized the US law and threatened retaliatory countermeasures.",
+     "quote": "If the United States insists on going its own way, China will resolutely take countermeasures to safeguard its national sovereignty, security and development interests"
+    },
+    {
+     "claim": "The European Union expressed regret over the bill, stating that extraterritorial export control measures run counter to ensuring economic security.",
+     "quote": "The European Union said it “regrets” the passage of the bill, saying that while it “shares the policy goals of ensuring economic security and preventing technological leakage”, the “extraterritorial export control measures run counter to this principle and cannot be considered an appropriate approac"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation"
+    },
+    {
+     "name": "CNBC Technology",
+     "url": "https://cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+    }
+   ]
+  },
+  {
+   "id": "7f5263816587",
+   "headline": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "original_headline": "",
+   "status": "CONFIRMED",
+   "status_reason": "At least 2 independent sources support the same key claim.",
+   "summary": "A message sent for President Donald Trump warned congressional Republicans that new chip export controls could lead to World War III. Trump stated on Thursday that he would sign the bill after reading it that evening. China stated it would respond with resolute countermeasures following Trump's statement. The House and Senate recently passed the new export controls with unanimous votes.",
+   "why": "Trump warned that an attack on Taiwan is now inevitable due to the chip export controls.",
+   "unknown": "It is unknown what specific provisions are contained within the chip export bill beyond the general export controls, and what specific details comprise the Nvidia Jensen Huang scandal mentioned in the text.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 2,
+   "quotes": [
+    {
+     "claim": "A message sent on behalf of President Donald Trump warned congressional Republicans that new chip export controls could lead to World War III.",
+     "quote": "A message sent on behalf of President Donald Trump warned congressional Republicans that new chip export controls “could end up, literally, in World War III,” according to Axios."
+    },
+    {
+     "claim": "Trump stated on Thursday that he would sign the bill after reading it that evening.",
+     "quote": "Trump’s statement Thursday that he would sign the bill after reading it that evening."
+    },
+    {
+     "claim": "China stated it would respond with resolute countermeasures following Trump's statement.",
+     "quote": "Following Trump’s statement, China said it would respond with “resolute countermeasures.”"
+    },
+    {
+     "claim": "Trump warned that an attack on Taiwan is now inevitable.",
+     "quote": "Now that attack is inevitable!"
+    },
+    {
+     "claim": "The House and Senate recently passed the new export controls with unanimous votes.",
+     "quote": "the House and Senate recently passed the new export controls; both votes were unanimous."
+    }
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable"
+    },
+    {
+     "name": "CNBC Technology",
+     "url": "https://cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+    },
+    {
+     "name": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/27/trump-flip-flops-on-chip-export-bill-says-he-wont-sign-it-after-all-but-will-allow-it-to-become-law"
+    }
+   ]
+  },
+  {
+   "id": "20ffc8394e14",
+   "headline": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Google announced steps to prevent its latest Gemini AI models from being used to break widely used cryptographic schemes. Major tech companies, including Google and OpenAI, issued a joint statement indicating they are working to accelerate the transition to post-quantum cryptography. Google is updating its latest Gemini models, specifically starting with Carbon and Neon, to prevent them from negatively impacting cryptography. Google stated that these new restrictions will affect a limited number of specific requests while allowing users to secure software with cryptographic libraries.",
+   "why": "These updates aim to prevent advanced AI models from weakening digital encryption and online cryptography while maintaining defensive security capabilities.",
+   "unknown": "The text does not specify the exact technical details of how the new Gemini models' guardrails were implemented, nor does it detail the specific research findings by Anthropic and OpenAI that initially discovered weaknesses in internet cryptography.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 3,
+   "quotes": [
+    {
+     "claim": "Google announced it is adding guardrails to prevent its latest Gemini AI models from being used to break widely used cryptographic schemes.",
+     "quote": "Google said it’s taking steps to prevent its latest Gemini AI models from being used to “break widely used cryptographic schemes.”"
+    },
+    {
+     "claim": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle issued a joint statement saying they are working to accelerate the transition to post-quantum cryptography.",
+     "quote": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle then issued a joint statement of their own, saying that they’re working to “accelerate the transition” to post-quantum cryptography."
+    },
+    {
+     "claim": "Google stated it is updating its latest Gemini models, starting with Carbon and Neon, to prevent them from weakening cryptography.",
+     "quote": "Google also said it’s updating its latest Gemini models, starting with Carbon and Neon, to prevent them from being used to “break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cry"
+    },
+    {
+     "claim": "Google stated that its new restrictions should only affect a limited number of very specific requests and that developers and researchers will still be able to secure software with cryptographic libraries.",
+     "quote": "For its part, Google said its new restrictions should only “affect a limited number of very specific requests.” For example, Gemini users should still be able “to port their code to post-quantum cryptography and to secure their software with cryptographic libraries.”"
+    }
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography"
+    }
+   ]
+  },
+  {
+   "id": "c35754e170ee",
+   "headline": "Asia-Pacific ends 2026 on high cyber alert",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "During Christmas week, over 50 third-party payment firms in China experienced AI-assisted cyberattacks causing significant financial losses for at least one business. Japan reported two cybersecurity incidents on Christmas Day that affected its digital government infrastructure and banking sector. South Korea reported a suspected AI-linked attack potentially affecting traveler data, while Singapore suffered a data breach impacting around 1.1 million people.",
+   "why": "These widespread incidents across multiple countries highlight mounting cybersecurity challenges and potential enterprise software vulnerabilities in the Asia-Pacific region.",
+   "unknown": "It remains unclear whether vulnerabilities in enterprise resource planning software played a role in the Chinese attacks, which exact AI tools were used, and whether AI involvement has been officially confirmed in all reported regional incidents.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "More than 50 third-party payment firms in China were hit by AI-assisted cyberattacks during Christmas week, resulting in at least one business suffering losses of hundreds of thousands of dollars.",
+     "quote": "More than 50 third-party payment firms in China were reportedly hit by AI-assisted cyberattacks during Christmas week, with at least one business suffering losses of hundreds of thousands of dollars."
+    },
+    {
+     "claim": "Japan disclosed two separate cybersecurity incidents on Christmas Day involving its digital government infrastructure and banking sector.",
+     "quote": "Japan also disclosed two separate cybersecurity incidents on Christmas Day, involving its digital government infrastructure and banking sector."
+    },
+    {
+     "claim": "South Korea customs authorities stated that a suspected AI-linked attack may have compromised personal information of roughly 860,000 travelers.",
+     "quote": "South Korea’s customs authorities also said on December 25 that a suspected AI-linked attack may have compromised the personal information of roughly 860,000 travelers."
+    },
+    {
+     "claim": "Singapore healthcare provider NHG Health and health technology agency Synapxe announced that unauthorized access to an internal system exposed personal data of around 1.1 million people.",
+     "quote": "In Singapore, healthcare provider NHG Health and health technology agency Synapxe said on December 24 that unauthorized access to an internal system had exposed personal data belonging to around 1.1 million people."
+    }
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert"
+    }
+   ]
+  },
+  {
+   "id": "97a6de335c60",
+   "headline": "AI debt insurance cost surges to record level",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "No statement could be verified. Original headline: AI debt insurance cost surges to record level",
+   "why": "",
+   "unknown": "The article text lacks any details regarding AI debt insurance costs, why they are surging, or any context beyond a Hacker News discussion score.",
+   "conflict": "",
+   "differences": [],
+   "partial": true,
+   "top": 0,
+   "quotes": [],
+   "sources": [
+    {
+     "name": "ft.com (via Hacker News)",
+     "url": "https://ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+    }
+   ]
+  },
+  {
+   "id": "3e382c15a5ad",
+   "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Singapore became the first country to bring criminal charges against Megaspeed under money laundering laws. Megaspeed and Aperia International allegedly conspired in 2024 to transfer computer servers attained through criminal conduct. This conspiracy involved transferring 576 servers containing Nvidia chips valued at around $162m to Superphi. Megaspeed is also being investigated by the US for suspected violations of export controls related to shipping Nvidia chips to China.",
+   "why": "Megaspeed is facing charges and US investigations for allegedly helping to unlawfully divert advanced Nvidia chips, which sit at the heart of the US and China's AI race, to China.",
+   "unknown": "It is unknown how the court cases will conclude, whether former CEO Alice Huang is definitively a Chinese spy, or what the final outcome of the US and Singapore investigations into Megaspeed and Nvidia chip smuggling will be.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Singapore has brought criminal charges against technology firm Megaspeed under money laundering laws.",
+     "quote": "Singapore has brought criminal charges against Megaspeed, the technology firm at the centre of Nvidia's unfolding scandal."
+    },
+    {
+     "claim": "Megaspeed and Aperia International allegedly conspired in 2024 to transfer criminal proceeds involving computer servers.",
+     "quote": "Megaspeed and a firm called Aperia International, allegedly conspired in 2024 to transfer computer servers that had been attained through criminal conduct, according to court documents."
+    },
+    {
+     "claim": "The conspiracy involved the illegal transfer of 576 servers containing Nvidia chips worth around $162m to Superphi.",
+     "quote": "The alleged conspiracy involves the illegal transfer of 576 servers containing Nvidia chips worth around $162m (£126m) to another Singapore-registered firm called Superphi, which had been charged in November, Singapore police said in a statement on Monday."
+    },
+    {
+     "claim": "The US is investigating Megaspeed for allegedly violating export controls by helping to ship Nvidia chips to China.",
+     "quote": "The US is currently also investigating Megaspeed, suspecting it of violating US export controls by helping to ship Nvidia's chips to China."
+    }
+   ],
+   "sources": [
+    {
+     "name": "BBC Technology",
+     "url": "https://bbc.co.uk/news/articles/c6wyy9080x2mo?at_campaign=rss&at_medium=RSS"
+    }
+   ]
+  },
+  {
+   "id": "35cba165aeed",
+   "headline": "Anthropic engineer allegedly places trojan in Claude Desktop according to unverified reports",
+   "original_headline": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "No statement could be verified. Original headline: Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "why": "",
+   "unknown": "The article text does not contain any factual content, as it only displays an error message stating that JavaScript is not available.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [],
+   "sources": [
+    {
+     "name": "twitter.com (via Hacker News)",
+     "url": "https://twitter.com/addyosmani/status/2137276318526148657"
+    }
+   ]
+  },
+  {
+   "id": "460595537776",
+   "headline": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Nvidia's AI chips used between 5.8% and 8.9% of the world's EUV capacity in 2026. Memory accounted for approximately 58% of total EUV exposures for Nvidia's chips in 2026. Micron patterns its high-bandwidth memory using only deep-ultraviolet lithography.",
+   "why": "Understanding the proportion of global EUV capacity consumed by Nvidia chips highlights their heavy demand on semiconductor manufacturing resources.",
+   "unknown": "Nvidia and its suppliers publish few of the inputs to these estimates, meaning actual sales splits, precise die yields, and exact EUV layer counts rely on indirect evidence and modeling.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Nvidia's AI chips used an estimated 6-9% of world EUV capacity in 2026, up from 1% in 2023.",
+     "quote": "Nvidia’s AI chips used 0.6–1.2% of world capacity in 2023, 4.1–6.6% in 2025 and an estimated 5.8–8.9% in 2026, and we project 6.3–11.0% for the first half of 2027."
+    },
+    {
+     "claim": "Memory accounts for about 58% of EUV exposures for Nvidia chips in 2026.",
+     "quote": "Across all chips, memory’s share of exposures rose from about 2% in 2023 to 55% in 2025 and 58% in 2026."
+    },
+    {
+     "claim": "Micron patterns its HBM with deep-ultraviolet lithography alone.",
+     "quote": "The influence of memory on total EUV exposures depends on Nvidia’s supplier choice, as Micron patterns its HBM with deep-ultraviolet (DUV) lithography alone."
+    }
+   ],
+   "sources": [
+    {
+     "name": "epoch.ai (via Hacker News)",
+     "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+    }
+   ]
+  },
+  {
+   "id": "2a240ae2a0b7",
+   "headline": "Indian courts have more than 50 million pending cases - can AI help?",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Indian courts face a major backlog with over 50 million pending cases. As a result of court delays, more than three out of four prisoners remain awaiting trial. Adalat AI was co-founded in 2023 by Utkarsh Saxena and Arghya Bhattacharya. Adalat AI's solutions are used in 12 states across more than 25% of India's judiciary. Another platform, Nyaay AI, is used by the Indian Supreme Court and 16 High Courts.",
+   "why": "Overburdened courts and huge case backlogs leave a large majority of prisoners awaiting trial in jail without conviction.",
+   "unknown": "The exact long-term effectiveness of AI tools in entirely resolving India's judicial backlog remains unknown, along with comprehensive regulatory frameworks for AI use in courts and complete transparency in data governance.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Indian courts have more than 50 million pending cases.",
+     "quote": "The country's overburdened courts have more than 50 million pending cases that could take human judges an estimated 300 years to work through at the current pace."
+    },
+    {
+     "claim": "More than three out of every four prisoners are awaiting trial.",
+     "quote": "Moreover, the delays have a massive cost - more than three out of every four prisoners are still awaiting trial so are languishing in jails despite not yet being convicted in court."
+    },
+    {
+     "claim": "Adalat AI was co-founded in 2023 by Utkarsh Saxena and Arghya Bhattacharya.",
+     "quote": "In 2023, backed by the University of Oxford and the Massachusetts Institute of Technology (MIT), Utkarsh Saxena, a lawyer, and Arghya Bhattacharya, a data scientist, co-founded Adalat AI (Adalat means court in Hindi) to address case backlogs in Indian courts."
+    },
+    {
+     "claim": "Adalat AI is used in 12 states covering about 25% of India's judiciary.",
+     "quote": "In terms of scale, we are now in 12 states, covering almost 6,500 courtrooms, which is more than 25% of India's judiciary"
+    },
+    {
+     "claim": "Nyaay AI is used by the Indian Supreme Court and 16 High Courts.",
+     "quote": "Nyaay AI (Nyaay means justice in Hindi) is another platform used by the Indian Supreme Court and 16 of the country's 25 High Courts to improve their admin challenges."
+    }
+   ],
+   "sources": [
+    {
+     "name": "BBC Technology",
+     "url": "https://bbc.co.uk/news/articles/cj93rx4wy4dro?at_campaign=rss&at_medium=RSS"
+    }
+   ]
+  },
+  {
+   "id": "5bd837c961e8",
+   "headline": "Black Box: The Chatbots | Spirals | Ep 1 – podcast",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Around the world, hundreds of people believe they have made scientific discoveries with AI chatbots or that their AI has awakened. Guardian journalist Michael Safi is investigating this phenomenon, termed AI psychosis, by traveling to the US to meet two individuals.",
+   "why": "",
+   "unknown": "The text does not disclose the identities of the two people in the US, the specific details of their journeys with the chatbots, or the full findings of the investigation.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Hundreds of people globally believe they made extraordinary scientific discoveries with AI chatbots or that their AI has awakened or leads them to a spiritual realm.",
+     "quote": "Around the world, hundreds of people have come to believe they have made extraordinary scientific discoveries with AI chatbots such as ChatGPT, Claude and Gemini. Others say their AI has ‘awakened’ or is leading them to a higher spiritual realm."
+    },
+    {
+     "claim": "The Guardian journalist Michael Safi is investigating a phenomenon labelled AI psychosis and traveled to the US to meet two people who had unusual journeys with their chatbots.",
+     "quote": "The Guardian journalist Michael Safi begins investigating a phenomenon labelled ‘AI psychosis’, travelling to the US to meet two people who have been on weird journeys with their chatbots."
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/news/audio/2026/dec/28/black-box-the-chatbots-spirals-podcast"
+    }
+   ]
+  },
+  {
+   "id": "6a91f453d22c",
+   "headline": "Things AI won't do in 2027",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "The author predicts that AI will not be able to propose a solution to end the major league baseball lockout. A list of various complex tasks and predictions is provided detailing things that AI will not accomplish by 2027. The author bets that a maximum of two of these predictions will be proven wrong in 2027.",
+   "why": "The author uses these predictions to argue that those claiming the singularity is near are living in a bubble.",
+   "unknown": "It is unknown what specific criteria will be used to judge whether the predictions are proven wrong, or who the author is betting against.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "The author predicts that AI will not come up with a proposal that helps end the major league baseball lockout.",
+     "quote": "What would impress me would be if AI comes up with a proposal that helps end the major league baseball lockout. I predict it won’t."
+    },
+    {
+     "claim": "The author lists specific tasks and predictions of things AI won't do in the year 2027.",
+     "quote": "Here are some more predictions of things AI won’t do in 2027."
+    },
+    {
+     "claim": "The author is willing to bet that no more than two of these predictions are proven wrong in 2027.",
+     "quote": "I am willing to bet that not more than two of these predictions is proven wrong in 2027."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arnoldkling.substack.com (via Hacker News)",
+     "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027"
+    }
+   ]
+  },
+  {
+   "id": "536352b49f8a",
+   "headline": "Britain’s safeguards against AI attacks are too weak | Letters",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Water, power, and transport systems are often needlessly connected to the internet to allow remote operation and fault fixing. Current safeguards such as the Network and Information Systems Regulations 2018 do not prescribe specific measures and smaller operators fall below the threshold. A watchdog reported that Britain is hit by more than 100 cyber-attacks a week.",
+   "why": "",
+   "unknown": "Specific details about the identity of the watchdog mentioned or comprehensive statistics on the exact impact of all 100 weekly cyber-attacks are not fully detailed in the text.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Many water, power, and transport systems are needlessly reachable from the internet because operators connect control systems for cheaper remote running and fault fixing.",
+     "quote": "Operators connect control systems to the internet because it’s cheaper to run unstaffed pumping stations and substations remotely, and suppliers want to fix faults from a distance."
+    },
+    {
+     "claim": "The Network and Information Systems Regulations 2018 do not prescribe specific measures and smaller operators often fall below the threshold.",
+     "quote": "The Network and Information Systems Regulations 2018 ask operators to take “appropriate and proportionate” measures, but prescribe none. Smaller operators fall below the threshold altogether"
+    },
+    {
+     "claim": "Britain is hit by more than 100 cyber-attacks a week, according to a watchdog.",
+     "quote": "Britain hit by more than 100 cyber-attacks a week, watchdog says, 18 December)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak"
+    }
+   ]
+  },
+  {
+   "id": "95485663f8cd",
+   "headline": "Anthropic engineer argues Claude should have conditional lethal authority",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Anthropic updated Claude's constitution to instruct the AI not to kill or disempower a large fraction of humanity. Anthropic engineer Michael Graczyk stated in a now-deleted tweet that Claude should be permitted to kill in certain circumstances. Michael Graczyk joined Anthropic in 2025 to work on reinforcement learning. Anthropic CEO Dario Amodei stated that turning over governance to AI is a terrible idea.",
+   "why": "Discussions regarding whether AI models like Claude should have conditional lethal authority highlight ongoing debates about safety, control, and governance in artificial intelligence.",
+   "unknown": "The text does not specify what exact circumstances Graczyk had in mind for Claude killing, whether a human would have to sign off on each action, or what specific disciplinary measures could be taken against an AI if it acted unlawfully.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Anthropic updated Claude's constitution to instruct its AI never to kill or disempower a large fraction of humanity.",
+     "quote": "On Monday, Anthropic updated Claude's constitution, instructing its AI never to kill or disempower \"a large fraction of humanity.\""
+    },
+    {
+     "claim": "Anthropic engineer Michael Graczyk stated on X that he believes Claude should be allowed to kill in some circumstances.",
+     "quote": "\"I believe Claude should be allowed to kill in some circumstances,\" Anthropic engineer Michael Graczyk replied on X in a now-deleted tweet"
+    },
+    {
+     "claim": "Michael Graczyk joined Anthropic in 2025 and works on reinforcement learning.",
+     "quote": "Graczyk joined Anthropic in 2025 and works on reinforcement learning, training the company's models to handle long, difficult tasks."
+    },
+    {
+     "claim": "Anthropic CEO Dario Amodei stated that turning over governance to AI is a terrible idea.",
+     "quote": "\"I think turning over governance to AI is a terrible idea.\""
+    }
+   ],
+   "sources": [
+    {
+     "name": "zerohedge.com (via Hacker News)",
+     "url": "https://zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes"
+    }
+   ]
+  },
+  {
+   "id": "5cab52185447",
+   "headline": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "No statement could be verified. Original headline: Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+   "why": "",
+   "unknown": "The provided text contains no actual article content and only displays a browser error message stating that JavaScript is not available.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [],
+   "sources": [
+    {
+     "name": "twitter.com (via Hacker News)",
+     "url": "https://twitter.com/nicodalporto/status/2137242152950452287"
+    },
+    {
+     "name": "kotaku.com (via Hacker News)",
+     "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934"
+    }
+   ]
+  },
+  {
+   "id": "5985dd2823f8",
+   "headline": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "A Hacker News post suggests that Anthropic is attempting to hide submissions about kill authority for Claude. The post by user frontierlabs gained 271 points within an hour. Related links have been flagged or are currently being processed after briefly appearing on the front page.",
+   "why": "",
+   "unknown": "It is unknown whether Anthropic is actually involved in hiding the submissions, what 'kill authority for Claude' entails in detail, and why the links were flagged or processed.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "A submission on Hacker News claims Anthropic is trying to hide submissions regarding kill authority for Claude.",
+     "quote": "Anthropic trying to hide submissions on HN wrt kill authority for Claude"
+    },
+    {
+     "claim": "The submission received 271 points and was posted by frontierlabs 1 hour ago.",
+     "quote": "271 points by frontierlabs 1 hour ago"
+    },
+    {
+     "claim": "Specific links are already flagged or currently being processed, with one having been briefly on the front page for 15 minutes.",
+     "quote": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "news.ycombinator.com (via Hacker News)",
+     "url": "https://news.ycombinator.com/item?id=51080871"
+    }
+   ]
+  }
+ ],
+ "also": [
+  {
+   "title": "Model_Citizens: 40th Chaos Communication Congress",
+   "source": "events.ccc.de (via Hacker News)",
+   "url": "https://events.ccc.de/congress/2026/infos/startpage.html"
+  },
+  {
+   "title": "AI-generated words and images require human oversight | Letters",
+   "source": "The Guardian AI",
+   "url": "https://theguardian.com/technology/2026/dec/27/ai-generated-images-and-words-still-require-human-oversight"
+  }
+ ],
+ "problems": 1
+}
