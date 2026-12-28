@@ -1,10 +1,10 @@
 name: Timer
 
 # One line per report would be enough if GitHub kept to the schedule, but it often starts hours
-# late. So this asks every 20 minutes, and start_if_due.sh makes sure each report is made once.
+# late. So this asks every 15 minutes, and start_if_due.sh makes sure each report is made once.
 on:
   schedule:
-    - cron: "3,23,43 0-17 * * *" # 5:33 am to 11:13 pm in India
+    - cron: "12,27,42,57 0-17 * * *" # 5:42 am to 11:27 pm in India
   workflow_dispatch:
 
 permissions:
@@ -27,4 +27,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TZ: Asia/Kolkata
           WORKFLOW: news.yml
-          SLOTS: "0730-1150 1330-1750 1930-2350"
+          SLOTS: "0755-1150 1310-1750 1920-2350"

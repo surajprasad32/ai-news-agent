@@ -123,7 +123,7 @@ This works while your computer is off.
 4. Open the **Actions** tab. In a fork, enable workflows there first.
 5. Choose **AI News Agent → Run workflow** for a first test.
 
-After that it makes a morning, an afternoon and an evening report by itself, from about 07:30, 13:30 and 19:30 India time. GitHub often starts scheduled jobs late, so `.github/workflows/timer.yml` checks every 20 minutes and starts each report once. To change the times, edit `SLOTS` and `TZ` in that file.
+After that it makes a morning, an afternoon and an evening report by itself, at 07:55, 13:10 and 19:20 India time or soon after. GitHub often starts scheduled jobs late, so `.github/workflows/timer.yml` checks every 15 minutes and starts each report once. To change the times, edit `SLOTS` and `TZ` in that file.
 
 Reports and state are saved to a separate `data` branch. In a public repository, **everyone can read those reports**. Article text is removed from the database before it is saved.
 
