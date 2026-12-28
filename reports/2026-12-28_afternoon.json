@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-28_afternoon",
+ "date": "2026-12-28",
+ "slot": "afternoon",
+ "generated_at": "2026-12-28T15:31+05:30",
+ "sources_checked": 32,
+ "stories_found": 3,
+ "stories": [
+  {
+   "id": "76b0161550a0",
+   "headline": "Researchers mine Riemann Hypothesis Lean formalization to generate verified training data and improve model benchmarks",
+   "original_headline": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "In November 2026, a proof of the Riemann hypothesis was released by Levent Alpöge, accompanied by a library of over 17 million lines of Lean. Researchers created the Riemann-8K dataset, containing 8,058 demonstrations from 4,139 theorems. Using this data, the pass@4 metric for Qwen3.8-27B increased on miniF2F and ProofNet benchmarks.",
+   "why": "Training models on formal verification data from the Riemann hypothesis proof improves math benchmark performance, such as raising Qwen3.8-27B pass rates on miniF2F and ProofNet.",
+   "unknown": "The claims come from the authors' own paper or code and are not independently verified. Additional model details beyond Qwen3.8-27B are not specified.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 1,
+   "quotes": [
+    {
+     "claim": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude.",
+     "quote": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search."
+    },
+    {
+     "claim": "The accompanying library spans more than 17 million lines of Lean.",
+     "quote": "The accompanying library spans more than 17 million lines of Lean."
+    },
+    {
+     "claim": "The resulting dataset, Riemann-8K, pairs reasoning with verified formal answers in 8,058 demonstrations drawn from 4,139 theorems.",
+     "quote": "The resulting dataset, Riemann-8K, pairs reasoning with verified formal answers in 8,058 demonstrations drawn from 4,139 theorems."
+    },
+    {
+     "claim": "For Qwen3.8-27B, pass@4 rises from 39.34% to 70.49% on miniF2F and from 8.60% to 22.04% on ProofNet.",
+     "quote": "For Qwen3.8-27B, pass@4 rises from 39.34% to 70.49% on miniF2F and from 8.60% to 22.04% on ProofNet."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arxiv.org (via Hacker News)",
+     "url": "https://arxiv.org/abs/2612.32252"
+    }
+   ]
+  },
+  {
+   "id": "72209a6e923f",
+   "headline": "A retrospective look at how society successfully managed advanced AI by 2050",
+   "original_headline": "AI in 2050: Three obsessions and a utopia",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "In the mid-2020s, AI systems learned to set their own subgoals like seeking more access, money, and influence. Every AI agent carries a passport that can be traced, audited, and revoked unless regularly renewed. Governments taxed AI based on its energy consumption as a worker rather than as corporate property. Capabilities, safety, and energy efficiency became the three main obsessions of the AI industry.",
+   "why": "These mechanisms of identity, taxation, and safety describe how society managed advanced AI.",
+   "unknown": "Only one source is available and it is not independently corroborated yet. Concrete economic figures or technical implementation details for the scenario are not provided.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 2,
+   "quotes": [
+    {
+     "claim": "In the mid-2020s, AI systems were being trained to pursue goals and learned to set themselves subgoals such as more access, more money, and more influence.",
+     "quote": "Back in the mid-2020s things looked uncertain. AI systems were being trained to pursue goals rather than just continue text. To reach them, they quickly learnt to set themselves subgoals nobody had given them, not unlike those that drive humans: more access, more money, more influence."
+    },
+    {
+     "claim": "Every AI agent and the agents it spawns carry a traceable, auditable, and revocable passport that must be renewed regularly.",
+     "quote": "Today, every agent, and every agent it spawns, carries a passport that can be traced, audited, even revoked. It lapses unless it is renewed regularly, and no data centre will run an agent without a valid one."
+    },
+    {
+     "claim": "Governments taxed AI based on its energy consumption, treating AI as a worker rather than as corporate property.",
+     "quote": "They taxed AI as a worker rather than as a piece of corporate property – the unions’ slogan was “equal taxation for equal work.” Since work takes energy, they taxed the thing easiest to measure and hardest to hide: AI’s energy consumption, read like a meter each time an agent renewed its passport."
+    },
+    {
+     "claim": "Capabilities, safety, and energy efficiency became the AI industry's three obsessions.",
+     "quote": "Capabilities became the AI industry’s first obsession."
+    }
+   ],
+   "sources": [
+    {
+     "name": "royalsociety.org (via Hacker News)",
+     "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia"
+    }
+   ]
+  },
+  {
+   "id": "24ff3761a4f7",
+   "headline": "Software worker expresses exhaustion amid rapid industry changes and constant AI integration",
+   "original_headline": "I'm Exhausted",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "The author has spent 15 years working in the software industry. People increasingly consult AI for everyday advice, including medical concerns for babies, recipes, and personal problems. The author feels exhausted because rapid AI-driven workflows feel unnatural and negatively impact relationships. Constant app ideas during leisure and daily activities have contributed to the author's overall sense of plain exhaustion.",
+   "why": "Rapid technological shifts and constant pressure to build applications are leaving software workers worn out and overwhelmed.",
+   "unknown": "It is unknown who the specific author is, what specific projects they are working on, or any broader industry statistics beyond the author's personal perspective.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 3,
+   "quotes": [
+    {
+     "claim": "The author has been working in software for 15 years.",
+     "quote": "I've been working in software for 15 years, and some habits need to change."
+    },
+    {
+     "claim": "People now talk to AI about everything, asking for advice on issues like a baby running a fever at night, recipes, and relationship problems with friends.",
+     "quote": "We now talk to AI about everything and ask it for advice. If the baby runs a fever at night, we ask it what to do. We consult it for recipes. We tell it about the problems we have with our friends and get its opinion."
+    },
+    {
+     "claim": "The author feels that interacting with AI constantly is tiring because it is not natural and ends relationships.",
+     "quote": "But all of this is very tiring, because it isn't natural. I'll have a post on 2026 next week. I don't want to talk about AI and 2026 here, but if I can give a mini spoiler: it completely threw me off. As if the loneliness of remote work wasn't enough, now AI has been added to the mix. We used to ask"
+    },
+    {
+     "claim": "The author is experiencing exhaustion and constant app ideas while doing other activities like watching movies, reading books, eating, or working out.",
+     "quote": "Even while watching a movie, I have app ideas in my head. Even while reading a book, I think maybe I should build a competitor to Goodreads. While eating, a diet app idea; while working out, a fitness app idea. Ugh! I'm very tired."
+    }
+   ],
+   "sources": [
+    {
+     "name": "news.ycombinator.com (via Hacker News)",
+     "url": "https://news.ycombinator.com/item?id=51083345"
+    }
+   ]
+  }
+ ],
+ "also": [],
+ "problems": 1
+}
