@@ -3,12 +3,12 @@
 "use strict";
 
 const LABELS = {
-  "CONFIRMED": ["Confirmed", "good", "At least 2 independent sources support the same claim, and one of them is a trusted publisher."],
-  "COMPANY CLAIM": ["Company claim", "warn", "Only the company itself says so, for example its own test results."],
-  "RESEARCH CLAIM": ["Research claim", "warn", "Only the authors' own paper or code says so."],
-  "NOT CONFIRMED YET": ["Not confirmed yet", "", "Only one source, or the sources found do not back the same claim."],
-  "DISPUTED": ["Disputed", "bad", "Sources disagree. The story shows both versions."],
-  "UNCHECKED": ["Unchecked", "info", "The comparison with other sources could not run this time. Read it with care."],
+  "CONFIRMED": ["Confirmed", "good", "At least 2 independent sources support the same claim, and one of them is a trusted publisher.", "✓"],
+  "COMPANY CLAIM": ["Company claim", "warn", "Only the company itself says so, for example its own test results.", "“"],
+  "RESEARCH CLAIM": ["Research claim", "warn", "Only the authors' own paper or code says so.", "“"],
+  "NOT CONFIRMED YET": ["Not confirmed yet", "", "Only one source so far, or the sources found do not back the same claim. It may still be true.", "1"],
+  "DISPUTED": ["Disputed", "bad", "Sources disagree. The story shows both versions.", "≠"],
+  "UNCHECKED": ["Unchecked", "info", "The comparison with other sources could not run this time. Read it with care.", "?"],
 };
 const SLOT = { morning: "Morning", afternoon: "Afternoon", evening: "Evening" };
 const LS = { cache: "news.cache", read: "news.read", saved: "news.saved" };
@@ -19,7 +19,7 @@ const store = {
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* not saved */ } },
 };
 
-const state = { tab: "latest", open: null, index: null, reports: {}, filter: "", busy: false, error: "", install: null };
+const state = { tab: "latest", open: null, index: null, reports: {}, edition: "", filter: "", busy: false, error: "", install: null };
 const read = new Set(store.get(LS.read, []));
 let saved = store.get(LS.saved, []);
 
@@ -54,9 +54,9 @@ function dayName(date) {
   if (Number.isNaN(d.getTime())) return date;
   const days = Math.round((new Date().setHours(0, 0, 0, 0) - d) / 864e5);
   const text = d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: days > 300 ? "numeric" : undefined });
-  return days === 0 ? `Today, ${text}` : days === 1 ? `Yesterday, ${text}` : text;
+  return days === 0 ? "Today" : days === 1 ? "Yesterday" : text;
 }
-const clock = (iso) => { const d = new Date(iso); return Number.isNaN(d.getTime()) ? "" : d.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }); };
+const clock = (iso) => { const d = new Date(iso); return Number.isNaN(d.getTime()) ? "" : d.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }); };
 
 /* ---------- data: this computer (python -m news_agent app) or the public "data" branch ---------- */
 const isLocal = ["localhost", "127.0.0.1"].includes(location.hostname);
@@ -104,36 +104,49 @@ async function refresh(manual) {
 }
 
 /* ---------- pieces ---------- */
+const svg = (d) => {
+  const ns = "http://www.w3.org/2000/svg", el = document.createElementNS(ns, "svg"), path = document.createElementNS(ns, "path");
+  el.setAttribute("viewBox", "0 0 24 24"); el.setAttribute("aria-hidden", "true"); path.setAttribute("d", d); el.append(path);
+  return el;
+};
+/* The agent found the headline but could not check a single sentence of the article. */
+const unproven = (story) => /^No statement could be verified/.test(story.summary);
+const sourceName = (s) => s.name.replace(/ \(via Hacker News\)$/, "");
 function label(status) {
-  const [text, tone] = LABELS[status] || [status, ""];
-  return h("span", { class: `label ${tone}` }, text);
+  const [text, tone, , mark] = LABELS[status] || [status, "", "", "?"];
+  return h("span", { class: `label ${tone}` }, h("i", { "aria-hidden": "true" }, mark), text);
 }
-function storyCard(story, reportId) {
-  const names = story.sources.map((s) => s.name);
-  return h("button", { class: `card${read.has(key(reportId, story)) ? " read" : ""}`, onclick: () => openStory(story, reportId) },
-    h("div", { class: "body" },
-      label(story.status),
-      h("div", { class: "t" }, story.headline),
-      h("div", { class: "m" }, story.summary),
-      h("div", { class: "foot" }, h("span", {}, names[0] || ""), names.length > 1 && h("span", {}, `+${names.length - 1} more`))));
+/* size: "lead", "second" or "" (one line in the list) */
+function storyRow(story, reportId, size) {
+  const id = key(reportId, story);
+  return h("button", { class: `story ${size || ""}${read.has(id) ? " read" : ""}`, "data-id": id, onclick: () => openStory(story, reportId) },
+    h("div", { class: "t" }, story.headline),
+    size && !unproven(story) && h("p", { class: "m" }, story.summary),
+    h("div", { class: "foot" }, label(story.status),
+      h("span", {}, story.sources.length > 1 ? `${sourceName(story.sources[0])} and ${story.sources.length - 1} more` : story.sources.map(sourceName))));
+}
+function fold(title, count, ...kids) {
+  return h("details", { class: "more" }, h("summary", {}, h("span", {}, title, " ", h("small", {}, String(count))), svg("m9 5 7 7-7 7")), kids);
 }
 function filterBar(stories) {
   const present = Object.keys(LABELS).filter((s) => stories.some((x) => x.status === s));
   if (present.length < 2) return null;
-  const chip = (value, text) => h("button", { class: "toggle", "aria-pressed": String(state.filter === value), onclick: () => { state.filter = value; render(); } }, text);
-  return h("div", { class: "toggles" }, chip("", "All"), present.map((s) => chip(s, LABELS[s][0])));
+  const chip = (value, text, n) => h("button", { class: "toggle", "aria-pressed": String(state.filter === value), onclick: () => { state.filter = value; render(); } }, `${text} ${n}`);
+  return h("div", { class: "toggles" }, chip("", "All", stories.length), present.map((s) => chip(s, LABELS[s][0], stories.filter((x) => x.status === s).length)));
 }
 function reportView(report) {
-  const stories = [...report.stories].sort((a, b) => (a.top || 99) - (b.top || 99)).filter((s) => !state.filter || s.status === state.filter);
+  const sorted = [...report.stories].sort((a, b) => (a.top || 99) - (b.top || 99));
+  const show = (s, i) => storyRow(s, report.id, i === 0 ? "lead" : i < 3 && s.top ? "second" : "");
+  if (state.filter) return sorted.filter((s) => s.status === state.filter).map((s) => storyRow(s, report.id, "second"));
+  const solid = sorted.filter((s) => !unproven(s)), thin = sorted.filter(unproven);
   return [
-    stories.map((s) => storyCard(s, report.id)),
-    !stories.length && h("p", { class: "empty" }, state.filter ? "No stories with this label." : "No main stories in this report."),
-    !state.filter && report.also.length > 0 && [
-      h("h2", { class: "section-title" }, "Also seen"),
-      h("ul", { class: "also" }, report.also.map((a) => h("li", {}, link(a.url, a.title, h("small", {}, a.source))))),
-    ],
-    h("p", { class: "note" }, `${report.sources_checked} sources read, ${report.stories_found} stories found.`,
-      report.problems > 0 && " Some checks had problems in this run."),
+    solid.map(show),
+    !sorted.length && h("p", { class: "empty" }, "Nothing new worth reporting in this run."),
+    thin.length > 0 && fold("Headlines nobody could check", thin.length, h("p", { class: "note" }, "The article could not be read or its claims could not be matched to its text. Treat these as headlines only."),
+      thin.map((s) => storyRow(s, report.id))),
+    report.also.length > 0 && fold("Also seen", report.also.length, h("ul", { class: "also" }, report.also.map((a) => h("li", {}, link(a.url, a.title, h("small", {}, a.source)))))),
+    h("p", { class: "note closing" }, `The agent read ${report.sources_checked} sources for this report and found ${report.stories_found} stories.`,
+      report.problems > 0 && " Some of its checks did not work this time."),
   ];
 }
 const heading = (text) => h("h2", { class: "section-title" }, text);
@@ -144,11 +157,14 @@ function latestScreen() {
   if (!state.index) return [h("p", { class: "empty" }, state.error || "Loading reports…")];
   if (!day.length) return [h("p", { class: "empty" }, "No reports yet. The first one appears here after the agent's next run.")];
   const loaded = day.map((e) => state.reports[e.id]).filter(Boolean);
+  const current = loaded.find((r) => r.id === state.edition) || loaded[0];
   return [
     installBar(),
     state.error && h("p", { class: "note" }, state.error),
-    filterBar(loaded.flatMap((r) => r.stories)),
-    loaded.map((r) => [heading(`${dayName(r.date)} · ${slotName(r.slot)} · ${clock(r.generated_at)}`), reportView(r)]),
+    current && h("div", { class: "editions", role: "group", "aria-label": "Report" },
+      loaded.map((r) => h("button", { "aria-pressed": String(r === current), onclick: () => { state.edition = r.id; state.filter = ""; render(); scrollTo(0, 0); } }, slotName(r.slot))),
+      h("span", {}, dayName(current.date))),
+    current && [filterBar(current.stories), reportView(current)],
     !loaded.length && h("p", { class: "empty" }, "This report could not be loaded. Try refreshing."),
   ];
 }
@@ -156,21 +172,21 @@ function archiveScreen() {
   if (state.open) {
     const r = state.reports[state.open];
     return [
-      h("button", { class: "toggle", onclick: () => { state.open = null; state.filter = ""; render(); } }, "‹ All reports"),
-      r ? [heading(`${dayName(r.date)} · ${slotName(r.slot)} · ${clock(r.generated_at)}`), filterBar(r.stories), reportView(r)] : h("p", { class: "empty" }, "Loading…"),
+      h("button", { class: "toggle", onclick: () => { state.open = null; state.filter = ""; render(); } }, "Back to all reports"),
+      r ? [heading(`${dayName(r.date)}, ${slotName(r.slot).toLowerCase()}`), filterBar(r.stories), reportView(r)] : h("p", { class: "empty" }, "Loading…"),
     ];
   }
   const list = state.index || [];
   if (!list.length) return [h("p", { class: "empty" }, state.error || "No reports yet.")];
   const days = [...new Set(list.map((e) => e.date))];
   return days.map((d) => [heading(dayName(d)), list.filter((e) => e.date === d).map((e) =>
-    h("button", { class: "card", onclick: () => openReport(e) }, h("div", { class: "body" },
-      h("div", { class: "foot" }, h("b", {}, slotName(e.slot)), h("span", {}, e.stories === 1 ? "1 story" : `${e.stories} stories`)),
-      h("div", { class: "m" }, e.top))))]);
+    h("button", { class: "story", onclick: () => openReport(e) },
+      h("div", { class: "t" }, e.top),
+      h("div", { class: "foot" }, h("b", {}, slotName(e.slot)), h("span", {}, e.stories === 1 ? "1 story" : `${e.stories} stories`), h("span", {}, clock(e.generated_at)))))]);
 }
 function savedScreen() {
-  if (!saved.length) return [h("p", { class: "empty" }, "Nothing saved yet. Open a story and choose Save.")];
-  return saved.map((s) => storyCard(s.story, s.report));
+  if (!saved.length) return [h("p", { class: "empty" }, "Nothing saved yet. Open a story and choose Save to keep it here.")];
+  return saved.map((s) => storyRow(s.story, s.report, "second"));
 }
 async function openReport(entry) {
   state.open = entry.id; state.filter = ""; render(); scrollTo(0, 0);
@@ -186,18 +202,28 @@ function installBar() {
 
 /* ---------- sheet ---------- */
 let returnFocus = null;
-function openSheet(...kids) {
-  returnFocus = document.activeElement;
+const wide = matchMedia("(min-width: 1000px)");
+function openSheet(id, ...kids) {
+  const already = !$("sheet").hidden;            // on a laptop the next story opens in the same place
+  if (!already) returnFocus = document.activeElement;
   $("sheet-body").replaceChildren(...flat(kids));
-  $("sheet").hidden = false; document.body.style.overflow = "hidden";
+  $("sheet").hidden = false; document.body.classList.add("has-story");
+  document.body.style.overflow = wide.matches ? "" : "hidden";
   document.querySelector(".sheet-panel").scrollTop = 0;
-  $("close-sheet").focus();
-  history.pushState({ sheet: true }, "");
+  state.story = id; markOpen();
+  if (!wide.matches || !id) $("close-sheet").focus();
+  if (!already) history.pushState({ sheet: true }, "");
+}
+function markOpen() {
+  for (const b of document.querySelectorAll(".story[data-id]")) b.setAttribute("aria-expanded", String(b.dataset.id === state.story));
 }
 function hideSheet() {
   if ($("sheet").hidden) return;
-  $("sheet").hidden = true; document.body.style.overflow = "";
-  if (returnFocus && document.contains(returnFocus)) returnFocus.focus();
+  $("sheet").hidden = true; document.body.style.overflow = ""; document.body.classList.remove("has-story");
+  const row = [...document.querySelectorAll(".story[data-id]")].find((b) => b.dataset.id === state.story);
+  state.story = null; markOpen();
+  const back = row || (returnFocus && document.contains(returnFocus) ? returnFocus : null);
+  if (back) back.focus({ preventScroll: true });
 }
 const closeSheet = () => { if (!$("sheet").hidden) history.back(); };
 
@@ -207,8 +233,8 @@ function openStory(story, reportId) {
   const isSaved = () => saved.some((s) => key(s.report, s.story) === id);
   const saveBtn = h("button", { class: "btn", onclick: () => {
     saved = isSaved() ? saved.filter((s) => key(s.report, s.story) !== id) : [{ story, report: reportId }, ...saved].slice(0, 300);
-    store.set(LS.saved, saved); saveBtn.textContent = isSaved() ? "Saved ✓" : "Save"; render();
-  } }, isSaved() ? "Saved ✓" : "Save");
+    store.set(LS.saved, saved); saveBtn.textContent = isSaved() ? "Saved" : "Save"; render();
+  } }, isSaved() ? "Saved" : "Save");
   const main = story.sources.find((s) => safeUrl(s.url));
   const share = h("button", { class: "btn", onclick: async () => {
     const text = `${story.headline} [${(LABELS[story.status] || [story.status])[0]}]`;
@@ -217,29 +243,31 @@ function openStory(story, reportId) {
       else { await navigator.clipboard.writeText(`${text}\n${main?.url || ""}`); toast("Copied"); }
     } catch { /* cancelled */ }
   } }, "Share");
-  const part = (title, text) => text && [h("h3", {}, title), h("p", {}, text)];
+  const part = (title, text) => text && [h("h3", {}, title), h("p", { class: "prose" }, text)];
   render();
-  openSheet(
+  openSheet(id,
     label(story.status),
     h("h2", { id: "sheet-title" }, story.headline),
-    story.original_headline && h("p", { class: "note" }, `Original headline: ${story.original_headline}`),
     h("p", { class: "reason" }, story.status_reason || (LABELS[story.status] || [])[2]),
-    h("p", {}, story.summary),
+    unproven(story) ? h("p", { class: "prose" }, "The agent could not check any sentence of this article, so there is no summary. Open the source to read it.")
+      : h("p", { class: "prose" }, story.summary),
     story.partial && h("p", { class: "note" }, "Only part of the article could be read."),
     part("Sources disagree", story.conflict),
-    story.differences.length > 0 && [h("h3", {}, "Differences between sources"), story.differences.map((d) => h("p", {}, d))],
+    story.differences.length > 0 && [h("h3", {}, "Where the sources differ"), story.differences.map((d) => h("p", { class: "prose" }, d))],
     part("Why it matters", story.why),
     part("Still unknown", story.unknown),
-    story.quotes.length > 0 && [h("h3", {}, "Proof from the article"), story.quotes.map((q) => h("blockquote", {}, h("b", {}, q.claim), `“${q.quote}”`))],
-    h("h3", {}, "Sources"),
+    story.quotes.length > 0 && [h("h3", {}, "Checked against the article"), h("ul", { class: "proof" }, story.quotes.map((q) => h("li", {}, h("p", {}, q.claim), h("blockquote", {}, `“${q.quote}”`))))],
+    h("h3", {}, story.sources.length > 1 ? "Sources" : "Source"),
     h("ul", { class: "links" }, story.sources.map((s) => h("li", {}, link(s.url, s.name)))),
-    h("div", { class: "big-actions" }, saveBtn, share));
+    story.original_headline && h("p", { class: "note" }, `Original headline: ${story.original_headline}`),
+    h("div", { class: "actions" }, main ? h("a", { class: "btn primary", href: main.url, target: "_blank", rel: "noopener noreferrer" }, "Read the article") : h("span", {}), saveBtn, share));
 }
 function openHelp() {
-  openSheet(
+  openSheet(null,
     h("h2", { id: "sheet-title" }, "What the labels mean"),
     h("dl", { class: "defs" }, Object.entries(LABELS).map(([s, [, , text]]) => [h("dt", {}, label(s)), h("dd", {}, text)])),
-    h("p", { class: "note" }, "A label lowers the risk of a mistake but is not a guarantee. For anything important, open the sources."));
+    h("p", { class: "note" }, "A label lowers the risk of a mistake but is not a guarantee. For anything important, open the sources."),
+    h("div", { class: "sheet-end" }));
 }
 
 /* ---------- start ---------- */
@@ -248,12 +276,13 @@ function render() {
   const [title, screen] = SCREENS[state.tab];
   $("title").textContent = title;
   $("view").replaceChildren(...flat(screen()));
+  markOpen();
   for (const b of document.querySelectorAll(".tabs button")) {
     if (b.dataset.tab === state.tab) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current");
   }
 }
 for (const b of document.querySelectorAll(".tabs button")) {
-  b.addEventListener("click", () => { state.tab = b.dataset.tab; state.open = null; state.filter = ""; render(); scrollTo(0, 0); });
+  b.addEventListener("click", () => { closeSheet(); state.tab = b.dataset.tab; state.open = null; state.filter = ""; render(); scrollTo(0, 0); });
 }
 $("refresh").addEventListener("click", () => refresh(true));
 $("help").addEventListener("click", openHelp);

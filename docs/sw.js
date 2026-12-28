@@ -1,6 +1,6 @@
 /* Keeps the app itself available offline. The app keeps its own copy of the last reports. */
-const CACHE = "ai-news-v1";
-const SHELL = ["./", "index.html", "app.css", "app.js", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png"];
+const CACHE = "ai-news-v2";
+const SHELL = ["./", "index.html", "app.css", "app.js", "fonts/libre-franklin.woff2", "fonts/newsreader.woff2", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
