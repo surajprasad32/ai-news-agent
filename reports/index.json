@@ -1,6 +1,15 @@
 {
  "reports": [
   {
+   "id": "2026-12-29_morning",
+   "date": "2026-12-29",
+   "slot": "morning",
+   "generated_at": "2026-12-29T09:38+05:30",
+   "file": "2026-12-29_morning.json",
+   "stories": 12,
+   "top": "Mistral AI discloses breach, asks users to rotate credentials"
+  },
+  {
    "id": "2026-12-28_evening",
    "date": "2026-12-28",
    "slot": "evening",
