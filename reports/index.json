@@ -1,6 +1,15 @@
 {
  "reports": [
   {
+   "id": "2026-12-29_afternoon",
+   "date": "2026-12-29",
+   "slot": "afternoon",
+   "generated_at": "2026-12-29T13:47+05:30",
+   "file": "2026-12-29_afternoon.json",
+   "stories": 3,
+   "top": "Every \"rogue AI\" incident was prompted to go rogue"
+  },
+  {
    "id": "2026-12-29_morning",
    "date": "2026-12-29",
    "slot": "morning",
