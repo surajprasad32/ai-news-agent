@@ -1,6 +1,15 @@
 {
  "reports": [
   {
+   "id": "2026-12-29_evening",
+   "date": "2026-12-29",
+   "slot": "evening",
+   "generated_at": "2026-12-29T22:11+05:30",
+   "file": "2026-12-29_evening.json",
+   "stories": 15,
+   "top": "Google says hackers stole code linked to Gemini AI models over Christmas"
+  },
+  {
    "id": "2026-12-29_afternoon",
    "date": "2026-12-29",
    "slot": "afternoon",
