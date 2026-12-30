@@ -1,0 +1,564 @@
+{
+ "id": "2026-12-30_morning",
+ "date": "2026-12-30",
+ "slot": "morning",
+ "generated_at": "2026-12-30T10:31+05:30",
+ "sources_checked": 32,
+ "stories_found": 21,
+ "stories": [
+  {
+   "id": "cfa353ab78cf",
+   "headline": "Google Releases 2026 AI Announcements Summary",
+   "original_headline": "60 of our biggest announcements in 2026",
+   "status": "COMPANY CLAIM",
+   "status_reason": "Comes from the company itself; not independently verified.",
+   "summary": "In January 2026, new Gemini features were introduced to Gmail and Chrome. The year 2026 concluded in December with the introduction of two new Gemini models, Titanium and Helium.",
+   "why": "",
+   "unknown": "The text does not provide specific details on the exact metrics, performance benchmarks, or user adoption rates for the announced 2026 features and models.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 1,
+   "quotes": [
+    {
+     "claim": "January 2026 brought new Gemini features to Gmail and Chrome, along with Personal Intelligence and Project Genie.",
+     "quote": "January 2026 brought new Gemini features to Gmail. December 2026 closed with two new Gemini models, Titanium and Helium."
+    },
+    {
+     "claim": "December 2026 closed with two new Gemini models named Titanium and Helium.",
+     "quote": "December 2026 closed with two new Gemini models, Titanium and Helium."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Google AI Blog",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026"
+    }
+   ]
+  },
+  {
+   "id": "e69ef195ac7c",
+   "headline": "The latest AI news we announced in December 2026",
+   "original_headline": "",
+   "status": "COMPANY CLAIM",
+   "status_reason": "Comes from the company itself; not independently verified.",
+   "summary": "Google announced Gemini Helium, which matches top intelligence scores while using over 40% fewer output tokens. The frontier cybersecurity model Gemini Titanium discovered 5x more verified vulnerabilities than competing models in its class during testing.",
+   "why": "These updates introduce new models like Gemini Helium and Titanium that improve efficiency and cybersecurity defenses.",
+   "unknown": "The text does not provide pricing details for Gemini Titanium or specific global release dates for all mentioned regions.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 2,
+   "quotes": [
+    {
+     "claim": "Google announced Gemini Helium, a model matching top intelligence scores while using over 40% fewer output tokens.",
+     "quote": "We wrapped our (rather busy) Q4 with the elite-level intelligence of Gemini Helium, which matches our top intelligence scores while using over 40% fewer output tokens."
+    },
+    {
+     "claim": "Gemini Titanium discovered 5x more verified vulnerabilities than competing models in its class during testing with the Chrome team's CodeMender agent.",
+     "quote": "In testing with our Chrome team’s CodeMender agent, Titanium discovered 5x more verified vulnerabilities than competing models in its class."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Google AI Blog",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026"
+    }
+   ]
+  },
+  {
+   "id": "123a25d23195",
+   "headline": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Marlin-4B is a 2.6 GB model trained on Qwen3.5-4B that achieves a 66.0% 6-exam average at 114.9 tok/s on an Apple M4 Max. Marlin-9B is a 5.3 GB model trained on Qwen3.5-9B that reaches 62.1% GPQA Diamond, 90.8% HumanEval, and 93.2% GSM8K. Marlin-4B-Dory utilizes pure self-distillation to raise the fast K=2 MATH-500 score from 21.4% to 70.0%.",
+   "why": "These Marlin models offer efficient performance, with Marlin-4B leading all models under or equal to 4 GB and Marlin-9B achieving higher benchmark scores at a faster decode speed.",
+   "unknown": "The text does not disclose hardware details or latency metrics for Marlin-9B beyond its 5.3 GB size and 2.6x faster decode claim, nor does it provide complete training compute resource costs or hardware requirements for training the models from scratch.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Marlin-4B is a 2.6 GB model trained on Qwen3.5-4B with a 256K context, achieving a 66.0% 6-exam average at 114.9 tok/s on an Apple M4 Max.",
+     "quote": "- Marlin-4B (2.6 GB, trained on Qwen3.5-4B, 256K context): 66.0% 6-exam average at 114.9 tok/s on Apple M4 Max, leading all <= 4 GB models and beating Devstral Small 2 24B, Ministral 3 (3B, 8B, 14B), Gemma 4 E2B (5B total), Phi-4 14B, Qwen3-8B, and base Qwen3.5-4B."
+    },
+    {
+     "claim": "Marlin-9B is a 5.3 GB model trained on Qwen3.5-9B that reaches 62.1% GPQA Diamond, 90.8% HumanEval, and 93.2% GSM8K.",
+     "quote": "- Marlin-9B (5.3 GB, trained on Qwen3.5-9B): Drop-in k=1 weights reaching 62.1% GPQA Diamond (+12.6 pp vs. base 9B), 90.8% HumanEval, and 93.2% GSM8K at 2.6x faster decode."
+    },
+    {
+     "claim": "Marlin-4B-Dory uses pure self-distillation lifting fast K=2 MATH-500 from 21.4% to 70.0%.",
+     "quote": "- Marlin-4B-Dory (trained on NVIDIA Dory 2.0-4B, zero external teacher): 100% pure self-distillation lifting fast K=2 MATH-500 from 21.4% to 70.0% (+48.6 pp) and 6-exam avg from 51.8% to 61.1%."
+    }
+   ],
+   "sources": [
+    {
+     "name": "github.com (via Hacker News)",
+     "url": "https://github.com/simeronAI/marlin"
+    }
+   ]
+  },
+  {
+   "id": "47d99cf8aac4",
+   "headline": "Google says cutting-edge AI code stolen in Christmas hack",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Several sources found, but no key claim was backed by two of them.",
+   "summary": "Google revealed that hackers stole the code for its Gemini 4 Hydrogen and Gemini 4 Carbon artificial intelligence models during a Christmas cyber-security breach. The intrusion took place on 24 and 25 December in a testing environment after the attacker exploited an employee's credential vulnerability. Google security teams blocked further access and found no signs of model tampering or unauthorized access to customer data. The company is currently collaborating with the FBI to investigate the security incident and identify the attacker.",
+   "why": "The incident highlights vulnerabilities to cyber-attacks even within major technology companies and marks a publicly disclosed theft of code from a major AI firm.",
+   "unknown": "The specific identity of the attacker and whether the stolen code has been publicly leaked or used by competitors are not disclosed in the text.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 3,
+   "quotes": [
+    {
+     "claim": "Google stated that hackers stole the code for two cutting-edge AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, following a cyber-security breach over Christmas.",
+     "quote": "Google said on Tuesday that hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence (AI) models after a cyber-security breach over Christmas."
+    },
+    {
+     "claim": "The cyber intrusion occurred on 24 and 25 December into a digital testing environment hosting the Gemini models by exploiting an employee credential vulnerability.",
+     "quote": "The firm experienced a \"cyber intrusion\" on 24 and 25 December into a digital testing environment hosting its Gemini models, Google's Vice President of Security Engineering Heather Adkins and Google Cloud's information security chief Chris Betz said in a blog post."
+    },
+    {
+     "claim": "Google is working with the Federal Bureau of Investigation (FBI) to investigate the incident and identify the attacker.",
+     "quote": "Google says it is working with the Federal Bureau of Investigation (FBI) to \"investigate the incident and identify the attacker\"."
+    },
+    {
+     "claim": "Google reported no signs of tampering with any model or unauthorised access to customer data.",
+     "quote": "Google's security teams managed to block the attacker's access to the testing environment and there are no signs of tampering with any model or unauthorised access to customer data, Adkins and Betz said."
+    }
+   ],
+   "sources": [
+    {
+     "name": "BBC Technology",
+     "url": "https://bbc.co.uk/news/articles/cw3dd82971jgo?at_campaign=rss&at_medium=RSS"
+    },
+    {
+     "name": "Bloomberg Technology",
+     "url": "https://bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code"
+    }
+   ]
+  },
+  {
+   "id": "8d4fa0784155",
+   "headline": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Five tech executives including Elon Musk, Mark Zuckerberg, and Sam Altman are scheduled to testify before US lawmakers in February. Frank Pallone announced that the hearing will take place on 9 February. The witnesses consist of Sam Altman, Mark Zuckerberg, Sundar Pichai, Dario Amodei, and Elon Musk.",
+   "why": "The hearing is part of an ambitious push by Democrats to regulate artificial intelligence and establish rules of the road.",
+   "unknown": "It is unknown what specific outcomes or legislative agreements will result from the congressional hearing, or what final stance the Trump administration will maintain regarding various AI regulations.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Five prominent tech executives will testify before US lawmakers in February for an AI regulatory hearing.",
+     "quote": "Five of the world’s most prominent technology executives, including Elon Musk, Mark Zuckerberg and Sam Altman, will testify before US lawmakers in February as Democrats prepare an ambitious push to regulate artificial intelligence."
+    },
+    {
+     "claim": "Frank Pallone announced the 9 February hearing.",
+     "quote": "The incoming House energy and commerce committee chair, Frank Pallone, announced on Tuesday that the 9 February hearing would bring together leaders of companies at the forefront of AI development."
+    },
+    {
+     "claim": "The witnesses include Sam Altman, Mark Zuckerberg, Sundar Pichai, Dario Amodei, and Elon Musk.",
+     "quote": "The witnesses are Altman, head of ChatGPT-maker OpenAI; Zuckerberg of Meta; Sundar Pichai of Google and parent company Alphabet; Dario Amodei of Anthropic; and Musk, head of SpaceX and owner of AI developer xAI."
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei"
+    }
+   ]
+  },
+  {
+   "id": "bdfc5269e086",
+   "headline": "An attacker copied Gemini 4 code from a Google test environment. Here are 3 security checks for yours.",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Google stated that an attacker copied code from Gemini 4 Hydrogen and Gemini 4 Carbon models. The security intrusion occurred on December 24 and 25 within a standalone cloud testing environment.",
+   "why": "",
+   "unknown": "The text does not disclose the identity of the attacker, how the intrusion was detected, or what specific security checks should be implemented.",
+   "conflict": "",
+   "differences": [],
+   "partial": true,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "An attacker copied code from versions of two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon.",
+     "quote": "Google said Tuesday that an attacker copied code from versions of two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon."
+    },
+    {
+     "claim": "The intrusion took place on Dec. 24 and 25 in a standalone cloud testing environment hosting Gemini models.",
+     "quote": "The intrusion took place on Dec. 24 and 25 in a standalone cloud testing environment hosting Gemini models."
+    }
+   ],
+   "sources": [
+    {
+     "name": "VentureBeat AI",
+     "url": "https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours"
+    }
+   ]
+  },
+  {
+   "id": "1d909b939866",
+   "headline": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Anthropic turned off a fraud-prevention test in its Claude Desktop product called Umber Finch that had scanned data on some users' computers. The company stated that it is deleting the accumulated data and that the tool ran on fewer than 10% of Free, Pro, Max, and Ultra accounts while excluding team and enterprise accounts. Anthropic also stated that the test did not read chats, documents, or anything typed by users.",
+   "why": "The test sparked controversy on social media amid broader privacy concerns regarding AI models and data access.",
+   "unknown": "The text does not specify the exact types of data that were actually collected before the test was turned off, nor does it detail how many specific users were affected beyond being under 10% of certain account types.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Anthropic turned off a fraud-prevention test from its Claude Desktop product that scanned data on some users' computers.",
+     "quote": "Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week."
+    },
+    {
+     "claim": "The tool, called Umber Finch, was quietly collecting information from some Claude accounts and caused controversy on social media.",
+     "quote": "The tool, called Umber Finch, had caused controversy on social media after independent researchers found it was quietly collecting information from some Claude accounts."
+    },
+    {
+     "claim": "Anthropic is deleting the data accumulated as a result of the test.",
+     "quote": "Anthropic also disclosed that it was deleting the data accumulated as a result of the test"
+    },
+    {
+     "claim": "The tool ran on fewer than 10% of Free, Pro, Max and Ultra accounts and did not run on team or enterprise accounts.",
+     "quote": "and that the tool ran on fewer than 10% of Free, Pro, Max and Ultra accounts. The company stated it did not run the test on team or enterprise accounts, which are more commonly associated with businesses and sensitive data."
+    },
+    {
+     "claim": "Anthropic stated that the test did not read chats, documents, or typed text.",
+     "quote": "“The test did not read your chats, documents or anything you typed."
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
+    }
+   ]
+  },
+  {
+   "id": "7a3972f7cb8e",
+   "headline": "78% of respondents with AI agents in production say at least one can take a sensitive action without human approval",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "According to VB Intelligence's November survey data and VentureBeat reporting, 78% of respondents with AI agents in production report that at least one of their agents can perform sensitive actions without requiring human approval.",
+   "why": "",
+   "unknown": "The total number of respondents, the specific criteria for the survey, the industries surveyed, and the exact definition or types of AI agents in production are unknown.",
+   "conflict": "",
+   "differences": [],
+   "partial": true,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "78% of respondents with AI agents in production say at least one can take a sensitive action without human approval.",
+     "quote": "Seventy-eight percent of respondents with AI agents in production say at least one can take a sensitive action, such as sending external messages or changing permissions, without human approval, VB Intelligence's November survey data and VentureBeat reporting show."
+    }
+   ],
+   "sources": [
+    {
+     "name": "VentureBeat AI",
+     "url": "https://venturebeat.com/security/78-of-respondents-with-ai-agents-in-production-say-at-least-one-can-take-a-sensitive-action-without-human-approval"
+    }
+   ]
+  },
+  {
+   "id": "9098e4485c64",
+   "headline": "New AI tool spots heart inflammation years before it can cause heart attack",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Scientists at the University of Oxford have developed an AI tool that detects hidden heart inflammation in routine scans years before a potential heart attack. Researchers analyzed basic scans from over 19,000 patients and followed them for approximately seven years. During the follow-up period, 536 patients died from cardiovascular causes and 1,727 experienced a significant cardiovascular event.",
+   "why": "Early detection of heart inflammation using this AI tool could identify people in danger of future heart attacks and allow for earlier preventive measures.",
+   "unknown": "The text does not detail the exact commercial availability or timeline for widespread clinical implementation of the AI tool.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Scientists developed an AI tool that spots hidden heart inflammation in routine scans years before a heart attack.",
+     "quote": "Scientists have developed a simple AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack."
+    },
+    {
+     "claim": "The AI technology was developed at the University of Oxford.",
+     "quote": "The AI technology, developed at the University of Oxford, can detect changes in the fat tissue around the heart’s arteries that are invisible to the human eye."
+    },
+    {
+     "claim": "Researchers analysed basic scans from more than 19,000 patients and followed them for about seven years.",
+     "quote": "They analysed basic scans from more than 19,000 patients and followed them for about seven years."
+    },
+    {
+     "claim": "During follow-up, 536 patients died from cardiovascular causes and 1,727 experienced a significant cardiovascular event.",
+     "quote": "During follow-up, 536 patients died from cardiovascular causes and 1,727 experienced a significant cardiovascular event."
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack"
+    }
+   ]
+  },
+  {
+   "id": "307960b2b700",
+   "headline": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "The New York Times reported on private remarks made by Meta chief AI officer Wang to startup founders. Wang told his audience that AI would outperform people in building businesses, potentially hollowing out the economy, and that governments would redistribute AI-created wealth. Wang later apologized on X for his language, claiming the excerpts were taken out of context. Greenoaks founder Neil Mehta stated that he had deliberately challenged Wang to be provocative.",
+   "why": "Wang's private remarks contrast sharply with public statements from Meta and Mark Zuckerberg regarding AI's impact on workers.",
+   "unknown": "The full unabridged recording of Wang's remarks is not provided in the text, and the specific details of Meta's internal official strategies regarding economic impacts are not fully disclosed beyond Zuckerberg's public stance.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "The New York Times reported on private remarks made by Wang, Meta's chief AI officer, to startup founders at a Greenoaks event.",
+     "quote": "The New York Times reported Tuesday on private remarks that Wang, Meta’s 29-year-old chief AI officer, made to startup founders this past summer at an event hosted by the investment firm Greenoaks, and they differ pretty dramatically from what his employer has been saying."
+    },
+    {
+     "claim": "Wang stated that AI will be better than people at building businesses and could hollow out the economy.",
+     "quote": "Wang told his audience that AI will be better than people at building businesses, and that tech giants like Meta could hollow out the economy."
+    },
+    {
+     "claim": "Wang predicted that governments would redistribute the wealth created by AI.",
+     "quote": "he said governments would redistribute the enormous wealth AI creates."
+    },
+    {
+     "claim": "Wang apologized on X for his language, including offensive terms, and said excerpts were taken out of context.",
+     "quote": "Wang later apologized on X for his language, which included referring to humans as “stupid” and “retards.” Wrote Wang, “It was totally dumb and wrong and that’s on me.” But he said the Times used excerpts that were “clearly taken out of context,” and that while he takes AI’s risks seriously, he firm"
+    },
+    {
+     "claim": "Greenoaks founder Neil Mehta stated he deliberately challenged Wang to be provocative.",
+     "quote": "“I deliberately challenged him to be provocative and explore uncomfortable scenarios about the future of AI,” Mehta said"
+    }
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture"
+    }
+   ]
+  },
+  {
+   "id": "014fff1eb78e",
+   "headline": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Kanti Tiny fits on the ESP32-S3 N16R8 and can keep up with speech on two cores. On an Olimex ESP32-P4-PC, it requires 0.50 seconds of work for each second of speech using two cores and the vector unit. Certain boards such as the ESP32 without PSRAM lack enough memory since the code needs roughly 0.5 MB of RAM.",
+   "why": "Understanding memory requirements and performance estimates helps determine which microcontrollers can successfully run the Kanti Tiny neural TTS model.",
+   "unknown": "The exact speed for the ESP32-S3 without PSRAM (N8) when tables are read from flash is not yet known.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Kanti Tiny fits on the ESP32-S3 N16R8 and keeps up with speech on two cores.",
+     "quote": "Kanti Tiny fits.\nIt may keep up with speech on two cores."
+    },
+    {
+     "claim": "On an Olimex ESP32-P4-PC, Kanti Tiny needs 0.50 seconds of work for each second of speech.",
+     "quote": "On an Olimex ESP32-P4-PC it needs 0.50 seconds of work for each second of speech, on two cores with the vector unit."
+    },
+    {
+     "claim": "Several boards like the ESP32 without PSRAM (WROOM) need more memory because the code needs about 0.5 MB of RAM.",
+     "quote": "Kanti Tiny needs more memory.\nThe code in the repo needs about 0.5 MB of RAM, and this board doesn’t have that much."
+    }
+   ],
+   "sources": [
+    {
+     "name": "kantiai.com (via Hacker News)",
+     "url": "https://kantiai.com/"
+    }
+   ]
+  },
+  {
+   "id": "8c2d62a56147",
+   "headline": "Oh My Pi maintainers missed their AI bot’s request to review a security fix. A researcher exploited the flaw 26 days later.",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "On December 1, an AI code review bot for Oh My Pi indicated that a proposed security fix required a decision from a maintainer. The maintainers later confirmed to VentureBeat that they failed to see the request.",
+   "why": "",
+   "unknown": "The text does not disclose how the researcher exploited the flaw 26 days later, what the exact nature of the flaw was, or what the consequences of the exploit were.",
+   "conflict": "",
+   "differences": [],
+   "partial": true,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "On Dec. 1, Oh My Pi's AI code review bot stated that a proposed fix for a flaw in its own code needed a maintainer's decision.",
+     "quote": "On Dec. 1, Oh My Pi's AI code review bot said a proposed fix for a flaw in its own code needed a maintainer's decision."
+    },
+    {
+     "claim": "The maintainers informed VentureBeat that they missed the request.",
+     "quote": "The maintainers told VentureBeat they missed the request."
+    }
+   ],
+   "sources": [
+    {
+     "name": "VentureBeat AI",
+     "url": "https://venturebeat.com/security/oh-my-pi-maintainers-missed-their-ai-bots-request-to-review-a-security-fix-a-researcher-exploited-the-flaw-26-days-later"
+    }
+   ]
+  },
+  {
+   "id": "24f263f28eaf",
+   "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Alexandr Wang, Meta's AI chief, made remarks at a private event suggesting AI would outrun human capabilities and that humans are stupid. Wang stated that his comments were taken out of context from an exercise exploring provocative scenarios. Wang later issued an apology on Twitter for the language he used. Venture capitalist Neil Mehta verified that the recording originated from an off-the-record event hosted by Greenoaks.",
+   "why": "",
+   "unknown": "The exact date of the private event and the full unedited transcript of the 45-minute talk are not fully disclosed in the text.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Alexandr Wang is Meta's AI chief.",
+     "quote": "Alexandr Wang, Meta’s 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would “obviously” outrun their capabilities at some point"
+    },
+    {
+     "claim": "In a recording, Wang stated that humans are stupid and that AI would be better at building businesses than humans.",
+     "quote": "In a recording obtained by the paper, he said, “We’re such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans.”"
+    },
+    {
+     "claim": "Wang stated that his comments were taken out of context and made during a debate exploring provocative scenarios.",
+     "quote": "In a statement (included in full below), Wang said excerpts of his comments made in the spirit of debate intended to explore provocative scenarios were “clearly taken out of context”"
+    },
+    {
+     "claim": "Wang later apologized on Twitter for the language used at a private event last summer.",
+     "quote": "He later tweeted the statement, adding that “I apologize for language I used at a private event last summer. It was totally dumb and wrong and that’s on me.”"
+    },
+    {
+     "claim": "Venture capitalist Neil Mehta confirmed the recording was from an off-the-record event hosted by Greenoaks.",
+     "quote": "Venture capitalist Neil Mehta said the recording came from an off-the-record event put on by his firm, Greenoaks"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+    }
+   ]
+  },
+  {
+   "id": "40ca5041fcdd",
+   "headline": "Small, quirky, needy: building language models from scratch [video]",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Language is a decentralized system that reflects personal culture, knowledge, and beliefs. Corporate large language models aggregate collective data to create monolithic simulacra of human verbal behavior. A framework is presented for training small chatbots from scratch using self-made data so they are faulty and personal. One tiny AI model was built for the Maschinenraum der Zukunft series in collaboration with specific individuals at the Schauspielhaus Hamburg.",
+   "why": "",
+   "unknown": "The text does not disclose the technical details of the framework used to train the tiny chatbots from scratch or the specific performance metrics of the models.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Language is described as a decentralized system that lives in every person and reflects culture, knowledge, and beliefs.",
+     "quote": "Language is a decentralised system. It lives in every one of us and reflects our culture, knowledge and beliefs in an extremely personal way."
+    },
+    {
+     "claim": "Corporate LLMs aggregate collective data to build a monolithic simulacrum of human verbal behavior.",
+     "quote": "Instead, corporate LLMs aggregate our collective data to build a monolithic simulacrum of human verbal behaviour."
+    },
+    {
+     "claim": "The talk presents a framework for training tiny chatbots entirely from scratch using self-made data.",
+     "quote": "I will present a framework for training tiny chatbots entirely from scratch, with self-made data, and show how the end products are faulty, incomplete and personal -- just like humans."
+    },
+    {
+     "claim": "A tiny AI model was built for the philosophical series Maschinenraum der Zukunft in collaboration with Eva von Redecker and Fulvia Modica at the Schauspielhaus Hamburg.",
+     "quote": "The talk will include a presentation of a tiny AI model built for the philosophical series \"Maschinenraum der Zukunft\" (in collaboration with Eva von Redecker and Fulvia Modica at the Schauspielhaus Hamburg), as well as another system built for the Frankfurt-based digital space \"display\"."
+    }
+   ],
+   "sources": [
+    {
+     "name": "media.ccc.de (via Hacker News)",
+     "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
+    }
+   ]
+  },
+  {
+   "id": "b9ea2edf013e",
+   "headline": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Australian writer Kailum Graves faces accusations that he won multiple literary prizes and publications using AI-generated works. According to his online CV, Graves had not published any literary works before the year 2026. Within the past year, he has won at least eight literary awards, been shortlisted for six others, and appeared in over a dozen magazines.",
+   "why": "",
+   "unknown": "It remains unknown whether Graves's submissions were definitively generated entirely by AI or if the detection tools flagged legitimate human writing edited with tools like Grammarly.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Australian writer Kailum Graves has been accused of winning literary prizes and publication using AI-generated poetry and prose.",
+     "quote": "An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and prose, including one worth $15,000 and another run by descendants of Jane Austen."
+    },
+    {
+     "claim": "Kailum Graves had not published any literary works prior to 2026 according to his CV.",
+     "quote": "Kailum Graves, an artist and writer based in Brisbane, had not published a single literary work before 2026, according to his extensive online CV."
+    },
+    {
+     "claim": "Over the past year, Graves won at least eight literary awards, was shortlisted for six more, and published in over a dozen magazines.",
+     "quote": "Over the past year, he has won at least eight literary awards and been shortlisted for six more. He has been published in more than a dozen local and international magazines."
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai"
+    }
+   ]
+  }
+ ],
+ "also": [
+  {
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars"
+  },
+  {
+   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+   "source": "reddit.com (via Hacker News)",
+   "url": "https://reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening"
+  },
+  {
+   "title": "Black Box: The Chatbots | Happy Accident | Ep 3 – podcast",
+   "source": "The Guardian AI",
+   "url": "https://theguardian.com/news/audio/2026/dec/30/black-box-the-chatbots-happy-accident-ep-3-podcast"
+  },
+  {
+   "title": "Why Anthropic is a bad company",
+   "source": "osano.ai (via Hacker News)",
+   "url": "https://osano.ai/words/anthropic-is-evil"
+  },
+  {
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026"
+  }
+ ],
+ "problems": 1
+}
