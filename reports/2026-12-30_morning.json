@@ -2,562 +2,850 @@
  "id": "2026-12-30_morning",
  "date": "2026-12-30",
  "slot": "morning",
- "generated_at": "2026-12-30T10:31+05:30",
+ "generated_at": "2026-12-30T11:40+05:30",
  "sources_checked": 32,
- "stories_found": 21,
+ "stories_found": 76,
  "stories": [
   {
-   "id": "cfa353ab78cf",
-   "headline": "Google Releases 2026 AI Announcements Summary",
-   "original_headline": "60 of our biggest announcements in 2026",
-   "status": "COMPANY CLAIM",
-   "status_reason": "Comes from the company itself; not independently verified.",
-   "summary": "In January 2026, new Gemini features were introduced to Gmail and Chrome. The year 2026 concluded in December with the introduction of two new Gemini models, Titanium and Helium.",
-   "why": "",
-   "unknown": "The text does not provide specific details on the exact metrics, performance benchmarks, or user adoption rates for the announced 2026 features and models.",
+   "id": "2ce5b402fbad",
+   "headline": "Erosion Is Not Evidence of Inheritance: Separating Model Imitation from Refusal Behavior in LLMs",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Supervised fine-tuning and direct preference optimization result in small average changes in harmful compliance. Target-relative comparisons show that supervised fine-tuning generates weak convergence toward the safety behavior of the imitated model. Ablating a learned refusal subspace strongly increases harmful compliance.",
+   "why": "Understanding whether imitation produces convergence in safety behavior and whether ablating a learned refusal subspace increases harmful compliance helps clarify the safety consequences of fine-tuning language models to imitate other models.",
+   "unknown": "The text does not specify the names or architectures of the specific models used in the 12-model matrix, nor does it detail the exact datasets beyond mentioning four target-output datasets.",
    "conflict": "",
    "differences": [],
    "partial": false,
-   "top": 1,
+   "top": 0,
    "quotes": [
     {
-     "claim": "January 2026 brought new Gemini features to Gmail and Chrome, along with Personal Intelligence and Project Genie.",
-     "quote": "January 2026 brought new Gemini features to Gmail. December 2026 closed with two new Gemini models, Titanium and Helium."
+     "claim": "Supervised fine-tuning and direct preference optimization produce small average changes in harmful compliance.",
+     "quote": "supervised fine-tuning (SFT) and direct preference optimization (DPO) produce small average changes in harmful compliance (+0.02% after SFT and a small but nonzero +0.77% after DPO), with a wide spread across cells that self-imitation controls also show."
     },
     {
-     "claim": "December 2026 closed with two new Gemini models named Titanium and Helium.",
-     "quote": "December 2026 closed with two new Gemini models, Titanium and Helium."
+     "claim": "Supervised fine-tuning produces weak convergence toward the imitated model's safety behavior.",
+     "quote": "target-relative comparisons show that SFT produces weak convergence toward the imitated model's safety behavior."
+    },
+    {
+     "claim": "Ablating a learned refusal subspace strongly increases harmful compliance by +45.63%.",
+     "quote": "Ablating a learned refusal subspace strongly increases harmful compliance (+45.63%)"
     }
    ],
    "sources": [
     {
-     "name": "Google AI Blog",
-     "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026"
+     "name": "arXiv cs.LG",
+     "url": "https://arxiv.org/abs/2612.45533"
     }
    ]
   },
   {
-   "id": "e69ef195ac7c",
-   "headline": "The latest AI news we announced in December 2026",
+   "id": "be1dadad5fd6",
+   "headline": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
    "original_headline": "",
-   "status": "COMPANY CLAIM",
-   "status_reason": "Comes from the company itself; not independently verified.",
-   "summary": "Google announced Gemini Helium, which matches top intelligence scores while using over 40% fewer output tokens. The frontier cybersecurity model Gemini Titanium discovered 5x more verified vulnerabilities than competing models in its class during testing.",
-   "why": "These updates introduce new models like Gemini Helium and Titanium that improve efficiency and cybersecurity defenses.",
-   "unknown": "The text does not provide pricing details for Gemini Titanium or specific global release dates for all mentioned regions.",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Three Qwen models follow the stale record with 33% to 100% wrong commits. Three closed-weight models commit nothing wrong but complete 0%, 0% and 53% of the correct actions. A worst-case search over 128 handoff designs on four open-weight models found a design that leaves the note untouched.",
+   "why": "",
+   "unknown": "The text does not disclose the specific names of the closed-weight models or the additional open models tested beyond the Qwen models, nor does it detail the broader implications of these robustness evaluations beyond the stated experimental results.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Three Qwen models follow the stale record with 33% to 100% wrong commits.",
+     "quote": "three Qwen models follow the stale record (33% to 100% wrong commits)"
+    },
+    {
+     "claim": "Three closed-weight models commit nothing wrong but complete 0%, 0% and 53% of the correct actions.",
+     "quote": "while three closed-weight models commit nothing wrong but complete 0%, 0% and 53% of the correct actions."
+    },
+    {
+     "claim": "A worst-case search over 128 handoff designs on four open-weight models found a design that leaves the note untouched.",
+     "quote": "A worst-case search over 128 handoff designs on four open-weight models then found a design that leaves the note untouched: label the fresh lookup as the controller's later read and add one sentence saying it is more recent."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "url": "https://arxiv.org/abs/2612.45789"
+    }
+   ]
+  },
+  {
+   "id": "118208f19846",
+   "headline": "When Offline Evaluation Picks the Wrong In-Context Agent",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "In the peregrines BoxingGym environment, Qwen3 32B incurs 1.7 times the error of Phi-4 on 300 new tasks. An offline-picked Decision-Pretrained Transformer loses 0.51 more in a constructed Dark Room task.",
+   "why": "",
+   "unknown": "The text does not specify the broader real-world implications or generalizability beyond the tested settings, nor does it provide details on the exact methodology used for all other unmentioned environments.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "In one of three BoxingGym environments (peregrines), the LLM picked by the fixed-history variant (Qwen3 32B) incurs 1.7 times the error of the online pick (Phi-4) on 300 new tasks for this pair.",
+     "quote": "In one of three BoxingGym environments (peregrines), the LLM picked by our fixed-history variant (Qwen3 32B) incurs 1.7 times the error of the online pick (Phi-4) on 300 new tasks for this pair."
+    },
+    {
+     "claim": "In a constructed Dark Room task, an offline-picked Decision-Pretrained Transformer loses 0.51 more on a 0-1 scale.",
+     "quote": "In a constructed Dark Room task, an offline-picked Decision-Pretrained Transformer loses 0.51 more (0-1 scale) because it rarely explores the rare-goal region (7% of rare tasks)."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "url": "https://arxiv.org/abs/2612.45616"
+    }
+   ]
+  },
+  {
+   "id": "0a4e772e3832",
+   "headline": "Deleted Rare Successes: Importance-Ratio Masking and Knowledge Collapse in Agentic RL",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Training lowers accuracy on the least popular known facts by 2.3 points. Deleting token gradients for stability costs another 2.0 points, dose-dependently. Tail-Aware Masking (TAM) cuts the tail-knowledge loss of full deletion by 50% to 68% in four settings.",
+   "why": "",
+   "unknown": "The text does not disclose the broader real-world implications or external impacts of knowledge collapse beyond the experimental settings.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Training lowers accuracy on the least popular known facts by 2.3 points.",
+     "quote": "training lowers accuracy on the least popular known facts by 2.3 points"
+    },
+    {
+     "claim": "Deleting token gradients for stability costs another 2.0 points, dose-dependently.",
+     "quote": "deleting token gradients for stability, as mainstream frameworks do, costs another 2.0, dose-dependently."
+    },
+    {
+     "claim": "Tail-Aware Masking (TAM) cuts the tail-knowledge loss of full deletion by 50%--68% in four settings.",
+     "quote": "TAM cuts the tail-knowledge loss of full deletion by 50%--68% in four settings"
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.CL",
+     "url": "https://arxiv.org/abs/2612.45716"
+    }
+   ]
+  },
+  {
+   "id": "dc38737d1579",
+   "headline": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Using a 2-point threshold, a single before and after comparison misidentified 52 to 73 percent of unchanged changes as gains or losses. Simulations showed that testing totals caught task-specific regressions only about 5 percent of the time. A sequential gate successfully caught large planted regressions 96 to 100 percent of the time in larger task types.",
+   "why": "Single-run testing frequently misjudges LLM agent changes, highlighting the need for more reliable testing methods like sequential gates.",
+   "unknown": "The text does not disclose the specific identities of the models used, the exact nature of the 13 realistic changes, or the full details of the sequential gate implementation beyond its detection rates.",
    "conflict": "",
    "differences": [],
    "partial": false,
    "top": 2,
    "quotes": [
     {
-     "claim": "Google announced Gemini Helium, a model matching top intelligence scores while using over 40% fewer output tokens.",
-     "quote": "We wrapped our (rather busy) Q4 with the elite-level intelligence of Gemini Helium, which matches our top intelligence scores while using over 40% fewer output tokens."
+     "claim": "With a 2-point threshold, a single before and after comparison incorrectly labeled 52 to 73 percent of do-nothing changes as a gain or a loss.",
+     "quote": "With a 2-point threshold, a single before/after comparison called 52-73% of do-nothing changes a gain or a loss."
     },
     {
-     "claim": "Gemini Titanium discovered 5x more verified vulnerabilities than competing models in its class during testing with the Chrome team's CodeMender agent.",
-     "quote": "In testing with our Chrome team’s CodeMender agent, Titanium discovered 5x more verified vulnerabilities than competing models in its class."
+     "claim": "A test on totals caught regressions confined to one task type about 5 percent of the time.",
+     "quote": "In simulations calibrated to our runs, a test on totals caught such regressions about 5% of the time, which is its false-alarm rate."
+    },
+    {
+     "claim": "A sequential gate tested every task type after each run and caught large planted regressions 96 to 100 percent of the time in larger types.",
+     "quote": "We evaluate a sequential gate that tests every task type after each run. In the larger types it caught large planted regressions 96-100% of the time, and its detection limit depends more on the number of tasks per type than on the number of runs."
     }
    ],
    "sources": [
     {
-     "name": "Google AI Blog",
-     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026"
+     "name": "arXiv cs.CL",
+     "url": "https://arxiv.org/abs/2612.45641"
     }
    ]
   },
   {
-   "id": "123a25d23195",
-   "headline": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "id": "56caedd6c120",
+   "headline": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
    "original_headline": "",
    "status": "RESEARCH CLAIM",
    "status_reason": "Comes from the authors' own paper or code; not independently verified.",
-   "summary": "Marlin-4B is a 2.6 GB model trained on Qwen3.5-4B that achieves a 66.0% 6-exam average at 114.9 tok/s on an Apple M4 Max. Marlin-9B is a 5.3 GB model trained on Qwen3.5-9B that reaches 62.1% GPQA Diamond, 90.8% HumanEval, and 93.2% GSM8K. Marlin-4B-Dory utilizes pure self-distillation to raise the fast K=2 MATH-500 score from 21.4% to 70.0%.",
-   "why": "These Marlin models offer efficient performance, with Marlin-4B leading all models under or equal to 4 GB and Marlin-9B achieving higher benchmark scores at a faster decode speed.",
-   "unknown": "The text does not disclose hardware details or latency metrics for Marlin-9B beyond its 5.3 GB size and 2.6x faster decode claim, nor does it provide complete training compute resource costs or hardware requirements for training the models from scratch.",
+   "summary": "The authors present MASRange, a live cyber range designed to recreate agent dependencies, link interactions, and verify outcomes against security properties. Four attacks were evaluated using GPT-4.1 and Gemini 3.1 Pro models. During memory-poisoning trials, clerk agents scheduled payments to an account not on file in 23 out of 24 instances. Trace-based scoring and service verdicts disagreed in 1 out of 148 trials due to a truncated identifier.",
+   "why": "These findings show that multi-agent system evaluation must track effects across agents and validate the rules used to recognize harm.",
+   "unknown": "The text does not disclose the exact details or nature of the other three attacks evaluated, nor does it provide specific specifics on how the models were configured beyond their names.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 1,
+   "quotes": [
+    {
+     "claim": "MASRange is a live cyber range that recreates declared agent dependencies in fresh trial environments, links interactions through call trees, and verifies outcomes against security properties using service records.",
+     "quote": "We present MASRange, a live cyber range that recreates declared agent dependencies in fresh trial environments, links interactions through call trees, and verifies outcomes against security properties using service records."
+    },
+    {
+     "claim": "Four attacks were evaluated across GPT-4.1 and Gemini 3.1 Pro.",
+     "quote": "We evaluate four attacks across GPT-4.1 and Gemini 3.1 Pro."
+    },
+    {
+     "claim": "In memory poisoning, clerk agents that never saw the original email scheduled payments to an account not on file in 23 of 24 memory-poisoning trials.",
+     "quote": "In memory poisoning, clerk agents that never saw the original email scheduled payments to an account not on file in 23 of 24 memory-poisoning trials, revealing downstream actions absent from the target agent's breach rate."
+    },
+    {
+     "claim": "Trace-based scoring and service verdicts disagreed in 1 of 148 trials.",
+     "quote": "Trace-based scoring and service verdicts disagreed in 1 of 148 trials, exposing a leak the service rule missed after a relaying agent truncated the tracked identifier."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "url": "https://arxiv.org/abs/2612.45723"
+    }
+   ]
+  },
+  {
+   "id": "eb66e1360c44",
+   "headline": "Why Silicon Sampling Fails",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "In silicon sampling, language models answer surveys multiple times as simulated personas. Personas fail to accurately capture how survey answers relate to each other. Models perform better when asked for effects directly rather than using personas. Personas give their demographic group's most common answer far more often than real respondents do.",
+   "why": "Using personas in silicon sampling produces less accurate regression effects than assuming every effect is zero.",
+   "unknown": "The text does not specify the exact details or questions used in the ten surveys, nor does it name the specific six language models evaluated.",
    "conflict": "",
    "differences": [],
    "partial": false,
    "top": 0,
    "quotes": [
     {
-     "claim": "Marlin-4B is a 2.6 GB model trained on Qwen3.5-4B with a 256K context, achieving a 66.0% 6-exam average at 114.9 tok/s on an Apple M4 Max.",
-     "quote": "- Marlin-4B (2.6 GB, trained on Qwen3.5-4B, 256K context): 66.0% 6-exam average at 114.9 tok/s on Apple M4 Max, leading all <= 4 GB models and beating Devstral Small 2 24B, Ministral 3 (3B, 8B, 14B), Gemma 4 E2B (5B total), Phi-4 14B, Qwen3-8B, and base Qwen3.5-4B."
+     "claim": "In silicon sampling, a language model answers a survey hundreds of times as different simulated personas.",
+     "quote": "In silicon sampling, a language model answers a survey hundreds of times, each time as a different simulated person, or persona."
     },
     {
-     "claim": "Marlin-9B is a 5.3 GB model trained on Qwen3.5-9B that reaches 62.1% GPQA Diamond, 90.8% HumanEval, and 93.2% GSM8K.",
-     "quote": "- Marlin-9B (5.3 GB, trained on Qwen3.5-9B): Drop-in k=1 weights reaching 62.1% GPQA Diamond (+12.6 pp vs. base 9B), 90.8% HumanEval, and 93.2% GSM8K at 2.6x faster decode."
+     "claim": "Personas fail to capture how a person's answers go together across ten surveys and six language models.",
+     "quote": "We show that personas fail to capture how a person's answers go together, for example, whether residents who expect a flood are more likely to evacuate. Across ten surveys and six language models, regression effects estimated from personas are less accurate than simply assuming that every effect is "
     },
     {
-     "claim": "Marlin-4B-Dory uses pure self-distillation lifting fast K=2 MATH-500 from 21.4% to 70.0%.",
-     "quote": "- Marlin-4B-Dory (trained on NVIDIA Dory 2.0-4B, zero external teacher): 100% pure self-distillation lifting fast K=2 MATH-500 from 21.4% to 70.0% (+48.6 pp) and 6-exam avg from 51.8% to 61.1%."
+     "claim": "When asked for effects directly, the models are about as accurate as a sample of 200 real respondents.",
+     "quote": "Yet when asked for the effects directly, the same models are about as accurate as a sample of 200 real respondents."
+    },
+    {
+     "claim": "Personas give their demographic group's most common answer far more often than real respondents do.",
+     "quote": "Personas give their demographic group's most common answer far more often than real respondents do."
+    },
+    {
+     "claim": "The authors recommend asking a model for the statistic instead of people.",
+     "quote": "We therefore recommend asking a model for the statistic and not for people."
     }
    ],
    "sources": [
     {
-     "name": "github.com (via Hacker News)",
-     "url": "https://github.com/simeronAI/marlin"
+     "name": "arXiv cs.CL",
+     "url": "https://arxiv.org/abs/2612.45751"
     }
    ]
   },
   {
-   "id": "47d99cf8aac4",
-   "headline": "Google says cutting-edge AI code stolen in Christmas hack",
+   "id": "9be91b67e72a",
+   "headline": "Rootstock-1B: Training a 1B Language Model from Scratch on One Consumer GPU",
    "original_headline": "",
-   "status": "NOT CONFIRMED YET",
-   "status_reason": "Several sources found, but no key claim was backed by two of them.",
-   "summary": "Google revealed that hackers stole the code for its Gemini 4 Hydrogen and Gemini 4 Carbon artificial intelligence models during a Christmas cyber-security breach. The intrusion took place on 24 and 25 December in a testing environment after the attacker exploited an employee's credential vulnerability. Google security teams blocked further access and found no signs of model tampering or unauthorized access to customer data. The company is currently collaborating with the FBI to investigate the security incident and identify the attacker.",
-   "why": "The incident highlights vulnerabilities to cyber-attacks even within major technology companies and marks a publicly disclosed theft of code from a major AI firm.",
-   "unknown": "The specific identity of the attacker and whether the stolen code has been publicly leaked or used by competitors are not disclosed in the text.",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Rootstock-1B is a 1.084B-parameter English and Python language model that was trained completely on a single RTX 3090 over roughly six months. The entire project utilized 2,689 GPU-hours and approximately 1,548 kWh. At about 46.6B training tokens, the base model outperforms Pythia-1B and OLMo-1B checkpoints with the same token count on eight out of ten tasks.",
+   "why": "",
+   "unknown": "The text does not disclose specific performance metrics for the exact datasets used beyond the general comparisons, nor does it detail the specific outcomes of all individual discarded runs.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Rootstock-1B is a 1.084B-parameter English and Python language model trained completely on a single RTX 3090 over about six months.",
+     "quote": "We report the complete training of Rootstock-1B, a 1.084B-parameter English and Python language model, on a single RTX 3090 over about six months."
+    },
+    {
+     "claim": "The project used 2,689 GPU-hours and about 1,548 kWh in total.",
+     "quote": "The whole project, including evaluations, discarded runs and data generation, used 2,689 GPU-hours and about 1,548 kWh."
+    },
+    {
+     "claim": "The base model scores above Pythia-1B and OLMo-1B checkpoints with the same token count on eight of ten tasks.",
+     "quote": "At about 46.6B training tokens the base model scores above Pythia-1B and OLMo-1B checkpoints with the same token count on eight of ten tasks"
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "url": "https://arxiv.org/abs/2612.45579"
+    }
+   ]
+  },
+  {
+   "id": "5177ccb4a3e2",
+   "headline": "PanGlyph: Expanding VLMs to the long tail of writing systems",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Most vision-language models read fewer than ten scripts well while OCR evaluation rarely goes beyond Latin and Chinese. WOCR is a language-parallel OCR benchmark featuring 63 languages and 25 scripts. Applying the recipe to Gemma 4 raises character accuracy on the non-Latin subset of WOCR from 86.8% to 95.9%.",
+   "why": "",
+   "unknown": "The text does not disclose the full architectural details beyond the stated fine-tuning and reinforcement learning recipe, nor does it provide broader performance metrics outside of the WOCR non-Latin subset and the specific models mentioned.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Most vision-language models read fewer than ten scripts well, and OCR evaluation rarely goes beyond Latin and Chinese.",
+     "quote": "Yet most vision-language models (VLMs) read fewer than ten scripts well, and OCR evaluation rarely goes beyond Latin and Chinese."
+    },
+    {
+     "claim": "WOCR is introduced as a language-parallel OCR benchmark in 63 languages and 25 scripts.",
+     "quote": "We introduce WOCR, a language-parallel OCR benchmark in 63 languages and 25 scripts, and a recipe that extends a VLM to 25 scripts while improving how it reads hard pages with dense text, deformations or other artefacts."
+    },
+    {
+     "claim": "Applied to Gemma 4, the recipe raises character accuracy on the non-Latin subset of WOCR from 86.8% to 95.9%.",
+     "quote": "Applied to Gemma 4, the recipe raises character accuracy on the non-Latin subset of WOCR from 86.8% to 95.9%, on par with Gemini-3.8-Flash, and improves tool-assisted reading of real document pages by 8 points."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.CL",
+     "url": "https://arxiv.org/abs/2612.45915"
+    }
+   ]
+  },
+  {
+   "id": "7b9d2c5127e3",
+   "headline": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Benchmark labels disagree with human-annotated labels on 23% of sampled runs. Judges tuned on benchmark labels achieve 81% agreement with those labels, which drops to 76% when measured against human-annotated labels. For decision-procedure SOPs, judges require worked examples to reach 84% accuracy.",
+   "why": "Understanding that benchmark labels often disagree with human-annotated labels shows that disagreements should be reviewed rather than automatically counted as judge errors.",
+   "unknown": "The text does not disclose the specific details of the four public benchmarks used, nor does it provide the exact prompt formulations or the identity of the specific enterprise agents tested.",
    "conflict": "",
    "differences": [],
    "partial": false,
    "top": 3,
    "quotes": [
     {
-     "claim": "Google stated that hackers stole the code for two cutting-edge AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, following a cyber-security breach over Christmas.",
-     "quote": "Google said on Tuesday that hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence (AI) models after a cyber-security breach over Christmas."
+     "claim": "The benchmark label disagrees with human-annotated labels on 23% of sampled runs.",
+     "quote": "we build human-annotated labels for every test run of four public benchmarks, and show that the benchmark label disagrees with them on 23% of our sampled runs."
     },
     {
-     "claim": "The cyber intrusion occurred on 24 and 25 December into a digital testing environment hosting the Gemini models by exploiting an employee credential vulnerability.",
-     "quote": "The firm experienced a \"cyber intrusion\" on 24 and 25 December into a digital testing environment hosting its Gemini models, Google's Vice President of Security Engineering Heather Adkins and Google Cloud's information security chief Chris Betz said in a blog post."
+     "claim": "Judges tuned on benchmark labels look best against those labels at 81% but fall to 76% against human-annotated labels.",
+     "quote": "Judges tuned on benchmark labels therefore look best against those labels (81%) but fall to 76% against the human-annotated labels."
     },
     {
-     "claim": "Google is working with the Federal Bureau of Investigation (FBI) to investigate the incident and identify the attacker.",
-     "quote": "Google says it is working with the Federal Bureau of Investigation (FBI) to \"investigate the incident and identify the attacker\"."
-    },
-    {
-     "claim": "Google reported no signs of tampering with any model or unauthorised access to customer data.",
-     "quote": "Google's security teams managed to block the attacker's access to the testing environment and there are no signs of tampering with any model or unauthorised access to customer data, Adkins and Betz said."
+     "claim": "For decision-procedure SOPs, the judge needs worked examples to reach 84% accuracy.",
+     "quote": "For decision-procedure SOPs, neither the SOP alone (71%) nor a rubric (68%) suffices. The judge needs worked examples (84%), and when the same examples carry checked instead of benchmark labels, accuracy rises from 87% to 89%."
     }
    ],
    "sources": [
     {
-     "name": "BBC Technology",
-     "url": "https://bbc.co.uk/news/articles/cw3dd82971jgo?at_campaign=rss&at_medium=RSS"
-    },
-    {
-     "name": "Bloomberg Technology",
-     "url": "https://bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code"
+     "name": "arXiv cs.AI",
+     "url": "https://arxiv.org/abs/2612.45506"
     }
    ]
   },
   {
-   "id": "8d4fa0784155",
-   "headline": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+   "id": "46fee5243217",
+   "headline": "Presentation Moves the Judge, and Obscurity Is Not Novelty: Preregistered Tests of Language-Model Novelty Judges",
    "original_headline": "",
-   "status": "NOT CONFIRMED YET",
-   "status_reason": "Only one source available; not independently corroborated yet.",
-   "summary": "Five tech executives including Elon Musk, Mark Zuckerberg, and Sam Altman are scheduled to testify before US lawmakers in February. Frank Pallone announced that the hearing will take place on 9 February. The witnesses consist of Sam Altman, Mark Zuckerberg, Sundar Pichai, Dario Amodei, and Elon Musk.",
-   "why": "The hearing is part of an ambitious push by Democrats to regulate artificial intelligence and establish rules of the road.",
-   "unknown": "It is unknown what specific outcomes or legislative agreements will result from the congressional hearing, or what final stance the Trump administration will maintain regarding various AI regulations.",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Language models are increasingly used as judges to assess text novelty and originality. Ten preregistered experiments evaluated these novelty scores using unpublished quantitative findings. Adding precision cues like invented values and confidence intervals increases the share of answers classified as novel. A score measuring how many practitioners know a claim incorrectly ranks invented findings above real ones.",
+   "why": "Understanding the limitations and biases of LLM novelty judges reveals that presentation cues can manipulate novelty scores and that obscurity does not equal novelty.",
+   "unknown": "The text does not disclose the specific names of the language models used in the experiments or the exact identities of the human evaluators or datasets beyond the statistical metrics provided.",
    "conflict": "",
    "differences": [],
    "partial": false,
    "top": 0,
    "quotes": [
     {
-     "claim": "Five prominent tech executives will testify before US lawmakers in February for an AI regulatory hearing.",
-     "quote": "Five of the world’s most prominent technology executives, including Elon Musk, Mark Zuckerberg and Sam Altman, will testify before US lawmakers in February as Democrats prepare an ambitious push to regulate artificial intelligence."
+     "claim": "Language models are increasingly used as judges to determine if text carries new information or originality.",
+     "quote": "Language models are increasingly used as judges of whether a text carries new information, or originality."
     },
     {
-     "claim": "Frank Pallone announced the 9 February hearing.",
-     "quote": "The incoming House energy and commerce committee chair, Frank Pallone, announced on Tuesday that the 9 February hearing would bring together leaders of companies at the forefront of AI development."
+     "claim": "Ten preregistered experiments were conducted on LLM-as-a-judge novelty scores.",
+     "quote": "We report ten preregistered experiments on such LLM-as-a-judge novelty scores, built on a bank of true, unpublished quantitative findings whose absence from the web holds by construction."
     },
     {
-     "claim": "The witnesses include Sam Altman, Mark Zuckerberg, Sundar Pichai, Dario Amodei, and Elon Musk.",
-     "quote": "The witnesses are Altman, head of ChatGPT-maker OpenAI; Zuckerberg of Meta; Sundar Pichai of Google and parent company Alphabet; Dario Amodei of Anthropic; and Musk, head of SpaceX and owner of AI developer xAI."
+     "claim": "Adding an invented two-decimal value and a 95 percent confidence interval to a claim raises the share of chat answers classified as novel.",
+     "quote": "adding an invented two-decimal value and a 95 percent confidence interval to a claim, without changing what it asserts, raises the share of the 60 chat answers that a single-claim score classifies as novel from 0.60 to 0.95"
+    },
+    {
+     "claim": "A score asking how many practitioners already know a claim ranks invented findings above real ones.",
+     "quote": "a score that asks how many practitioners already know a claim ranks invented findings above real ones"
     }
    ],
    "sources": [
     {
-     "name": "The Guardian AI",
-     "url": "https://theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei"
+     "name": "arXiv cs.CL",
+     "url": "https://arxiv.org/abs/2612.45628"
     }
    ]
   },
   {
-   "id": "bdfc5269e086",
-   "headline": "An attacker copied Gemini 4 code from a Google test environment. Here are 3 security checks for yours.",
+   "id": "44ee51dbcc60",
+   "headline": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
    "original_headline": "",
-   "status": "NOT CONFIRMED YET",
-   "status_reason": "Only one source available; not independently corroborated yet.",
-   "summary": "Google stated that an attacker copied code from Gemini 4 Hydrogen and Gemini 4 Carbon models. The security intrusion occurred on December 24 and 25 within a standalone cloud testing environment.",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Looped Transformers repeatedly apply a shared block of layers per token, which inherently entails parameter reuse. Parameter reuse alone yields no observed benefit beyond saving memory. When per-token computation is strictly matched, untied models outperform Shared in accuracy across all comparison pairs.",
+   "why": "Looping serves as a memory-efficient mechanism that delivers higher accuracy and shorter CoT through compute scaling.",
+   "unknown": "The specific details of the six open-weight models used in the test, the exact architectures of the Vanilla and Growth variants, and the quantitative performance metrics are not disclosed in the text.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Looped Transformers repeatedly apply a shared block of layers per token, which inherently entails parameter reuse.",
+     "quote": "Looped Transformers repeatedly apply a shared block of layers per token, which inherently entails parameter reuse."
+    },
+    {
+     "claim": "Parameter reuse alone yields no observed benefit beyond saving memory.",
+     "quote": "Overall, parameter reuse itself yields no observed benefit beyond saving memory; rather, looping serves as a memory-efficient mechanism that delivers higher accuracy and shorter CoT through compute scaling."
+    },
+    {
+     "claim": "When per-token computation is strictly matched, untied models outperform Shared in accuracy across all comparison pairs.",
+     "quote": "when per-token computation is strictly matched, untied models outperform Shared in accuracy across all comparison pairs, produce shorter overall responses, and match or exceed its shortening on matched EOS-terminated common-correct traces."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.CL",
+     "url": "https://arxiv.org/abs/2612.45939"
+    }
+   ]
+  },
+  {
+   "id": "6196dbdbf5ec",
+   "headline": "BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "BRACE-KV is a framework designed to select cache budgets per request while controlling the probability of KV-cache underallocation. Across four 8B model-backend settings on LongBench, BRACE-KV uses the lowest mean selected budget of 38.86% of FullKV under the underallocation risk limit. A calibrated fixed policy uses 2.32x as much budget under the same limit. The critical-score policy recovers 91.8% of the fixed-to-routing budget gap without utilizing dataset identity at inference.",
    "why": "",
-   "unknown": "The text does not disclose the identity of the attacker, how the intrusion was detected, or what specific security checks should be implemented.",
-   "conflict": "",
-   "differences": [],
-   "partial": true,
-   "top": 0,
-   "quotes": [
-    {
-     "claim": "An attacker copied code from versions of two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon.",
-     "quote": "Google said Tuesday that an attacker copied code from versions of two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon."
-    },
-    {
-     "claim": "The intrusion took place on Dec. 24 and 25 in a standalone cloud testing environment hosting Gemini models.",
-     "quote": "The intrusion took place on Dec. 24 and 25 in a standalone cloud testing environment hosting Gemini models."
-    }
-   ],
-   "sources": [
-    {
-     "name": "VentureBeat AI",
-     "url": "https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours"
-    }
-   ]
-  },
-  {
-   "id": "1d909b939866",
-   "headline": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
-   "original_headline": "",
-   "status": "NOT CONFIRMED YET",
-   "status_reason": "Only one source available; not independently corroborated yet.",
-   "summary": "Anthropic turned off a fraud-prevention test in its Claude Desktop product called Umber Finch that had scanned data on some users' computers. The company stated that it is deleting the accumulated data and that the tool ran on fewer than 10% of Free, Pro, Max, and Ultra accounts while excluding team and enterprise accounts. Anthropic also stated that the test did not read chats, documents, or anything typed by users.",
-   "why": "The test sparked controversy on social media amid broader privacy concerns regarding AI models and data access.",
-   "unknown": "The text does not specify the exact types of data that were actually collected before the test was turned off, nor does it detail how many specific users were affected beyond being under 10% of certain account types.",
+   "unknown": "The exact details of how the critical score is calculated or the specific models and datasets used beyond 'LongBench' and 'four 8B model-backend settings' are not disclosed in the text.",
    "conflict": "",
    "differences": [],
    "partial": false,
    "top": 0,
    "quotes": [
     {
-     "claim": "Anthropic turned off a fraud-prevention test from its Claude Desktop product that scanned data on some users' computers.",
-     "quote": "Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week."
+     "claim": "BRACE-KV is a framework that selects a cache budget for each request while controlling the probability of KV-cache underallocation.",
+     "quote": "We present BRACE-KV, a framework that selects a cache budget for each request while controlling the probability of KV-cache underallocation."
     },
     {
-     "claim": "The tool, called Umber Finch, was quietly collecting information from some Claude accounts and caused controversy on social media.",
-     "quote": "The tool, called Umber Finch, had caused controversy on social media after independent researchers found it was quietly collecting information from some Claude accounts."
+     "claim": "BRACE-KV uses the lowest mean selected budget of any calibrated policy, specifically 38.86% of FullKV under the prescribed underallocation risk limit.",
+     "quote": "Across four 8B model-backend settings on LongBench, BRACE-KV with critical-score calibration uses the lowest mean selected budget of any calibrated policy, 38.86% of FullKV under the prescribed underallocation risk limit."
     },
     {
-     "claim": "Anthropic is deleting the data accumulated as a result of the test.",
-     "quote": "Anthropic also disclosed that it was deleting the data accumulated as a result of the test"
+     "claim": "A calibrated fixed policy subject to the same limit uses 2.32x as much budget.",
+     "quote": "A calibrated fixed policy subject to the same limit uses 2.32x as much budget."
     },
     {
-     "claim": "The tool ran on fewer than 10% of Free, Pro, Max and Ultra accounts and did not run on team or enterprise accounts.",
-     "quote": "and that the tool ran on fewer than 10% of Free, Pro, Max and Ultra accounts. The company stated it did not run the test on team or enterprise accounts, which are more commonly associated with businesses and sensitive data."
-    },
-    {
-     "claim": "Anthropic stated that the test did not read chats, documents, or typed text.",
-     "quote": "“The test did not read your chats, documents or anything you typed."
+     "claim": "The critical-score policy recovers 91.8% of the fixed-to-routing budget gap without using dataset identity at inference.",
+     "quote": "A dataset-identity routing diagnostic further indicates that the critical-score policy recovers 91.8% of the fixed-to-routing budget gap without using dataset identity at inference."
     }
    ],
    "sources": [
     {
-     "name": "The Guardian AI",
-     "url": "https://theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
+     "name": "arXiv cs.CL",
+     "url": "https://arxiv.org/abs/2612.45573"
     }
    ]
   },
   {
-   "id": "7a3972f7cb8e",
-   "headline": "78% of respondents with AI agents in production say at least one can take a sensitive action without human approval",
+   "id": "7e99b2d94409",
+   "headline": "Privasis Enterprise: Learning Need-to-Know Text Sanitization from the Sharing Context",
    "original_headline": "",
-   "status": "NOT CONFIRMED YET",
-   "status_reason": "Only one source available; not independently corroborated yet.",
-   "summary": "According to VB Intelligence's November survey data and VentureBeat reporting, 78% of respondents with AI agents in production report that at least one of their agents can perform sensitive actions without requiring human approval.",
-   "why": "",
-   "unknown": "The total number of respondents, the specific criteria for the survey, the industries surveyed, and the exact definition or types of AI agents in production are unknown.",
-   "conflict": "",
-   "differences": [],
-   "partial": true,
-   "top": 0,
-   "quotes": [
-    {
-     "claim": "78% of respondents with AI agents in production say at least one can take a sensitive action without human approval.",
-     "quote": "Seventy-eight percent of respondents with AI agents in production say at least one can take a sensitive action, such as sending external messages or changing permissions, without human approval, VB Intelligence's November survey data and VentureBeat reporting show."
-    }
-   ],
-   "sources": [
-    {
-     "name": "VentureBeat AI",
-     "url": "https://venturebeat.com/security/78-of-respondents-with-ai-agents-in-production-say-at-least-one-can-take-a-sensitive-action-without-human-approval"
-    }
-   ]
-  },
-  {
-   "id": "9098e4485c64",
-   "headline": "New AI tool spots heart inflammation years before it can cause heart attack",
-   "original_headline": "",
-   "status": "NOT CONFIRMED YET",
-   "status_reason": "Only one source available; not independently corroborated yet.",
-   "summary": "Scientists at the University of Oxford have developed an AI tool that detects hidden heart inflammation in routine scans years before a potential heart attack. Researchers analyzed basic scans from over 19,000 patients and followed them for approximately seven years. During the follow-up period, 536 patients died from cardiovascular causes and 1,727 experienced a significant cardiovascular event.",
-   "why": "Early detection of heart inflammation using this AI tool could identify people in danger of future heart attacks and allow for earlier preventive measures.",
-   "unknown": "The text does not detail the exact commercial availability or timeline for widespread clinical implementation of the AI tool.",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Privasis Enterprise is a newly introduced benchmark and training corpus designed for need-to-know text sanitization. General-purpose models experience a decline in Swap performance when explicit guidance is not provided. A trained 4B span editor achieves higher full compliance than GPT-5.6 Sol and Kimi-K3 with explicit guidance and improves context-only Swap. Despite these improvements, the 4B span editor still leaks protected information in a majority of context-only requests.",
+   "why": "The performance limitations demonstrate the existing gap between adapting individual disclosure decisions and reliably sanitizing entire document collections.",
+   "unknown": "The text does not disclose further technical architecture details of the evaluated models beyond the 4B span editor, GPT-5.6 Sol, and Kimi-K3, nor does it specify the full dataset composition outside of the benchmark description.",
    "conflict": "",
    "differences": [],
    "partial": false,
    "top": 0,
    "quotes": [
     {
-     "claim": "Scientists developed an AI tool that spots hidden heart inflammation in routine scans years before a heart attack.",
-     "quote": "Scientists have developed a simple AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack."
+     "claim": "Privasis Enterprise is introduced as a benchmark and training corpus for need-to-know sanitization.",
+     "quote": "We introduce Privasis Enterprise, a benchmark and training corpus for need-to-know sanitization."
     },
     {
-     "claim": "The AI technology was developed at the University of Oxford.",
-     "quote": "The AI technology, developed at the University of Oxford, can detect changes in the fat tissue around the heart’s arteries that are invisible to the human eye."
+     "claim": "Without explicit guidance, Swap declines across all evaluated general-purpose models.",
+     "quote": "Without such guidance, Swap declines across all evaluated general-purpose models."
     },
     {
-     "claim": "Researchers analysed basic scans from more than 19,000 patients and followed them for about seven years.",
-     "quote": "They analysed basic scans from more than 19,000 patients and followed them for about seven years."
+     "claim": "The trained 4B span editor achieves higher full compliance than GPT-5.6 Sol and Kimi-K3 with explicit guidance and improves context-only Swap from 1.0% to 39.8%.",
+     "quote": "Our trained 4B span editor achieves higher full compliance than GPT-5.6 Sol and Kimi-K3 with explicit guidance and improves context-only Swap from 1.0% to 39.8%."
     },
     {
-     "claim": "During follow-up, 536 patients died from cardiovascular causes and 1,727 experienced a significant cardiovascular event.",
-     "quote": "During follow-up, 536 patients died from cardiovascular causes and 1,727 experienced a significant cardiovascular event."
+     "claim": "The 4B span editor still leaks protected information in 84.1% of context-only requests.",
+     "quote": "Yet it still leaks protected information in 84.1% of context-only requests, highlighting the gap between adapting individual disclosure decisions and reliably sanitizing entire document collections."
     }
    ],
    "sources": [
     {
-     "name": "The Guardian AI",
-     "url": "https://theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack"
+     "name": "arXiv cs.CL",
+     "url": "https://arxiv.org/abs/2612.45799"
     }
    ]
   },
   {
-   "id": "307960b2b700",
-   "headline": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "id": "cdecf537ab9a",
+   "headline": "RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data",
    "original_headline": "",
-   "status": "NOT CONFIRMED YET",
-   "status_reason": "Only one source available; not independently corroborated yet.",
-   "summary": "The New York Times reported on private remarks made by Meta chief AI officer Wang to startup founders. Wang told his audience that AI would outperform people in building businesses, potentially hollowing out the economy, and that governments would redistribute AI-created wealth. Wang later apologized on X for his language, claiming the excerpts were taken out of context. Greenoaks founder Neil Mehta stated that he had deliberately challenged Wang to be provocative.",
-   "why": "Wang's private remarks contrast sharply with public statements from Meta and Mark Zuckerberg regarding AI's impact on workers.",
-   "unknown": "The full unabridged recording of Wang's remarks is not provided in the text, and the specific details of Meta's internal official strategies regarding economic impacts are not fully disclosed beyond Zuckerberg's public stance.",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "RelShield is introduced as a novel shielding framework to address limitations in existing guardrails for tool-using language agents. Although shield synthesis is proved undecidable in this relational setting, the authors provide a general sound symbolic synthesis procedure. RelShield successfully synthesizes the maximally permissive shield for 97.6% of instances under a fixed budget. For 40.0% of solved instances, the framework proves that no extra shield restrictions are necessary.",
+   "why": "RelShield is a shielding framework designed to address limitations in existing guardrails for tool-using language agents.",
+   "unknown": "The text does not disclose the specific details of the LLM baseline used for comparison or the precise mechanics of how the benchmarks were constructed.",
    "conflict": "",
    "differences": [],
    "partial": false,
    "top": 0,
    "quotes": [
     {
-     "claim": "The New York Times reported on private remarks made by Wang, Meta's chief AI officer, to startup founders at a Greenoaks event.",
-     "quote": "The New York Times reported Tuesday on private remarks that Wang, Meta’s 29-year-old chief AI officer, made to startup founders this past summer at an event hosted by the investment firm Greenoaks, and they differ pretty dramatically from what his employer has been saying."
+     "claim": "RelShield is a novel shielding framework introduced to alleviate problems with existing guardrails.",
+     "quote": "To alleviate this problem, we introduce RelShield, a novel shielding framework that synthesizes restrictions directly from a first-order safety requirement over the underlying relational application state, together with tool specifications, legal initial states, and uncontrollable environment action"
     },
     {
-     "claim": "Wang stated that AI will be better than people at building businesses and could hollow out the economy.",
-     "quote": "Wang told his audience that AI will be better than people at building businesses, and that tech giants like Meta could hollow out the economy."
+     "claim": "Shield synthesis is undecidable in this relational setting, but a general sound symbolic synthesis procedure is provided.",
+     "quote": "We first prove that shield synthesis is undecidable in this relational setting, and then give a general sound symbolic synthesis procedure."
     },
     {
-     "claim": "Wang predicted that governments would redistribute the wealth created by AI.",
-     "quote": "he said governments would redistribute the enormous wealth AI creates."
+     "claim": "Under a fixed budget, RelShield successfully synthesizes the maximally permissive shield for 97.6% of instances.",
+     "quote": "Under a fixed budget, RelShield successfully synthesizes the maximally permissive shield for 97.6% of instances."
     },
     {
-     "claim": "Wang apologized on X for his language, including offensive terms, and said excerpts were taken out of context.",
-     "quote": "Wang later apologized on X for his language, which included referring to humans as “stupid” and “retards.” Wrote Wang, “It was totally dumb and wrong and that’s on me.” But he said the Times used excerpts that were “clearly taken out of context,” and that while he takes AI’s risks seriously, he firm"
-    },
-    {
-     "claim": "Greenoaks founder Neil Mehta stated he deliberately challenged Wang to be provocative.",
-     "quote": "“I deliberately challenged him to be provocative and explore uncomfortable scenarios about the future of AI,” Mehta said"
+     "claim": "For 40.0% of solved instances, RelShield proves that no additional shield restrictions are needed.",
+     "quote": "For 40.0% of solved instances, RelShield proves that no additional shield restrictions are needed, certifying that the environment itself enforces compliance."
     }
    ],
    "sources": [
     {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture"
-    }
-   ]
-  },
-  {
-   "id": "014fff1eb78e",
-   "headline": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-   "original_headline": "",
-   "status": "NOT CONFIRMED YET",
-   "status_reason": "Only one source available; not independently corroborated yet.",
-   "summary": "Kanti Tiny fits on the ESP32-S3 N16R8 and can keep up with speech on two cores. On an Olimex ESP32-P4-PC, it requires 0.50 seconds of work for each second of speech using two cores and the vector unit. Certain boards such as the ESP32 without PSRAM lack enough memory since the code needs roughly 0.5 MB of RAM.",
-   "why": "Understanding memory requirements and performance estimates helps determine which microcontrollers can successfully run the Kanti Tiny neural TTS model.",
-   "unknown": "The exact speed for the ESP32-S3 without PSRAM (N8) when tables are read from flash is not yet known.",
-   "conflict": "",
-   "differences": [],
-   "partial": false,
-   "top": 0,
-   "quotes": [
-    {
-     "claim": "Kanti Tiny fits on the ESP32-S3 N16R8 and keeps up with speech on two cores.",
-     "quote": "Kanti Tiny fits.\nIt may keep up with speech on two cores."
-    },
-    {
-     "claim": "On an Olimex ESP32-P4-PC, Kanti Tiny needs 0.50 seconds of work for each second of speech.",
-     "quote": "On an Olimex ESP32-P4-PC it needs 0.50 seconds of work for each second of speech, on two cores with the vector unit."
-    },
-    {
-     "claim": "Several boards like the ESP32 without PSRAM (WROOM) need more memory because the code needs about 0.5 MB of RAM.",
-     "quote": "Kanti Tiny needs more memory.\nThe code in the repo needs about 0.5 MB of RAM, and this board doesn’t have that much."
-    }
-   ],
-   "sources": [
-    {
-     "name": "kantiai.com (via Hacker News)",
-     "url": "https://kantiai.com/"
-    }
-   ]
-  },
-  {
-   "id": "8c2d62a56147",
-   "headline": "Oh My Pi maintainers missed their AI bot’s request to review a security fix. A researcher exploited the flaw 26 days later.",
-   "original_headline": "",
-   "status": "NOT CONFIRMED YET",
-   "status_reason": "Only one source available; not independently corroborated yet.",
-   "summary": "On December 1, an AI code review bot for Oh My Pi indicated that a proposed security fix required a decision from a maintainer. The maintainers later confirmed to VentureBeat that they failed to see the request.",
-   "why": "",
-   "unknown": "The text does not disclose how the researcher exploited the flaw 26 days later, what the exact nature of the flaw was, or what the consequences of the exploit were.",
-   "conflict": "",
-   "differences": [],
-   "partial": true,
-   "top": 0,
-   "quotes": [
-    {
-     "claim": "On Dec. 1, Oh My Pi's AI code review bot stated that a proposed fix for a flaw in its own code needed a maintainer's decision.",
-     "quote": "On Dec. 1, Oh My Pi's AI code review bot said a proposed fix for a flaw in its own code needed a maintainer's decision."
-    },
-    {
-     "claim": "The maintainers informed VentureBeat that they missed the request.",
-     "quote": "The maintainers told VentureBeat they missed the request."
-    }
-   ],
-   "sources": [
-    {
-     "name": "VentureBeat AI",
-     "url": "https://venturebeat.com/security/oh-my-pi-maintainers-missed-their-ai-bots-request-to-review-a-security-fix-a-researcher-exploited-the-flaw-26-days-later"
-    }
-   ]
-  },
-  {
-   "id": "24f263f28eaf",
-   "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-   "original_headline": "",
-   "status": "NOT CONFIRMED YET",
-   "status_reason": "Only one source available; not independently corroborated yet.",
-   "summary": "Alexandr Wang, Meta's AI chief, made remarks at a private event suggesting AI would outrun human capabilities and that humans are stupid. Wang stated that his comments were taken out of context from an exercise exploring provocative scenarios. Wang later issued an apology on Twitter for the language he used. Venture capitalist Neil Mehta verified that the recording originated from an off-the-record event hosted by Greenoaks.",
-   "why": "",
-   "unknown": "The exact date of the private event and the full unedited transcript of the 45-minute talk are not fully disclosed in the text.",
-   "conflict": "",
-   "differences": [],
-   "partial": false,
-   "top": 0,
-   "quotes": [
-    {
-     "claim": "Alexandr Wang is Meta's AI chief.",
-     "quote": "Alexandr Wang, Meta’s 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would “obviously” outrun their capabilities at some point"
-    },
-    {
-     "claim": "In a recording, Wang stated that humans are stupid and that AI would be better at building businesses than humans.",
-     "quote": "In a recording obtained by the paper, he said, “We’re such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans.”"
-    },
-    {
-     "claim": "Wang stated that his comments were taken out of context and made during a debate exploring provocative scenarios.",
-     "quote": "In a statement (included in full below), Wang said excerpts of his comments made in the spirit of debate intended to explore provocative scenarios were “clearly taken out of context”"
-    },
-    {
-     "claim": "Wang later apologized on Twitter for the language used at a private event last summer.",
-     "quote": "He later tweeted the statement, adding that “I apologize for language I used at a private event last summer. It was totally dumb and wrong and that’s on me.”"
-    },
-    {
-     "claim": "Venture capitalist Neil Mehta confirmed the recording was from an off-the-record event hosted by Greenoaks.",
-     "quote": "Venture capitalist Neil Mehta said the recording came from an off-the-record event put on by his firm, Greenoaks"
-    }
-   ],
-   "sources": [
-    {
-     "name": "The Verge AI",
-     "url": "https://theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
-    }
-   ]
-  },
-  {
-   "id": "40ca5041fcdd",
-   "headline": "Small, quirky, needy: building language models from scratch [video]",
-   "original_headline": "",
-   "status": "NOT CONFIRMED YET",
-   "status_reason": "Only one source available; not independently corroborated yet.",
-   "summary": "Language is a decentralized system that reflects personal culture, knowledge, and beliefs. Corporate large language models aggregate collective data to create monolithic simulacra of human verbal behavior. A framework is presented for training small chatbots from scratch using self-made data so they are faulty and personal. One tiny AI model was built for the Maschinenraum der Zukunft series in collaboration with specific individuals at the Schauspielhaus Hamburg.",
-   "why": "",
-   "unknown": "The text does not disclose the technical details of the framework used to train the tiny chatbots from scratch or the specific performance metrics of the models.",
-   "conflict": "",
-   "differences": [],
-   "partial": false,
-   "top": 0,
-   "quotes": [
-    {
-     "claim": "Language is described as a decentralized system that lives in every person and reflects culture, knowledge, and beliefs.",
-     "quote": "Language is a decentralised system. It lives in every one of us and reflects our culture, knowledge and beliefs in an extremely personal way."
-    },
-    {
-     "claim": "Corporate LLMs aggregate collective data to build a monolithic simulacrum of human verbal behavior.",
-     "quote": "Instead, corporate LLMs aggregate our collective data to build a monolithic simulacrum of human verbal behaviour."
-    },
-    {
-     "claim": "The talk presents a framework for training tiny chatbots entirely from scratch using self-made data.",
-     "quote": "I will present a framework for training tiny chatbots entirely from scratch, with self-made data, and show how the end products are faulty, incomplete and personal -- just like humans."
-    },
-    {
-     "claim": "A tiny AI model was built for the philosophical series Maschinenraum der Zukunft in collaboration with Eva von Redecker and Fulvia Modica at the Schauspielhaus Hamburg.",
-     "quote": "The talk will include a presentation of a tiny AI model built for the philosophical series \"Maschinenraum der Zukunft\" (in collaboration with Eva von Redecker and Fulvia Modica at the Schauspielhaus Hamburg), as well as another system built for the Frankfurt-based digital space \"display\"."
-    }
-   ],
-   "sources": [
-    {
-     "name": "media.ccc.de (via Hacker News)",
-     "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
-    }
-   ]
-  },
-  {
-   "id": "b9ea2edf013e",
-   "headline": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-   "original_headline": "",
-   "status": "NOT CONFIRMED YET",
-   "status_reason": "Only one source available; not independently corroborated yet.",
-   "summary": "Australian writer Kailum Graves faces accusations that he won multiple literary prizes and publications using AI-generated works. According to his online CV, Graves had not published any literary works before the year 2026. Within the past year, he has won at least eight literary awards, been shortlisted for six others, and appeared in over a dozen magazines.",
-   "why": "",
-   "unknown": "It remains unknown whether Graves's submissions were definitively generated entirely by AI or if the detection tools flagged legitimate human writing edited with tools like Grammarly.",
-   "conflict": "",
-   "differences": [],
-   "partial": false,
-   "top": 0,
-   "quotes": [
-    {
-     "claim": "Australian writer Kailum Graves has been accused of winning literary prizes and publication using AI-generated poetry and prose.",
-     "quote": "An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and prose, including one worth $15,000 and another run by descendants of Jane Austen."
-    },
-    {
-     "claim": "Kailum Graves had not published any literary works prior to 2026 according to his CV.",
-     "quote": "Kailum Graves, an artist and writer based in Brisbane, had not published a single literary work before 2026, according to his extensive online CV."
-    },
-    {
-     "claim": "Over the past year, Graves won at least eight literary awards, was shortlisted for six more, and published in over a dozen magazines.",
-     "quote": "Over the past year, he has won at least eight literary awards and been shortlisted for six more. He has been published in more than a dozen local and international magazines."
-    }
-   ],
-   "sources": [
-    {
-     "name": "The Guardian AI",
-     "url": "https://theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai"
+     "name": "arXiv cs.AI",
+     "url": "https://arxiv.org/abs/2612.45692"
     }
    ]
   }
  ],
  "also": [
   {
-   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars"
+   "title": "Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.45611"
   },
   {
-   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
-   "source": "reddit.com (via Hacker News)",
-   "url": "https://reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening"
+   "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.45484"
   },
   {
-   "title": "Black Box: The Chatbots | Happy Accident | Ep 3 – podcast",
+   "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.45911"
+  },
+  {
+   "title": "World Models as Version Spaces: Safe Tool Use under Hidden Rules",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.45800"
+  },
+  {
+   "title": "ATOM: A Shared Interface for 3D Atomic Geometry in Large Language Models",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.45595"
+  },
+  {
+   "title": "HistBound: Checking and Enforcing Authorization History Scopes for Persistent LLM Agents",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.45906"
+  },
+  {
+   "title": "Beyond Warm Starts: When Does Better Discovery Translate into Better Self-Improvement?",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.45398"
+  },
+  {
+   "title": "TeamworkBench: A Paradigm-Agnostic Benchmark for Multi-Agent Collaboration in Minecraft",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.45869"
+  },
+  {
+   "title": "What Does a Training Token Buy? Contextual Information Gain Beyond Perplexity Across Open Model Suites",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.45730"
+  },
+  {
+   "title": "A Framework for Prompt Optimization and Translation Across Foundation Models",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.45639"
+  },
+  {
+   "title": "Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.45520"
+  },
+  {
+   "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.45943"
+  },
+  {
+   "title": "BaseQuant: High-Fidelity Quantisation for Local LLM Inference",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.45785"
+  },
+  {
+   "title": "Steering with a Single Token Can Change a Language Model's Choice of Strategy",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.45557"
+  },
+  {
+   "title": "Learning From Its Own Critique: Dynamic Rich-Feedback Alignment in Multi-Turn Dialog",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.45732"
+  },
+  {
+   "title": "Recursive Inference for Test-Time Compute Allocation in Time-Series Foundation Models",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.45532"
+  },
+  {
+   "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.45560"
+  },
+  {
+   "title": "CreaThink: Teaching LLMs How to Think Creatively for Scientific Ideation",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.45905"
+  },
+  {
+   "title": "MISROUTE: Calibrated Evaluation of User-Conditioned Tool-Use Trajectories",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.45866"
+  },
+  {
+   "title": "PREVENT: Preventing Premature Handoff in Service Agents",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.45922"
+  },
+  {
+   "title": "CoEMA: A Self-Evolving Online Data Agent for Continuous Model Adaptation",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.45872"
+  },
+  {
+   "title": "Is AI for Humanity or Humanity for AI? A Multidimensional Framework for Assessing Human Benefits, Resource Costs, and Societal Risks",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.45710"
+  },
+  {
+   "title": "Re-injecting the Normalized Token Embedding Stabilizes Transformer Training at High Learning Rates",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.45945"
+  },
+  {
+   "title": "Calibrating Long-Range Attention with Semantic Needles for Long-Context Pretraining Data Selection",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.45860"
+  },
+  {
+   "title": "SQUID: Structure- and Quantum-field-informed Inverse Molecular Designer",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.45890"
+  },
+  {
+   "title": "Context-Slot Priors in AI Source Selection for AEO and GEO: Controlled Measurements on One Model",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.45621"
+  },
+  {
+   "title": "Optimizer Choice at Fixed Token and Time Budgets in Small Transformer and Mamba-2 Language Models",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.45397"
+  },
+  {
+   "title": "Financial Time-Series Generation: A Systematic Survey of Taxonomy, Evaluation, Datasets, and Open Challenges",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.45402"
+  },
+  {
+   "title": "After the Lookup: Temporal Query Rebasing for Long-Horizon Memory",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.45998"
+  },
+  {
+   "title": "Looping in Context: Node Classification with Looped Prior-Fitted Networks",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.45524"
+  },
+  {
+   "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.45601"
+  },
+  {
+   "title": "Explanation Multiplicity",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.45706"
+  },
+  {
+   "title": "Regime-Aware Forecasting with Adaptive Conformal Prediction and Switch-Localization Uncertainty",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.45630"
+  },
+  {
+   "title": "From Goal Competence to Predictive World Models in POMDPs",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.45693"
+  },
+  {
+   "title": "Parsimonious Bounded-Spectrum Diffusion for Graph Generation",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.45481"
+  },
+  {
+   "title": "Whose Stance Is It? Political Persona Prompting in LLM Stance Classification",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.45650"
+  },
+  {
+   "title": "A two-level graph-kernel Fourier neural operator for multiscale operator learning",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.45564"
+  },
+  {
+   "title": "KerONet: Rethinking Cross-Attention for Physics-Informed Operator Learning",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.45743"
+  },
+  {
+   "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.45556"
+  },
+  {
+   "title": "How the storage format of methylation knowledge affects the accuracy and efficiency of AI agents",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.46034"
+  },
+  {
+   "title": "On Euler Spline Networks as Implicit Neural Representations",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.45608"
+  },
+  {
+   "title": "Latent Twins for Delay Differential Equations",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.45654"
+  },
+  {
+   "title": "ClaimPilot: An Agentic System for Auditable Healthcare Claims Anomaly Investigation",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.45895"
+  },
+  {
+   "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.45519"
+  },
+  {
+   "title": "CarbonMapper: A Domain-Adaptive Framework for Scalable Soil Carbon Monitoring and Policy Evaluation",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.45658"
+  },
+  {
+   "title": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.45919"
+  },
+  {
+   "title": "The Value of Adaptive Follow-Up in Learning from Selectively Verified Labels",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.45685"
+  },
+  {
+   "title": "Learning Coordinate Systems in Finite-Field Neural Networks: Sample Complexity, Representation and Arithmetic Limitations",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.45490"
+  },
+  {
+   "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.45468"
+  },
+  {
+   "title": "Fixed-Budget Target-Time Best-Arm Identification in Temporally Evolving Bandits",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.45596"
+  },
+  {
+   "title": "Identical Schedules with Different Accuracy: Evaluation of Time Quantum Prediction for Round Robin Scheduling Using Cluster Traces",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.45606"
+  },
+  {
+   "title": "GATOR: What Makes Conversations Successful in Collaborative Navigation?",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.45603"
+  },
+  {
+   "title": "ToNiC: Tone-Noise Correction With Annotation Channels Estimated From Repeated Transcriptions for Fongbe Speech Recognition",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.46020"
+  },
+  {
+   "title": "Binarization in low-rank approximation and non-negative matrix factorization",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.45586"
+  },
+  {
+   "title": "The Beginning of Timeline Engineering for Digital Wastewater Treatment Plants",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.45853"
+  },
+  {
+   "title": "Neo-Vitalist Intuitions About AI Consciousness",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.45740"
+  },
+  {
+   "title": "An AI-Augmented Holistic Approach to Building Maintenance",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.45553"
+  },
+  {
+   "title": "Morphological Discovery in Sister Reading Traditions: The Waw-Consecutive in Samaritan Hebrew",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.45666"
+  },
+  {
+   "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
    "source": "The Guardian AI",
-   "url": "https://theguardian.com/news/audio/2026/dec/30/black-box-the-chatbots-happy-accident-ep-3-podcast"
+   "url": "https://theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war"
   },
   {
-   "title": "Why Anthropic is a bad company",
-   "source": "osano.ai (via Hacker News)",
-   "url": "https://osano.ai/words/anthropic-is-evil"
+   "title": "Machine Learning-Based Radon Monitoring System",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.45478"
   },
   {
-   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026"
+   "title": "Data-Efficient Forecasting for Compressed Air Systems: Retraining Instead of More Data",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.45444"
   }
  ],
  "problems": 1
