@@ -123,9 +123,20 @@ This works while your computer is off.
 4. Open the **Actions** tab. In a fork, enable workflows there first.
 5. Choose **AI News Agent → Run workflow** for a first test.
 
-After that it makes a morning, an afternoon and an evening report by itself, at 07:55, 13:10 and 19:20 India time or soon after. GitHub often starts scheduled jobs late, so `.github/workflows/timer.yml` checks every 15 minutes and starts each report once. To change the times, edit `SLOTS` and `TZ` in that file.
+After that it makes a morning, an afternoon and an evening report by itself, at 07:55, 13:10 and 19:20 India time or soon after. GitHub often starts scheduled jobs late, so `.github/workflows/timer.yml` is asked to check every 15 minutes and starts each report once. To change the times, edit `SLOTS` and `TZ` in that file.
 
 Reports and state are saved to a separate `data` branch. In a public repository, **everyone can read those reports**. Article text is removed from the database before it is saved.
+
+### Start on time with a free Google timer (optional)
+
+GitHub can start scheduled jobs hours late or skip them. A small Google Apps Script fixes that: it calls GitHub within about 5 minutes of each report time, also while your computer is off.
+
+1. On GitHub, [create a fine-grained token](https://github.com/settings/personal-access-tokens/new?name=News+timer&expires_in=366&actions=write). Choose **Only select repositories** and pick only this one. The only permission it needs is **Actions: Read and write**.
+2. Open [script.google.com](https://script.google.com), choose **New project**, and replace the code there with [`google-timer/Code.gs`](google-timer/Code.gs). In a fork, change `OWNER` to your GitHub name. If you changed the report times, change `SLOTS` and `ZONE` as well. Save.
+3. Open **Project Settings → Script properties**. Add a property named `GITHUB_TOKEN` with the token as its value. Never put the token in the code.
+4. Back in the editor, choose `setup` and press **Run**. Google asks for permission and may say the app is not verified, because it is your own script. The log ends with `Ready. The timer is on.`
+
+Do not share the script project, because people who can edit it can read the token. The token stops working after a year at most, so make a new one then. If a start fails, Google emails you.
 
 ### Read the news on your phone
 
@@ -160,7 +171,7 @@ Free-tier limits differ between accounts and change over time. Compare the numbe
 
 ## Security
 
-- The key lives only in `.env` or in GitHub Secrets. Logs, reports and the database are masked. [gitleaks](https://github.com/gitleaks/gitleaks) scans the repository before each run.
+- The Gemini key lives only in `.env` or in GitHub Secrets. Logs, reports and the database are masked. [gitleaks](https://github.com/gitleaks/gitleaks) scans the repository before each run.
 - Articles are treated as untrusted. Models get no tools and cannot run code, so hidden instructions in a web page cannot trigger actions.
 - Only public `http` and `https` addresses are fetched, `robots.txt` is respected, and downloads have a size limit.
 - HTML reports escape all text and load no scripts.
