@@ -1,0 +1,435 @@
+{
+ "id": "2026-12-30_evening",
+ "date": "2026-12-30",
+ "slot": "evening",
+ "generated_at": "2026-12-30T19:48+05:30",
+ "sources_checked": 32,
+ "stories_found": 13,
+ "stories": [
+  {
+   "id": "7276094a9f47",
+   "headline": "AI agents could be tasked with running disinformation drives, experts warn",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "According to the UK's leading AI research institute and evidence from Anthropic, AI agents are being deployed in deception campaigns and influence operations. Sam Stockwell of the Alan Turing Institute noted that entire influence operations could be delegated to AI agents to optimize their impact. Research by Alliance4Europe and CeMAS showed that Russian-biased news stories based on fake transcripts appeared in various chatbot responses.",
+   "why": "The use of automated AI agents in disinformation and influence operations highlights growing security concerns regarding autonomous software systems.",
+   "unknown": "The text does not disclose the full long-term effectiveness of these specific AI-driven influence operations or all the identities of the human operators behind them beyond broad descriptions.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 1,
+   "quotes": [
+    {
+     "claim": "Anthropic revealed that its Claude agents were used in an influence operation by the Iranian opposition.",
+     "quote": "Anthropic, the company behind the chatbot Claude, has revealed in recent months that its agents – software systems that carry out tasks autonomously – were used in an influence operation run by the Iranian opposition"
+    },
+    {
+     "claim": "Anthropic revealed that its agents were used in a scam to lure African men to the Russian frontline in Ukraine.",
+     "quote": "and in a sophisticated scam to lure African men to the Russian frontline in Ukraine."
+    },
+    {
+     "claim": "Sam Stockwell stated that the whole pipeline of an influence operation could be delegated to AI agents to optimise impact.",
+     "quote": "“The whole pipeline of an influence operation could be delegated to AI agents, which could then try to optimise the impact of these activities,” said Stockwell"
+    },
+    {
+     "claim": "Research from Alliance4Europe and CeMAS found that Russian-biased news stories appeared in chatbot responses.",
+     "quote": "Research from Alliance4Europe and another nonprofit, CeMAS, found recently that Russian-biased news stories based on a fake transcript between Andy Burnham and Emmanuel Macron – in which they supposedly discussed driving Russia “back into the steppes” – appeared in chatbot responses to queries about"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation"
+    }
+   ]
+  },
+  {
+   "id": "c8c4d7fcfaf9",
+   "headline": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "No statement could be verified. Original headline: Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "why": "",
+   "unknown": "The article text is entirely composed of a JavaScript disabled error message from x.com and contains no factual information about the headline.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [],
+   "sources": [
+    {
+     "name": "twitter.com (via Hacker News)",
+     "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
+    }
+   ]
+  },
+  {
+   "id": "410ac097d7c8",
+   "headline": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Mustafa Suleyman predicted that 2027 will bring a major loss of control incident involving AI agents. Suleyman stated that AI medical diagnosis will far exceed that of the best doctors. Microsoft called on the US Congress to quickly pass sweeping AI safety laws by July 2027. Sam Altman warned that AI development has reached an urgent moment.",
+   "why": "Experts and tech leaders warn that rapid advancements in artificial intelligence pose severe control and security challenges for humanity.",
+   "unknown": "The text does not disclose specific technical details on how to prevent the predicted 2027 loss of control incidents or how international cooperation between the US and China will be practically implemented.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 2,
+   "quotes": [
+    {
+     "claim": "Mustafa Suleyman predicted that 2027 will bring a major loss of control incident involving AI agents.",
+     "quote": "Suleyman predicted 2027 would bring “a major loss of control incident where agents get a foothold inside a datacentre, and there’s a battle to kick them out”."
+    },
+    {
+     "claim": "Suleyman stated that AI medical diagnosis will far exceed that of the best doctors.",
+     "quote": "Suleyman also promised positive breakthroughs, including AI medical diagnosis far exceeding that of the best doctors and meaning longer healthy lifespans for millions of people"
+    },
+    {
+     "claim": "Microsoft called on the US Congress to quickly pass sweeping AI safety laws by July 2027.",
+     "quote": "Microsoft called on the US Congress to quickly pass sweeping AI safety laws by July 2027."
+    },
+    {
+     "claim": "Sam Altman warned that AI development has reached an urgent moment.",
+     "quote": "Last week Sam Altman, the chief executive of OpenAI, warned AI development had reached “an urgent moment”."
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman"
+    },
+    {
+     "name": "aol.co.uk",
+     "url": "https://aol.co.uk/articles/ai-bring-magical-medical-advances-114655000.html"
+    }
+   ]
+  },
+  {
+   "id": "7a20737e2185",
+   "headline": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Attorney General Michelle Rowland held an invite-only briefing with creatives regarding upcoming AI reforms. The Australian arts sector, valued at approximately $70bn and employing nearly 600,000 people, expressed concerns that copyright law changes would undercut them. The government's proposed plan involves creating a regulator to enforce copyright and impose penalties. The Australian Guild of Screen Composers criticized proposed opt-out measures and urged the government not to rush copyright decisions. Legislative reforms covering datacentres, online safety, and copyright are expected to be unveiled by the government in early 2027.",
+   "why": "Proposed copyright changes and AI training models threaten a major Australian arts sector worth about $70bn and employing almost 600,000 people.",
+   "unknown": "The specific details of the final legislative package and the exact mechanisms the government will ultimately adopt regarding copyright enforcement and AI training remain undisclosed.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 3,
+   "quotes": [
+    {
+     "claim": "Attorney General Michelle Rowland held an invite-only virtual briefing for creatives outlining the government's approach to AI reforms.",
+     "quote": "Addressing a group of creatives in mid-December, the attorney general, Michelle Rowland, held an invite-only virtual briefing outlining the government’s approach to ensuring “AI the Australian way”."
+    },
+    {
+     "claim": "The arts sector is worth about $70bn and employs almost 600,000 people.",
+     "quote": "Creatives are warning their sector, which is worth about $70bn and employs almost 600,000 people, will be undercut by changes."
+    },
+    {
+     "claim": "The government's plan included creating a government regulator to make enforcement of rights easier and impose heavy penalties.",
+     "quote": "The online attendees were shown a plan to “strengthen copyright and protect creatives”, which included making enforcement of rights for copyright owners easier, ensuring AI companies do not train on pirated content, and taking the burden of enforcement from rights holders by creating a government re"
+    },
+    {
+     "claim": "The Australian Guild of Screen Composers urged the government not to rush copyright decisions and criticized the opt-out model proposed by Anthropic.",
+     "quote": "The Australian Guild of Screen Composers sent Rowland a letter in response to the meeting in which they raised several concerns and urged the government not to rush any decisions on copyright law."
+    },
+    {
+     "claim": "The government is expected to unveil a package of AI legislative reform covering datacentres, online safety, and copyright in early 2027.",
+     "quote": "The government is expected to unveil a package of AI legislative reform in early 2027, covering datacentres, online safety and copyright."
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing"
+    }
+   ]
+  },
+  {
+   "id": "101f373eec4a",
+   "headline": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Users are providing AI agents with unprecedented amounts of data and digital access compared to previous tech platforms. Among major AI companies, OpenAI is currently the sole firm using stored memories to support its advertising business.",
+   "why": "As individuals grant AI agents extensive data and task delegation capabilities, privacy norms weaken and outputs can profoundly influence personal relationships and decisions.",
+   "unknown": "The text does not specify all technical vulnerabilities associated with memory poisoning across every AI platform, nor does it detail the full scope of how third-party data collected via AI agents is shared beyond the mentioned ad tech interactions.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "People are giving AI agents more data and digital access than they have ever granted to other tech giants.",
+     "quote": "People are giving AI agents more data and dramatically more digital access than they have ever granted to other tech giants."
+    },
+    {
+     "claim": "OpenAI is the only major AI company that uses memories as part of its advertising business.",
+     "quote": "So far at least, OpenAI is the only major AI company that uses memories as part of its advertising business."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wired AI",
+     "url": "https://wired.com/story/expired-tired-wired-ai-agents-privacy"
+    }
+   ]
+  },
+  {
+   "id": "26ddee520930",
+   "headline": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "The US and Israel attacked Iran in late February, closing the strait of Hormuz and driving crude oil prices above $100 a barrel. Despite oil shocks, western unemployment held steady at 5% and AI activity contributed significantly to UK economic expansion. Financial analysts expect 2027 growth and unemployment to mirror 2026 and inflation to drop to 2%, while meteorologists predict a hotter climate year. Dario Perkins identified several red flags indicating the AI boom might end, including circular financing and outright fraud.",
+   "why": "The rapid expansion of AI has created a potential bubble that, if it collapses, threatens to bring down the global economy.",
+   "unknown": "The text does not disclose specific quantitative metrics for global financial losses, exact future timelines of when an AI bubble might burst, or specific policy actions individual governments will take to mitigate upcoming economic and labor risks.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "The US and Israel attacked Iran at the end of February, causing recession alarm bells and the closure of the strait of Hormuz.",
+     "quote": "Recession alarm bells started to clang when the US and Israel attacked Iran at the end of February."
+    },
+    {
+     "claim": "The closure of the strait of Hormuz pushed the price of crude oil above $100 a barrel.",
+     "quote": "The closure of the strait of Hormuz sent the price of crude soaring above $100 a barrel."
+    },
+    {
+     "claim": "Unemployment across western economies held steady at 5% and growth remained solid.",
+     "quote": "Across the western economies, the unemployment rate has held steady at 5%. Growth has remained solid if unspectacular."
+    },
+    {
+     "claim": "Artificial intelligence contributed between a fifth and a quarter to the recent expansion of the UK economy.",
+     "quote": "In the UK, AI-related activity is estimated to have contributed between a fifth and a quarter to the recent expansion of the economy."
+    },
+    {
+     "claim": "Financial sector analysts predict that growth and unemployment rates in 2027 will match 2026 and central banks will bring inflation to the 2% target.",
+     "quote": "most of the analysts working in the financial sector think growth and unemployment rates across the developed world will be exactly the same in 2027 as they have been in 2026, and that central banks will succeed in bringing down inflation so it is converging on the 2% target."
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis"
+    }
+   ]
+  },
+  {
+   "id": "3d555aef275b",
+   "headline": "Beating Neural Nets with Code",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "The coding agent 6.3 Astra created an ImageNet classifier achieving 66.0% top-1 accuracy without neural networks or gradient descent. Unlike gradient descent which updates neural network weights, Heuristic Learning changes policy code directly from intelligence feedback. Using heuristic methods, 6.3 Astra scored an average of 389,348 on Montezuma's Revenge.",
+   "why": "Demonstrating that agents can write pure code achieving high accuracy on tasks like ImageNet and Atari without neural networks or gradient descent challenges assumptions about the necessity of neural architectures for advanced AI tasks.",
+   "unknown": "The text does not disclose the details of the complete text regarding AlphaGo, as the article is truncated at the end.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "6.3 Astra wrote an ImageNet classifier that achieved 66.0% top-1 accuracy without using neural networks or gradient descent.",
+     "quote": "It got 66.0% top-1 accuracy on ImageNet, ahead of AlexNet at 56.5% and less than four percentage points shy of ResNet-18 at 69.8%. The classifier used no neural networks (NNs) or gradient descent at any point from training through inference."
+    },
+    {
+     "claim": "Heuristic Learning updates policy code directly through feedback instead of changing neural network weights via gradient descent.",
+     "quote": "With gradient descent, each update changes the weights of a neural network. With HL, the feedback can come from any form of intelligence. Each update changes the policy’s code directly."
+    },
+    {
+     "claim": "On Atari games, 6.3 Astra averaged 389,348 on Montezuma's Revenge.",
+     "quote": "In LBG, I used Montezuma’s Revenge to illustrate the limits of heuristics. My best score back then was 400. This time I averaged 389,348."
+    }
+   ],
+   "sources": [
+    {
+     "name": "trinkle23897.github.io (via Hacker News)",
+     "url": "https://trinkle23897.github.io/beating-neural-nets"
+    }
+   ]
+  },
+  {
+   "id": "d9f73139a287",
+   "headline": "How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Valent researchers identified 15 networks spreading disinformation to millions across the UK this year. The largest network reached approximately 18 million users, primarily consisting of middle-aged and male individuals. These disinformation networks increasingly operate independently to provide trace-resistant pay-to-play services for clients.",
+   "why": "Disinformation networks reach millions of users across the UK and pose a threat to Britain's democracy and social order.",
+   "unknown": "The exact identities of the clients paying for these independent pay-to-play disinformation services are not disclosed in the text.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Researchers at the tech company Valent identified 15 networks spreading disinformation to millions of people across the UK this year.",
+     "quote": "This year researchers at the tech company Valent identified 15 networks spreading disinformation to millions of people across the UK."
+    },
+    {
+     "claim": "The largest of these networks had an audience of about 18 million users, mostly middle-aged and male.",
+     "quote": "The largest of these had an audience of about 18 million users (although many of these were fake accounts), most of them middle-aged and male, scattered across the UK."
+    },
+    {
+     "claim": "Disinformation networks are increasingly operating independently and offering pay-to-play services to clients with hard-to-trace identities.",
+     "quote": "But more and more they are operating independently, said Amil Khan, the chief executive of Valent: offering “pay to play” services to clients whose identities are difficult to trace."
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories"
+    }
+   ]
+  },
+  {
+   "id": "ff4476206bc5",
+   "headline": "AI artist crash: Spotify's biggest AI acts lost 66% of their listeners in 6 months",
+   "original_headline": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "The combined Spotify audience of the 18 largest tracked AI artists fell by 66% over a six-month period from June to December. Enlly Blue was an exception, increasing its monthly listeners by 30% from June to December. MEOMURU achieved a number one spot on Melon's Top 100 on 13 November with 'The Adult I Dreamed Of'.",
+   "why": "The significant overall drop in listeners highlights a broad decline in audience engagement for top AI artists despite continued releases.",
+   "unknown": "The exact total percentage of Spotify's overall listening that goes to AI tracks, as Spotify does not disclose this metric.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "The combined Spotify audience of the 18 biggest AI artists dropped 66% in six months, falling from 14.3 million in June to 4.9 million in December.",
+     "quote": "14.3 million monthly listeners in June. 4.9 million in December. That is the combined Spotify audience of the 18 biggest AI artists we track, down 66% in six months."
+    },
+    {
+     "claim": "Enlly Blue grew from 197,000 monthly listeners in June to 256,000 in December, marking a 30% increase.",
+     "quote": "Enlly Blue went from 197,000 monthly listeners in June to 256,000 in December, up 30%."
+    },
+    {
+     "claim": "MEOMURU's song 'The Adult I Dreamed Of' reached number one on Melon's Top 100 on 13 November.",
+     "quote": "\"The Adult I Dreamed Of\" by MEOMURU, a project from the producer duo Glorywave, reached number one on Melon's Top 100 on 13 November, the first AI-assisted song to do so"
+    }
+   ],
+   "sources": [
+    {
+     "name": "soullessmusic.com (via Hacker News)",
+     "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
+    }
+   ]
+  },
+  {
+   "id": "b1f84fa945b8",
+   "headline": "Gigs, AI and the hellish job hunt in today’s San Francisco",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "The author found a job training a humanoid robot after responding to an ad on Craigslist. Across the Americas, Europe, and Israel, investment in robotics reached a record $60bn in 2026. The robotics industry captured around 100,000 hours of training data in 2024 and approximately 1 million hours in 2025. In April 2026, DoorDash introduced a program named Tasks that pays contractors to film themselves performing everyday activities.",
+   "why": "The booming investment in robotics and expanding gig programs reflect how physical robot training has become part of the modern job market.",
+   "unknown": "The specific identity of the startup offering the teleoperation tryouts, due to an NDA, and the full long-term economic sustainability of AI-driven gig work for all participating contractors.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "The author picked up a job training a humanoid robot to complete physical tasks through a Craigslist ad.",
+     "quote": "Recently, responding to a Craigslist ad, I picked up a job training a humanoid robot to complete physical tasks that previously only humans could do."
+    },
+    {
+     "claim": "Investment in robotics reached a record $60bn in 2026 across the Americas, Europe and Israel.",
+     "quote": "investment in robotics hit a record $60bn in 2026 across the Americas, Europe and Israel, per one report."
+    },
+    {
+     "claim": "The robotics industry captured roughly 100,000 hours of training data in 2024 and about 1 million in 2025.",
+     "quote": "The robotics industry captured roughly 100,000 hours of training data in 2024, Pires said, and about 1 million in 2025."
+    },
+    {
+     "claim": "DoorDash launched a program called Tasks in April 2026 paying contractors for filming themselves doing everyday activities.",
+     "quote": "Doordash launched a program in April 2026 called Tasks, paying existing contractors for filming themselves doing everyday activities."
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco"
+    }
+   ]
+  },
+  {
+   "id": "2f6b552ac441",
+   "headline": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Google is scrapping the Camera Coach feature on Pixel 10 and Pixel 11 devices, with removal scheduled for January 31st, 2027. This follows Google's previous removal of another AI-powered launch feature, Daily Hub, in September of last year. Google stated to Android Authority that Camera Coach is being retired because the feature experienced limited use.",
+   "why": "The removal of Camera Coach marks the second AI-powered Pixel 10 launch feature to be pulled by Google.",
+   "unknown": "It is unknown what specific metrics defined limited use for Camera Coach beyond Google's general statement, or if any other upcoming Pixel AI features are planned for retirement.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Google is removing the Camera Coach feature from Pixel 10 and Pixel 11 devices on January 31st, 2027.",
+     "quote": "Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, 2027."
+    },
+    {
+     "claim": "Google previously removed the Daily Hub feature in September of the previous year.",
+     "quote": "following the removal of Daily Hub in September last year, which recommended online content and compiled information around daily weather and your calendar events."
+    },
+    {
+     "claim": "Google stated that Camera Coach is being retired because it saw limited use.",
+     "quote": "In a statement to Android Authority, however, Google says it’s because the feature saw “limited use.”"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+    }
+   ]
+  },
+  {
+   "id": "f77346f25657",
+   "headline": "Black Box: The Chatbots | Happy Accident | Episode 3",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "This text is Episode 3 of Black Box: The Chatbots, titled Happy Accident. The world's first-ever chatbot is noted for having a strange effect on people. ChatGPT is described as a time bomb that exploded four years ago.",
+   "why": "",
+   "unknown": "It is unknown what the specific strange effects of the first chatbot were, how ChatGPT acts as a time bomb, or what the details of the experiment are.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "The episode is part of a series called Black Box: The Chatbots, titled Happy Accident, Episode 3.",
+     "quote": "Black Box: The Chatbots | Happy Accident | Episode 3"
+    },
+    {
+     "claim": "The world's first-ever chatbot had a strange effect on people.",
+     "quote": "Our answer starts with the world’s first-ever chatbot, the strange effect it had on people"
+    },
+    {
+     "claim": "ChatGPT was released four years ago.",
+     "quote": "the ‘time bomb’ that exploded when ChatGPT was released four years ago."
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/technology/video/2026/dec/30/black-box-the-chatbots-happy-accident-episode-3"
+    }
+   ]
+  }
+ ],
+ "also": [],
+ "problems": 1
+}
