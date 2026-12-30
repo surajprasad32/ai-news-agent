@@ -8,7 +8,7 @@ now="${TEST_NOW:-$(date +%H%M)}"
 for slot in $SLOTS; do
   from="${slot%-*}"; to="${slot#*-}"
   if (( 10#$now >= 10#$from && 10#$now < 10#$to )); then
-    since="$(date -u -d "today ${from:0:2}:${from:2:2}" +%Y-%m-%dT%H:%M:%SZ)"
+    since="$(date -u -d "@$(date -d "today ${from:0:2}:${from:2:2}" +%s)" +%Y-%m-%dT%H:%M:%SZ)"
     # Runs of this slot that did the real work: a push only runs checks. Two tries at most, so a
     # broken run cannot use up the day's model quota.
     runs="$(gh run list --workflow "$WORKFLOW" --created ">=$since" --limit 50 --json event,status,conclusion \
