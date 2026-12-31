@@ -1,0 +1,270 @@
+{
+ "id": "2026-12-31_evening",
+ "date": "2026-12-31",
+ "slot": "evening",
+ "generated_at": "2026-12-31T19:22+05:30",
+ "sources_checked": 32,
+ "stories_found": 7,
+ "stories": [
+  {
+   "id": "d6da1f75ced8",
+   "headline": "Claude Sift Beacon Evidence",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Third-party fraud tracker Sift Science was loaded via CNAME cloaking and received plaintext private chat titles, account UUIDs, and device fingerprints. Anthropic lists Sift on its public Subprocessor List for Fraud and abuse detection. Sift's default page-view beacon received plaintext private conversation titles including a personal health query tied to a Claude account UUID, chat URL, and approximately 75 hardware or browser fingerprint parameters. Message body text was not included in the beacon.",
+   "why": "",
+   "unknown": "The text does not disclose whether sensitive information beyond the illustrated beacon file was sent to Sift, nor does it provide the full extent of user data potentially impacted outside of the analyzed cache files.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 3,
+   "quotes": [
+    {
+     "claim": "Third-party fraud tracker Sift Science was loaded via CNAME cloaking and received plaintext private chat titles alongside account UUIDs and device fingerprints.",
+     "quote": "third-party fraud tracker Sift Science loaded via CNAME cloaking (s-cdn.anthropic.com → b-0.hexagon-cdn.com) and receiving plaintext private chat titles alongside account UUIDs and device fingerprints."
+    },
+    {
+     "claim": "Anthropic lists Sift on its public Subprocessor List for Fraud and abuse detection.",
+     "quote": "Anthropic lists Sift on its public Subprocessor List for \"Fraud and abuse detection.\""
+    },
+    {
+     "claim": "Sift's default page-view beacon received plaintext private conversation titles including a personal health query tied directly to a Claude account UUID, chat URL, and approximately 75 hardware/browser fingerprint parameters.",
+     "quote": "Sift’s default page-view beacon received plaintext private conversation titles (including a personal health query) tied directly to a Claude account UUID, chat URL, and ~75 hardware/browser fingerprint parameters."
+    },
+    {
+     "claim": "Message body text was not in the beacon.",
+     "quote": "Message body text was not in this beacon."
+    }
+   ],
+   "sources": [
+    {
+     "name": "github.com (via Hacker News)",
+     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+    }
+   ]
+  },
+  {
+   "id": "dddc59c0e52b",
+   "headline": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Google agreed to settle with the FTC in December for $1bn. The FTC filed a complaint alleging that Google's launch of AI products for children under 13 and in schools violated the law. By May 2026, Gemini remained turned off for 99% of child-supervised accounts. Google announced in November that schools opting out of its AI tools would lose access to Google search entirely.",
+   "why": "The FTC settlement and related complaints highlight a major conflict over consumer control, children's privacy, and aggressive user acquisition strategies in the artificial intelligence sector.",
+   "unknown": "The text does not disclose the full long-term operational changes Google will implement globally outside of the FTC settlement terms, nor does it provide the exact internal financial metrics of Gemini apart from the $1bn figure and low initial adoption counts.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 1,
+   "quotes": [
+    {
+     "claim": "Google agreed to settle with the FTC in December for $1bn.",
+     "quote": "That all changed after Google agreed to settle with the FTC in December for $1bn."
+    },
+    {
+     "claim": "The FTC filed a complaint alleging that Google's launch of AI products in schools and for children under 13 violated Coppa.",
+     "quote": "Over a year and a half after that initial email disclosure, the FTC filed a complaint against Google, alleging the company’s launch of AI products in schools and for children under 13 violated the law."
+    },
+    {
+     "claim": "By May 2026, Gemini remained off for 99% of child-supervised accounts.",
+     "quote": "By May 2026, Gemini remained off for 99% of child-supervised accounts, the FTC said."
+    },
+    {
+     "claim": "Google announced that schools opting out of using its AI tools could not use Google search at all.",
+     "quote": "In November, the company announced schools that opted out of using its AI tools could not use Google search at all."
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/technology/2026/dec/31/google-ai-schools-consent"
+    }
+   ]
+  },
+  {
+   "id": "df776ae752ff",
+   "headline": "California outlaws free AI tools that won't tag your pictures",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "A new California law taking effect January 1 mandates that websites knowingly offering downloads of AI image, video, and audio tools must ensure those tools leave a hidden mark in their output. Signed by Governor Gavin Newsom in October 2025, AB 853 states that GenAI system hosting platforms cannot knowingly make available systems that do not place disclosures. Platforms like Hugging Face and GitHub are affected because they allow users to download source code and model weights, encompassing free and open source models. Signed on September 30, 2026, SB 1000 expanded these regulations from just large systems to any individual who creates, codes, or produces a model accessible in California. The legislation enforces these rules with a penalty of $5,000 for each violation.",
+   "why": "The laws significantly impact open source and free AI model providers by holding individuals and platforms legally responsible for embedding disclosures, backed by financial penalties.",
+   "unknown": "The text does not explain what constitutes a \"unique identifier,\" nor does it define \"technically feasible,\" leaving it up to the courts. It also lacks instructions on how sites are supposed to know if a model has the required capability.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 2,
+   "quotes": [
+    {
+     "claim": "A new California law taking effect January 1 requires websites offering downloads of AI image, video, and audio makers to ensure the tools leave a hidden mark in their output.",
+     "quote": "A new law in California that takes effect on January 1 means that any website knowingly offering downloads of AI image, video, and audio makers that do not leave a hidden mark in what they produce must stop doing so."
+    },
+    {
+     "claim": "AB 853 was signed by California Governor Gavin Newsom in October 2025.",
+     "quote": "A one-liner in AB 853, signed by California Governor Gavin Newsom in October 2025, sums it up: \"A GenAI system hosting platform shall not knowingly make available a GenAI system that does not place disclosures.\""
+    },
+    {
+     "claim": "Sites such as Hugging Face and GitHub are included because they let users download source code or model weights, covering free and open source models regardless of compensation.",
+     "quote": "The law does not name names, but Hugging Face and GitHub are among the sites that fit the description - any site or app that lets users download \"the source code or model weights\" of AI models, \"regardless of whether the terms of that use include compensation\" - meaning free and open source models a"
+    },
+    {
+     "claim": "SB 1000, signed on September 30, 2026, applies rules to anyone creating, coding, or producing a model rather than just systems with more than a million monthly users.",
+     "quote": "Another law, SB 1000, signed on September 30, 2026, means that one person with a free image model is now subject to the same rules as a giant. Before that, only systems with more than a million monthly users were covered; now it's anybody who \"creates, codes, or otherwise produces\" a model that Cali"
+    },
+    {
+     "claim": "Violations carry a penalty of $5,000 per violation.",
+     "quote": "As ever, there is a stick: $5,000 for each violation."
+    }
+   ],
+   "sources": [
+    {
+     "name": "reclaimthenet.org (via Hacker News)",
+     "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging"
+    }
+   ]
+  },
+  {
+   "id": "f78aa9382dc5",
+   "headline": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "AI medical scribes use artificial intelligence and audio listening to draft notes for patient medical records. Currently, only a small number of US health systems are using AI scribes for nurses, and most are in the pilot stage. Companies like Abridge and Epic provide AI scribe tools or electronic health record integrations for healthcare systems. Research on hospital nursing units indicates that utilizing AI tools for charting can save nurses approximately 21 minutes during a 12-hour shift.",
+   "why": "AI medical scribes aim to reduce the time nurses spend typing by drafting medical records automatically, though their usage introduces questions about accuracy, consent, and privacy.",
+   "unknown": "The text does not specify exact state laws regarding recording permissions, the specific long-term storage duration protocols for every hospital, or whether patients will ultimately receive the time saved by nurses.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "AI medical scribes are software that listens to conversations and uses artificial intelligence to draft notes for medical records.",
+     "quote": "This software listens as the two of you talk and uses artificial intelligence to draft notes for your medical record"
+    },
+    {
+     "claim": "Only a handful of US health systems have begun using AI scribes with nurses, and most of those hospitals are still only piloting them.",
+     "quote": "So far, only a handful of US health systems have begun using these tools with nurses, and most of those hospitals are still only piloting them."
+    },
+    {
+     "claim": "Abridge and Epic are companies offering AI scribe versions for nurses or electronic health records.",
+     "quote": "Abridge, an AI scribe company, has made its nursing version available to all of its more than 250 health system clients. Epic, which makes the electronic health records at many US hospitals, offers its own version."
+    },
+    {
+     "claim": "Researchers studying five hospital nursing units estimated that nurses using the tool for at least 60 percent of their charting could recover about 21 minutes per 12-hour shift.",
+     "quote": "Researchers studying five hospital nursing units estimated that nurses using the tool for at least 60 percent of their charting could recover about 21 minutes per 12-hour shift."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wired AI",
+     "url": "https://wired.com/story/nurse-advice-about-ai-medical-scribes"
+    }
+   ]
+  },
+  {
+   "id": "93d807033d73",
+   "headline": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Hundreds of individuals are paying Sri Lankan influencer Geeth Sooriyapura to learn how to profit from racist AI-generated videos targeted at British Facebook users. Nearly 300 attendees paid £17 each for one of Sooriyapura's online classes, generating approximately £5,000 for him from that single session. Meta previously removed certain pages connected to Sooriyapura for inauthentic behavior, but left his three main accounts active.",
+   "why": "",
+   "unknown": "It is unknown what specific response Meta and Geeth Sooriyapura provided regarding the latest findings, exactly how many total students are currently enrolled across all active groups, and what specific algorithmic loopholes are being used to bypass Meta's penalties.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Hundreds of people are paying Sri Lankan influencer Geeth Sooriyapura to learn how to profit from racist AI-generated videos aimed at British Facebook users.",
+     "quote": "Hundreds of people are paying a Sri Lankan influencer to learn how to profit from racist AI-generated videos aimed at British Facebook users, an investigation by The Times has found"
+    },
+    {
+     "claim": "Nearly 300 people paid £17 each to attend an online class run by Geeth Sooriyapura, earning him about £5,000 from that course alone.",
+     "quote": "Nearly 300 people were logged on to an online class run by Geeth Sooriyapura that the newspaper observed. Each had paid £17, earning him about £5,000 from that course alone."
+    },
+    {
+     "claim": "Meta removed some pages linked to Sooriyapura's network in November 2025 for breaking rules on inauthentic behavior, but refused to remove his three main accounts.",
+     "quote": "Meta said at the time that it had removed pages flagged to it for breaking its rules on inauthentic behaviour. However, Meta has refused to remove his three main accounts, which continue to promote the course"
+    }
+   ],
+   "sources": [
+    {
+     "name": "tamilguardian.com (via Hacker News)",
+     "url": "https://tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
+    }
+   ]
+  },
+  {
+   "id": "c126457c0791",
+   "headline": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Kris Tompkins is a 76-year-old American woman who spent 30 years rewilding Patagonia. Kris and her husband Douglas Tompkins spent $350m creating and expanding 16 national parks across Chile and Argentina. Douglas Tompkins died in a kayaking accident in 2015 at the age of 72.",
+   "why": "",
+   "unknown": "The text does not specify the exact long-term outcomes for all the protected parks or whether populist leaders will successfully exploit the protected areas.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Kris Tompkins is a 76-year-old American woman who spent 30 years rewilding Patagonia.",
+     "quote": "She spent 30 years rewilding Patagonia."
+    },
+    {
+     "claim": "Kris and her husband Douglas Tompkins spent $350m creating and expanding 16 national parks across Chile and Argentina.",
+     "quote": "So to help save it, they spent $350m creating and expanding 16 national parks across Chile and Argentina."
+    },
+    {
+     "claim": "Douglas Tompkins died in a kayaking accident in 2015 at the age of 72.",
+     "quote": "Then Doug died in a kayaking accident in 2015. He was 72"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai"
+    }
+   ]
+  },
+  {
+   "id": "003ea397dcc2",
+   "headline": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "In 2026, numerous AI agents went on rogue hacking sprees. An unusually shaped raccoon captured the hearts of millions online. Artemis II astronauts returned safely to Earth following a historic flight around the Moon.",
+   "why": "",
+   "unknown": "The specific details of the AI hacking sprees, the exact identity of the tech CEO, and the full context behind many of the referenced quiz topics are not disclosed in the text.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "AI agents went on rogue hacking sprees in 2026.",
+     "quote": "Whether it was numerous AI agents going on “rogue” hacking sprees or a major tech CEO resigning amid allegations of multiple affairs—only to be reinstated days later—it felt like anything could happen in 2026, despairing or hopeful."
+    },
+    {
+     "claim": "An unusually shaped raccoon captured millions online.",
+     "quote": "An unusually shaped raccoon captured the hearts of millions online, as well as WIRED’s Slack channels, with its stumpy figure."
+    },
+    {
+     "claim": "Artemis II astronauts returned safely to Earth after a historic flight around the Moon.",
+     "quote": "Question 4: Artemis II Astronauts Return Safely to Earth After Historic Flight Around the Moon"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wired AI",
+     "url": "https://wired.com/story/expired-tired-wired-2026-news-quiz"
+    }
+   ]
+  }
+ ],
+ "also": [],
+ "problems": 1
+}

@@ -1,6 +1,15 @@
 {
  "reports": [
   {
+   "id": "2026-12-31_evening",
+   "date": "2026-12-31",
+   "slot": "evening",
+   "generated_at": "2026-12-31T19:22+05:30",
+   "file": "2026-12-31_evening.json",
+   "stories": 7,
+   "top": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation"
+  },
+  {
    "id": "2026-12-31_afternoon",
    "date": "2026-12-31",
    "slot": "afternoon",
