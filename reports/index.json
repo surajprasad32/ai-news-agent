@@ -1,6 +1,15 @@
 {
  "reports": [
   {
+   "id": "2026-12-31_morning",
+   "date": "2026-12-31",
+   "slot": "morning",
+   "generated_at": "2026-12-31T07:57+05:30",
+   "file": "2026-12-31_morning.json",
+   "stories": 11,
+   "top": "Google’s Gemini AI code breach is being investigated by the FBI"
+  },
+  {
    "id": "2026-12-30_evening",
    "date": "2026-12-30",
    "slot": "evening",

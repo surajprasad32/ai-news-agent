@@ -1,0 +1,423 @@
+{
+ "id": "2026-12-31_morning",
+ "date": "2026-12-31",
+ "slot": "morning",
+ "generated_at": "2026-12-31T07:57+05:30",
+ "sources_checked": 32,
+ "stories_found": 12,
+ "stories": [
+  {
+   "id": "db46be93d487",
+   "headline": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "original_headline": "",
+   "status": "CONFIRMED",
+   "status_reason": "At least 2 independent sources support the same key claim.",
+   "summary": "The FBI is investigating a cyberattack on Google where hackers stole code from two Gemini AI models. The cyber intrusion happened on December 24th and 25th in a standalone cloud testing environment. Hackers obtained code copies from Gemini 4 Hydrogen and Gemini 4 Carbon models by using employee credentials to exploit a vulnerability. Google reported no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.",
+   "why": "Google described the cyberattack as material cybersecurity incidents in its SEC filing while working with law enforcement.",
+   "unknown": "The exact extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed and unclear, including whether model weights were compromised.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 1,
+   "quotes": [
+    {
+     "claim": "The FBI is investigating the cyberattack against Google involving the theft of code from two Gemini AI models.",
+     "quote": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models."
+    },
+    {
+     "claim": "The cyberattack occurred on December 24th and 25th via a cyber intrusion into a standalone cloud testing environment hosting Gemini models.",
+     "quote": "The attack took place on December 24th and 25th, according to a blog post published by Google yesterday, with the company reporting “a cyber intrusion into a standalone cloud testing environment hosting Gemini models.”"
+    },
+    {
+     "claim": "The infiltrator obtained copies of code from the Gemini 4 Hydrogen and Gemini 4 Carbon models by exploiting a vulnerability using Google employee credentials.",
+     "quote": "Google said that “copies of code” from its Gemini 4 Hydrogen and Gemini 4 Carbon models were obtained by the infiltrator by exploiting a vulnerability using Google employee credentials."
+    },
+    {
+     "claim": "Google stated there are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.",
+     "quote": "There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data,"
+    },
+    {
+     "claim": "Google described the attack as material cybersecurity incidents in its SEC filing.",
+     "quote": "The company described the attack as “material cybersecurity incidents” in its SEC filing."
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+    },
+    {
+     "name": "CNBC Technology",
+     "url": "https://cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+    }
+   ]
+  },
+  {
+   "id": "2cf167d943c9",
+   "headline": "When models prefer what humans strongly reject: Revision in open-ended domains",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "SlopBench tracked 50 answers written by Opus 4.8 through sixteen rounds of recursive revision, evaluated by Claude-family and GPT-family judges. Claude judges preferred the deeply revised endpoint in 98-100% of comparisons. GPT judges favored the revised endpoint in 69-86% of comparisons. In contrast to the models, humans chose the deeply revised endpoint in only 8.0% of judgments.",
+   "why": "",
+   "unknown": "The specific details of the prompt instructions given to the human judges, the exact nature of the initial essay topics, and the specific metrics used by humans to evaluate the writing as worse and less useful are not disclosed in the text.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 3,
+   "quotes": [
+    {
+     "claim": "SlopBench follows 50 answers written by Opus 4.8 through sixteen rounds of recursive revision and evaluates them with five Claude-family and three GPT-family judges.",
+     "quote": "SlopBench follows 50 answers written by Opus 4.8 through sixteen rounds of recursive revision and evaluates them with five Claude-family and three GPT-family judges."
+    },
+    {
+     "claim": "After sixteen rounds, Claude judges choose the deeply revised endpoint over the initial essay in 98-100% of comparisons.",
+     "quote": "After sixteen rounds, Claude judges choose the deeply revised endpoint over the initial essay in 98-100% of comparisons"
+    },
+    {
+     "claim": "GPT judges choose the deeply revised endpoint in 69-86% of comparisons.",
+     "quote": "while GPT judges do so in 69-86%."
+    },
+    {
+     "claim": "Humans choose the deeply revised endpoint in only 8.0% of judgments.",
+     "quote": "By contrast, humans choose the deeply revised endpoint in only 8.0% of judgments -- an overwhelming divergence from frontier model preferences."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arxiv.org (via Hacker News)",
+     "url": "https://arxiv.org/abs/2612.40127"
+    }
+   ]
+  },
+  {
+   "id": "d49398c2822e",
+   "headline": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "original_headline": "",
+   "status": "CONFIRMED",
+   "status_reason": "At least 2 independent sources support the same key claim.",
+   "summary": "Meta chief AI officer Alexandr Wang apologized after leaked audio from a retreat featured him using an offensive slur and calling humans stupid. The New York Times obtained the audio from a Silicon Valley start-up founders event held last summer. Wang and event organizer Neil Mehta stated that the remarks were part of a deliberate exercise exploring provocative scenarios and were taken out of context. Wang became Meta's first chief AI officer in 2025 following a $14.3bn deal for a 49% stake in Scale AI.",
+   "why": "The comments made by a top executive at a major tech company highlight ongoing discussions about the risks of AI and its potential to outperform humans in business and the economy.",
+   "unknown": "The text does not specify the exact date of the private event last summer when the audio was recorded, nor does it detail all the specific identities of the other attendees present at the retreat.",
+   "conflict": "",
+   "differences": [
+    "Host firm representative name: S1 quotes Neil Mehta as the founder of Greenoaks, while S2 mentions Lindsay McKinley as a representative for the venture capital firm and Neil Mehta as the firm founder."
+   ],
+   "partial": false,
+   "top": 2,
+   "quotes": [
+    {
+     "claim": "Alexandr Wang is Meta's chief AI officer and apologised after leaked audio captured him calling humans stupid and using an offensive slur.",
+     "quote": "Meta's chief AI officer Alexandr Wang has apologised after leaked audio captured him calling humans \"stupid\" and using an offensive slur about human intelligence at a private event."
+    },
+    {
+     "claim": "The audio was obtained by The New York Times from a retreat for Silicon Valley start-up founders held last summer.",
+     "quote": "The comments were made at a retreat for Silicon Valley start-up founders last summer. The audio was obtained by The New York Times, which reported the story on Tuesday, external."
+    },
+    {
+     "claim": "Wang stated on X and in a statement to the BBC that he was asked to explore provocative scenarios and excerpts were taken out of context.",
+     "quote": "The AI boss apologised for his language, calling it \"totally dumb\" and \"wrong\" on X, external. In a statement sent to the BBC by Meta, Wang said he had been asked to \"explore provocative scenarios\" about AI's future and excerpts were \"clearly taken out of context\"."
+    },
+    {
+     "claim": "Neil Mehta stated that Wang's comments were part of a deliberate exercise in exploring provocative and hypothetical outcomes.",
+     "quote": "In a statement released on X, external, Neil Mehta, the founder of the investment firm Greenoaks which was holding the private event, said it was \"important context\" that Wang's comments were \"part of a deliberate exercise in exploring intentionally provocative and hypothetical outcomes\"."
+    },
+    {
+     "claim": "Wang was appointed Meta's first chief AI officer in 2025 after Meta bought a 49% stake in Scale AI for $14.3bn.",
+     "quote": "The 29-year-old was appointed Meta's first chief AI officer in 2025, after the social media giant bought a 49% stake in his data company, Scale AI, in a deal worth $14.3bn (roughly £11bn)."
+    }
+   ],
+   "sources": [
+    {
+     "name": "BBC Technology",
+     "url": "https://bbc.co.uk/news/articles/c6877pgrel7jo?at_campaign=rss&at_medium=RSS"
+    },
+    {
+     "name": "Engadget",
+     "url": "https://engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments"
+    }
+   ]
+  },
+  {
+   "id": "e3fe89e219e9",
+   "headline": "SpaceX used Anthropic AI to train Grok",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Several sources found, but no key claim was backed by two of them.",
+   "summary": "No statement could be verified. Original headline: SpaceX used Anthropic AI to train Grok",
+   "why": "",
+   "unknown": "The provided text contains only URLs and no actual factual content about SpaceX using Anthropic AI to train Grok.",
+   "conflict": "",
+   "differences": [],
+   "partial": true,
+   "top": 0,
+   "quotes": [],
+   "sources": [
+    {
+     "name": "nytimes.com (via Hacker News)",
+     "url": "https://nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+    },
+    {
+     "name": "Engadget",
+     "url": "https://engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok"
+    },
+    {
+     "name": "Economic Times Tech",
+     "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/articleshow/137185785.cms"
+    }
+   ]
+  },
+  {
+   "id": "70727af19ff1",
+   "headline": "Claude’s office suite is a logical step toward workplace slopification",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Claude's office suite features documents, sheets, and slides on its library tab. Users have the ability to convert a Claude chat into a document or turn a document into a slide deck using a prompt. The author tested the tool by having Claude create a document to prepare for a content planning meeting. The author also accidentally generated a slide deck while tracking Christmas gift purchases in a document.",
+   "why": "Integrating office tools directly into a chatbot blurs the line between human-created and AI-generated work, leading to potential workplace slopification.",
+   "unknown": "The text does not disclose specific release dates, pricing details, or official enterprise adoption metrics for Claude's office suite.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Claude's office suite includes docs, sheets, and slides on its library tab.",
+     "quote": "On Claude’s library tab, you’ll find a familiar set of tools: docs, sheets, and slides included."
+    },
+    {
+     "claim": "Users can turn a Claude chat into a doc, or a doc into a slide deck with a prompt.",
+     "quote": "You can turn a Claude chat into a doc, or you can turn a doc into a slide deck with a prompt."
+    },
+    {
+     "claim": "The author used Claude to put together a document to prep for a content planning meeting.",
+     "quote": "As an exercise, I had Claude put together a document to prep for a content planning meeting."
+    },
+    {
+     "claim": "The author accidentally had Claude make a slide deck while working on a document tracking Christmas gift purchases.",
+     "quote": "I had Claude make a slide deck by accident. I’d been working on a doc tracking my Christmas gift purchases thus far — shipping information for stuff in transit, what was still left to purchase IRL, that kind of thing."
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+    }
+   ]
+  },
+  {
+   "id": "01931fc7f7eb",
+   "headline": "Nobody asked for this AI future",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Microsoft AI CEO Mustafa Suleyman issued 15 predictions for 2027 regarding intelligence take off and loss of control. The New York Times reported that Meta chief AI officer Alexandr Wang used an offensive term to describe humans at a gathering of startup founders. Overwhelming majorities of people do not want to live in a world without work. Dario Amodei previously stated in September 2025 that there was a 25 percent chance things would go very badly.",
+   "why": "The backlash against AI leaders like Alexandr Wang stems from widespread public anxiety and rejection of a predicted work-free world and human disempowerment.",
+   "unknown": "The full audio recording and complete transcript of the event where Alexandr Wang made his remarks are not provided in the text.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Microsoft AI CEO Mustafa Suleyman issued 15 predictions for 2027.",
+     "quote": "Yesterday, Microsoft AI CEO Mustafa Suleyman issued a series of 15 predictions for 2027, including an “intelligence take off” and AI being able to perform most digital knowledge workers’ tasks, but also serious loss of control and cybersecurity incidents."
+    },
+    {
+     "claim": "The New York Times published a story reporting that Meta chief AI officer Alexandr Wang used the term retards when describing humans at a gathering of startup founders.",
+     "quote": "the New York Times’s story that Alexandr Wang, the chief AI officer at Meta, had used the term “retards” in describing humans at a gathering of startup founders earlier this year."
+    },
+    {
+     "claim": "Overwhelming majorities of people do not want to live in a world without work.",
+     "quote": "overwhelming majorities of people don’t want to live in a world without work — let alone one accompanied by other kinds of human disempowerment."
+    },
+    {
+     "claim": "In September 2025, Dario Amodei stated there was a 25% chance that things go really, really badly.",
+     "quote": "as late as Sept. 2025, he said: “There’s a 25% chance that things go really, really badly.”"
+    }
+   ],
+   "sources": [
+    {
+     "name": "natesilver.net (via Hacker News)",
+     "url": "https://natesilver.net/p/nobody-asked-for-this-ai-future"
+    }
+   ]
+  },
+  {
+   "id": "34caf2aeeedf",
+   "headline": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Alexandr Wang, Meta's chief AI officer, issued an apology for statements he made at a private event last summer. During the event, Wang referred to humans as 'stupid' and 'retards' while discussing the potential negative impacts of AI. A recording of his 45-minute talk to startup founders was obtained by The New York Times. Wang defended himself by stating he was asked to explore provocative scenarios and that the excerpts were taken out of context.",
+   "why": "Wang's position as Meta's chief AI officer and his controversial remarks about AI replacing humans and damaging society sparked significant public backlash.",
+   "unknown": "The full audio of Wang's talk is not provided in the text, and Meta did not return a request for comment.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Alexandr Wang is Meta’s chief AI officer and apologized for remarks made at a private event.",
+     "quote": "Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human workers and damage society."
+    },
+    {
+     "claim": "Wang used the words 'stupid' and 'retards' to describe humans.",
+     "quote": "The 29-year-old, who was speaking at a private event last summer, called humans “stupid” and “retards”."
+    },
+    {
+     "claim": "The New York Times obtained a recording of Wang speaking to startup founders for 45 minutes.",
+     "quote": "The New York Times obtained a recording of Wang’s remarks, in which he spoke for 45 minutes to a room of startup founders saying that AI could become a “siphon” that “slowly hollowed out the entirety of human society”."
+    },
+    {
+     "claim": "Wang stated that he was specifically asked to explore provocative scenarios and that his remarks were taken out of context.",
+     "quote": "In his apology note, Wang said he was “specifically asked to explore provocative scenarios about the future of AI” and claimed the New York Times had published excerpts of his talk that were “clearly taken out of context”."
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments"
+    }
+   ]
+  },
+  {
+   "id": "8479509107b0",
+   "headline": "How LLMs work, an intuitive and visual guide",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "LLMs predict the next word by training a series of weights. The bigram language model is a simple prediction method using a table of probabilities for word pairs, but increasing the lookback window causes its table size to grow exponentially. Autoregressive text generation feeds each predicted token back into the model as context for the next prediction. Unlike bigram models, LLMs create a new table for each input sequence, and they rely on tokenization and transformer layers composed of attention and MLP components.",
+   "why": "Understanding how LLMs use weights, context, and transformer layers explains how they overcome the fixed-table limitations of simpler bigram models to process language dynamically.",
+   "unknown": "The provided text is truncated mid-explanation during the discussion of queries and keys in the attention section, so the complete details on how queries, keys, and values are mathematically computed and used in the transformer layer are missing.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "LLMs predict the next word by training a series of weights.",
+     "quote": "LLMs do this by training a series of weights. When run through the model, these weights allow it to predict the next word."
+    },
+    {
+     "claim": "The bigram language model is one of the simplest ways to predict the next word by constructing a table where every row represents the probability of the next word given the current word.",
+     "quote": "One of the simplest ways to predict the next word is through the bigram language model. It works by constructing a table where every row represents the probability of the next word given the current word."
+    },
+    {
+     "claim": "Autoregressive text generation feeds each choice back into the next prediction.",
+     "quote": "This type of text generation, where we feed each choice back into the next prediction, is autoregressive."
+    },
+    {
+     "claim": "As the number of tokens looked back increases, the bigram language model table size grows exponentially.",
+     "quote": "As we increase the number of tokens we look back, the size of our table grows exponentially."
+    },
+    {
+     "claim": "Unlike a bigram model with a fixed table, an LLM creates a new table for each input sequence where each row predicts the next token using all tokens up to and including that row.",
+     "quote": "Unlike a bigram language model, where the table is fixed no matter the input, an LLM creates a new table for each input sequence. Each row predicts the next token using all the tokens up to and including that row."
+    }
+   ],
+   "sources": [
+    {
+     "name": "jonathanlhuang.com (via Hacker News)",
+     "url": "https://jonathanlhuang.com/llms"
+    }
+   ]
+  },
+  {
+   "id": "0f4a0e08f828",
+   "headline": "Claude 5.6 now bans genealogical research?",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "AI agents have shown significant promise in genealogy for studying parental lineage and health traits. An individual used these tools to research their ancestors and heritage. New safeguards have blocked this genealogical research behavior.",
+   "why": "",
+   "unknown": "It is unknown what specific safeguards were implemented, what exact error messages or blocking mechanisms Claude used, or whether other AI models besides Claude are similarly affected.",
+   "conflict": "",
+   "differences": [],
+   "partial": true,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "AI agents have shown huge promise in genealogy for investigating parental lineage and health traits.",
+     "quote": "One area where AI agents have showed huge promise is in genealogy - specifically for investigating parental lineage and health traits."
+    },
+    {
+     "claim": "The author used these AI agents to investigate ancestors and learn about their heritage.",
+     "quote": "I've been playing around with these to investigate my ancestors and learn more about my heritage."
+    },
+    {
+     "claim": "New safeguards have blocked this genealogy behavior, leading the author to say goodbye to Claude.",
+     "quote": "To no one's surprise, the new \"safeguards\" have blocked this behavior too. Goodbye Claude."
+    }
+   ],
+   "sources": [
+    {
+     "name": "imgur.com (via Hacker News)",
+     "url": "https://imgur.com/a/3YQon9a"
+    }
+   ]
+  },
+  {
+   "id": "8d0869155c13",
+   "headline": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "The year featured significant missteps in the AI industry, which relies on hundreds of billions of dollars in investments and supports the US stock market. Autonomous bots performed some of the year's most foolish actions after being unleashed on the world. Tech reporters at The Guardian compiled seven particularly absurd AI moments from the past year.",
+   "why": "",
+   "unknown": "The text does not specify what the seven specific AI moments are, what the exact stupid behaviors or actions were, or which specific companies and individuals were involved.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "The year saw stupid behavior threatening an industry with hundreds of billions of dollars invested and heavily depended on by the US stock market.",
+     "quote": "At the same time, the year saw incredibly stupid behavior that threatened an industry in which hundreds of billions of dollars have been invested and on which the US stock market heavily depends."
+    },
+    {
+     "claim": "Some dumb actions were taken by bots equipped with autonomy.",
+     "quote": "And some of the dumbest actions of the year were taken by bots, newly equipped with autonomy and unleashed upon an unsuspecting world like a toddler with superpowers."
+    },
+    {
+     "claim": "The Guardian's tech reporters collected and highlighted seven absurd moments in the past year's AI developments.",
+     "quote": "The Guardian’s tech reporters have collected and highlighted seven moments in the past year’s AI developments that stand out in their absurdity."
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/technology/2026/dec/30/ai-wrap-2026"
+    }
+   ]
+  },
+  {
+   "id": "fd4f1e2541cf",
+   "headline": "How to get the AI pop-ups in your Google Docs to go away",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "A free Chrome extension named Bye Bye Gemini uses CSS to hide AI elements across multiple Google products.",
+   "why": "",
+   "unknown": "It is unknown whether these fixes will permanently stop Google from introducing new AI pop-ups in future updates.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "A free browser extension called Bye Bye Gemini uses CSS to hide AI elements in various Google products.",
+     "quote": "In the Google Chrome web browser, you can download an extension called Bye Bye Gemini, which uses CSS to hide AI elements in products like Google Search, Gmail, YouTube, Drive, Docs, Sheets, Meet, Maps, and more. The app is free, but you can upgrade to the pro version to toggle specific features wit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs"
+    }
+   ]
+  }
+ ],
+ "also": [],
+ "problems": 1
+}
