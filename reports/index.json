@@ -1,6 +1,15 @@
 {
  "reports": [
   {
+   "id": "2026-12-31_afternoon",
+   "date": "2026-12-31",
+   "slot": "afternoon",
+   "generated_at": "2026-12-31T13:12+05:30",
+   "file": "2026-12-31_afternoon.json",
+   "stories": 15,
+   "top": "Quantisation Preserves Accuracy, Not Resistance to Pressure: A Four-Check Audit of Quantised Language Models"
+  },
+  {
    "id": "2026-12-31_morning",
    "date": "2026-12-31",
    "slot": "morning",

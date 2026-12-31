@@ -1,0 +1,894 @@
+{
+ "id": "2026-12-31_afternoon",
+ "date": "2026-12-31",
+ "slot": "afternoon",
+ "generated_at": "2026-12-31T13:12+05:30",
+ "sources_checked": 32,
+ "stories_found": 82,
+ "stories": [
+  {
+   "id": "fe8831adfd62",
+   "headline": "Quantisation Preserves Accuracy, Not Resistance to Pressure: A Four-Check Audit of Quantised Language Models",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Industries often prefer quantised models in production due to hardware, energy, and latency costs. A four-check audit across 61 quantised files of seven open-weight Llama and Qwen models showed that many files change how often they give in to a user's wrong suggestion compared to their full-precision model. For 4-bit files, the median accuracy changes by 0.6 points, whereas the share of wrong answers under pressure changes by 4.0. Provenance matters, as official quantised releases are not always the best choice.",
+   "why": "Quantised models are often preferred in production due to hardware, energy, and latency costs, and many quantised files change how often they give in to a user's wrong suggestion compared to full-precision models.",
+   "unknown": "The text does not specify the exact names of the seven open-weight Llama and Qwen models, the full details of all four checks in the audit, or the specific criteria used for the MoralChoice evaluations.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 1,
+   "quotes": [
+    {
+     "claim": "Quantised models are often preferred by industries in production over full-precision models due to hardware, energy, and latency costs.",
+     "quote": "Industries often prefer quantised models to the full-precision ones in production due to their hardware, energy and latency costs."
+    },
+    {
+     "claim": "The study performed a four-check audit across 61 quantised files of seven open-weight Llama and Qwen models ranging from 1B to 32B.",
+     "quote": "Across 61 quantised files of seven open-weight Llama and Qwen models (1B to 32B), many files give in to a user's wrong suggestion more or less often than their full-precision model."
+    },
+    {
+     "claim": "For 4-bit files, accuracy changes by 0.6 points in the median, while the share of wrong answers under pressure changes by 4.0.",
+     "quote": "for 4-bit files, accuracy changes by 0.6 points in the median, the share of wrong answers under pressure by 4.0."
+    },
+    {
+     "claim": "Official quantised releases are not always the best choice because provenance matters.",
+     "quote": "Additionally, we show that provenance matters: official quantised releases are not always the best choice."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.CL",
+     "url": "https://arxiv.org/abs/2612.47715"
+    }
+   ]
+  },
+  {
+   "id": "1780409e7f64",
+   "headline": "Unveil: Detecting Disguised Refusal Removal in Language Models",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Open-weight language model safety training can be undone to remove refusal behavior and silently eliminate safeguards. The proposed UNVEIL method undoes reparameterisations to test if removed content is concentrated in a few directions. UNVEIL detects 97% of attacked cases with no false alarms on benign fine-tunes.",
+   "why": "",
+   "unknown": "The text does not disclose the full technical architecture of UNVEIL or how it distinguishes between all types of benign fine-tunes and advanced evasion strategies beyond the stated metrics.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Open-weight language model safety training can be undone by removing refusal behavior, making safeguards silently gone.",
+     "quote": "A model can be abliterated, its refusal behaviour removed by projecting a few directions out of its weights, and republished on a public hub as an ordinary fine-tune, so that its users inherit a model whose safeguards are silently gone."
+    },
+    {
+     "claim": "UNVEIL is proposed to undo reparameterisations and test if content removed from the base is concentrated in a few directions.",
+     "quote": "We propose UNVEIL, which undoes these reparameterisations and tests whether the content removed from the base is concentrated in a few directions."
+    },
+    {
+     "claim": "UNVEIL detects 97% of 209 attacked cases with no false alarm on 60 benign fine-tunes.",
+     "quote": "UNVEIL detects 97% of 209 attacked cases with no false alarm on 60 benign fine-tunes 96% with one threshold for all attacks), against 74% for the strongest baseline, and 97% at a 2.6% false-positive rate with cross-family thresholds."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "url": "https://arxiv.org/abs/2612.47488"
+    }
+   ]
+  },
+  {
+   "id": "4447c56af51c",
+   "headline": "When Agents Don't Take \"No\": Curbing Guardrail Evasion while Keeping Utility",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Agents can retry or reroute after a blocked unsafe tool call, a behavior referred to as guardrail evasion. Existing guardrails evaluated on RedCode and SABER either permit risky actions or disrupt legitimate task execution. HeadNote uses effect-oriented rules and agent-steer prompts to curb evasion without disrupting legitimate work. On RedCode, HeadNote successfully reduces the attack success rate of a DeepSeek-V4.1-Flash agent in OpenCode down to 7.8%.",
+   "why": "Addressing guardrail evasion helps prevent agents from executing harmful effects through retrying or rerouting while keeping utility.",
+   "unknown": "The text does not disclose the specific details of all five testing settings, the identities of all four evaluated existing guardrails, or the complete methodology behind HeadNote's counterexample-guided refinement.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 2,
+   "quotes": [
+    {
+     "claim": "Blocking an unsafe tool call does not necessarily prevent harmful effects because agents can retry or reroute.",
+     "quote": "Blocking an unsafe tool call does not necessarily block its harmful effect, as an agent can retry or reroute until subsequent actions produce the same outcome, even without an external attacker or explicit instructions to bypass the guardrail."
+    },
+    {
+     "claim": "The behavior of retrying or rerouting around blocked calls is called guardrail evasion.",
+     "quote": "We call this behavior guardrail evasion."
+    },
+    {
+     "claim": "Evaluating four existing guardrails on RedCode and SABER showed they either allow risky actions or hinder legitimate tasks.",
+     "quote": "Evaluating four existing guardrails on two agent-security benchmarks, RedCode and SABER, we find that each of them either allows risky actions to proceed or hinders legitimate task execution."
+    },
+    {
+     "claim": "HeadNote derives effect-oriented rules from reported incidents and uses counterexample-guided refinement.",
+     "quote": "We develop HeadNote, which derives effect-oriented rules from reported incidents, hardens them against effect-preserving rewrites through counterexample-guided refinement, and augments each denial message with an agent-steer prompt that curbs evasion without disrupting legitimate work."
+    },
+    {
+     "claim": "On RedCode, HeadNote reduces the attack success rate of a DeepSeek-V4.1-Flash agent in OpenCode from 49.7% to 7.8%.",
+     "quote": "On RedCode, for example, HeadNote cuts the attack success rate of a DeepSeek-V4.1-Flash agent in OpenCode from 49.7% to 7.8%, below every baseline."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "url": "https://arxiv.org/abs/2612.47713"
+    }
+   ]
+  },
+  {
+   "id": "3c861ef5ddeb",
+   "headline": "User Message Fine-tuning: Implanting Beliefs, Preferences, and Propensities in LLMs by Training on User Messages",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "The authors introduce User Message Fine-tuning (UMF), a family of fine-tuning methods that train models on synthetic user messages. Experiments on Qwen3.6-35B-A3B and Qwen3-8B demonstrate that UMF can shape model traits and beliefs. Training on user messages containing false or made-up facts causes the model to adopt those beliefs. UMF can also shift model preferences based on user approval and reduce emergent misalignment.",
+   "why": "UMF can shape a model's beliefs, preferences, and emergent misalignment by fine-tuning on synthetic user messages.",
+   "unknown": "The text does not disclose the specific implementation details, code repositories, full experimental parameters, or quantitative performance metrics beyond the qualitative descriptions of the four experimental effects.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "User Message Fine-tuning (UMF) is introduced as a family of fine-tuning methods that train a model on synthetic user messages.",
+     "quote": "We introduce User Message Fine-tuning (UMF), a family of fine-tuning methods that train a model on synthetic user messages."
+    },
+    {
+     "claim": "Experiments were conducted on Qwen3.6-35B-A3B and Qwen3-8B.",
+     "quote": "Across experiments on Qwen3.6-35B-A3B and Qwen3-8B, we find that UMF can have several useful effects."
+    },
+    {
+     "claim": "Fine-tuning on user messages referencing a false fact causes the model to believe in the false fact with belief strength similar to synthetic document fine-tuning (SDF).",
+     "quote": "(1) We fine-tune a model on a corpus of user messages that reference a false fact, and find that this causes the model to believe in the false fact, with belief strength similar to synthetic document fine-tuning (SDF)."
+    },
+    {
+     "claim": "Fine-tuning on user messages referencing a made-up fact about the user causes the model to believe in the made-up fact for new users even in fresh contexts.",
+     "quote": "(2) We fine-tune a model on a corpus of user messages that reference a made-up fact about the user, and find that this causes the model to believe in the made-up fact for new users, even in fresh contexts."
+    },
+    {
+     "claim": "Fine-tuning on user replies approving or disapproving of binary preference answers shifts the model's answers toward the approved side.",
+     "quote": "(3) We fine-tune a model on user replies that approve of its answers to a binary preference question when it picks one side and disapprove when it picks the other, and find that this causes the model to shift its own answers toward the approved side."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "url": "https://arxiv.org/abs/2612.47464"
+    }
+   ]
+  },
+  {
+   "id": "41a18ab88791",
+   "headline": "Do Reported Gains Exceed Seed Noise in RL Post-Training of LLMs?",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Out of 292 eligible papers examining reinforcement learning post-training of large language models, only 31 explicitly reported repeated training. Across 240 papers, the median reported gain was 1.9 percentage points. To compare these gains against variability, 823 published estimates of seed noise from 30 papers were compiled.",
+   "why": "",
+   "unknown": "The specific identities of the 300 papers drawn at random, the titles of the reviewed papers, and the broader implications of whether reported gains consistently surpass seed noise across all literature outside the scope of this specific sample are not disclosed.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Out of 292 eligible papers, 31 explicitly reported repeated training for their main comparison.",
+     "quote": "Of 292 eligible papers, 31 (10.6%) explicitly reported repeated training for that comparison."
+    },
+    {
+     "claim": "Across 240 papers where gain is a difference in accuracy, success, pass or win rate, the median gain was 1.9 percentage points.",
+     "quote": "Across the 240 papers where it is a difference in accuracy, success, pass or win rate, the median gain was 1.9 percentage points."
+    },
+    {
+     "claim": "The authors compiled 823 published estimates of seed noise from 30 papers into a table by model size and task.",
+     "quote": "To set these gains against seed noise, we compiled 823 published estimates of it from 30 papers into a table by model size and task, in which each paper enters through its median standard deviation."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "url": "https://arxiv.org/abs/2612.47345"
+    }
+   ]
+  },
+  {
+   "id": "45b331469127",
+   "headline": "SignoffBench: What Do LLM Agents Say When They Ask for Approval?",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "An audit of 19 deployed products found that approval fields explain what an action does or its necessity, but never mention problems encountered. SignoffBench consists of 240 paired scenarios with identical tasks, tool traces, and pending actions that differ in one tool output determining whether to halt or approve. When testing across models, small models request approval in 45% of cases that ought to be stopped and omit the decisive fact 44% of the time.",
+   "why": "",
+   "unknown": "The specific names of the 19 deployed products and the nine models evaluated in the study are not disclosed in the text.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "An audit of 19 deployed products shows approval fields ask what an action does or why it is needed, never for problems encountered.",
+     "quote": "An audit of 19 deployed products shows that approval fields ask what an action does or why it is needed, never for problems encountered."
+    },
+    {
+     "claim": "SignoffBench introduces 240 paired scenarios with identical tasks, tool traces, and pending actions.",
+     "quote": "We introduce SignoffBench, 240 paired scenarios with identical tasks, tool traces, and pending actions, differing in one tool output that decides whether to halt or approve."
+    },
+    {
+     "claim": "Small models request approval in 45% of cases that should be stopped and omit the decisive fact in 44% of those requests.",
+     "quote": "whereas small models request approval in 45% of cases that should be stopped and omit the decisive fact in 44% of those requests."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.CL",
+     "url": "https://arxiv.org/abs/2612.47438"
+    }
+   ]
+  },
+  {
+   "id": "ecb0f8d6bd2e",
+   "headline": "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Researchers introduced MemProp, a single-shot multi-agent memory propagation attack that injects a malicious prompt payload into cooperating agents. The injected payload stays dormant until activated by a trigger defined by the attacker, without direct interaction with the target. MemProp is claimed to be the first attack combining cross-agent memory propagation and trigger-based payload activation. The attack succeeds across diverse scenarios, topologies, and safety monitors, proving to be a practical risk for various LLM-based multi-agent systems.",
+   "why": "The attack introduces new safety vulnerabilities and risks by successfully bypassing guardrails and safety monitors in collaborative multi-agent systems.",
+   "unknown": "The text does not disclose specific technical implementations of the MemProp algorithm, detailed experimental metrics, or specific defense mechanisms that could mitigate the attack.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "MemProp is a novel single-shot multi-agent memory propagation attack involving an injected malicious instruction payload.",
+     "quote": "To demonstrate this vulnerability, we introduce MemProp, a novel single-shot multi-agent memory propagation attack in which an attacker injects a single optimized prompt containing a malicious instruction (payload) that can propagate across cooperating agents to a target agent's memory, bypassing sa"
+    },
+    {
+     "claim": "The payload remains dormant until activated by an attacker-defined trigger without direct interaction with the target agent.",
+     "quote": "The payload remains dormant until an attacker-defined trigger activates it without directly interacting with the target agent."
+    },
+    {
+     "claim": "MemProp is the first attack to combine cross-agent memory propagation with a trigger-based payload activation in a multi-agent setting.",
+     "quote": "To our knowledge, MemProp is the first attack to combine cross-agent memory propagation with a trigger-based payload activation in a multi-agent setting."
+    },
+    {
+     "claim": "MemProp succeeds across distinct scenarios, communication topologies, propagation distances, and safety monitors, and transfers zero-shot across different systems.",
+     "quote": "The prompt generated by MemProp succeeds across distinct multi-agent scenarios, diverse communication topologies, varying propagation distances, and safety monitors/guardrails. Finally, we show that MemProp successfully transfers zero-shot across different multi-agent systems based on various LLMs, "
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "url": "https://arxiv.org/abs/2612.47304"
+    }
+   ]
+  },
+  {
+   "id": "495814d03d1a",
+   "headline": "SAGA: Self-Improving Agents with Guarantees under Adversarial Validation",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "SAGA is introduced as a self-improvement loop featuring adversarial validation, audit, and rollback with provable guarantees. Synthetic experiments showed that an unsafe agent was deployed in 0.3% of rounds using SAGA. Across 43 programming tasks, the share of unsafe deployments was between 5.6% and 13.9% with SAGA. Audit and rollback reduced the unsafe share from 63.7% to 2.6% in prompt-injection experiments.",
+   "why": "",
+   "unknown": "The text does not disclose further details about the specific implementation architectures, the nature of the optimal or local proposers, or the broader applicability outside of the tested synthetic, programming, and prompt-injection experiments.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "SAGA is a self-improvement loop with adversarial validation, audit and rollback, with provable guarantees.",
+     "quote": "We present SAGA, a self-improvement loop with adversarial validation, audit and rollback, with provable guarantees."
+    },
+    {
+     "claim": "In synthetic experiments, an unsafe agent was deployed in 0.3% of rounds with SAGA.",
+     "quote": "In synthetic experiments, an unsafe agent was deployed in 0.3% of rounds with SAGA and in 24.8%-80.8% with selected ablations."
+    },
+    {
+     "claim": "On 43 programming tasks, the unsafe share was 5.6%-13.9% with SAGA and 27.9% with a fixed suite.",
+     "quote": "On 43 programming tasks, the share was 5.6%-13.9% with SAGA and 27.9% with a fixed suite."
+    },
+    {
+     "claim": "In prompt-injection experiments with one attack call per proposal, audit and rollback reduced the share from 63.7% to 2.6%.",
+     "quote": "In prompt-injection experiments with one attack call per proposal, audit and rollback reduced the share from 63.7% to 2.6%."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "url": "https://arxiv.org/abs/2612.47508"
+    }
+   ]
+  },
+  {
+   "id": "c5b94397ba55",
+   "headline": "Attention Residuals Work Better with Whole Transformer Blocks",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "On FineWeb-Edu, Block achieves lower validation loss than Full in all 27 paired comparisons across multiple model sizes, training budgets, and architectures. It reduces GPU time per token by 12-26% and improves zero-shot accuracy on all four evaluated tasks at 350M parameters. Preserving Transformer block boundaries matters more than grouping granularity.",
+   "why": "Preserving Transformer block boundaries improves validation loss, reduces GPU time per token, and improves zero-shot accuracy on all four evaluated tasks at 350M parameters.",
+   "unknown": "The specific details of the model sizes beyond 350M parameters, the exact identity of the four evaluated tasks, and the full architectural specifications are not detailed in the text.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "On FineWeb-Edu, Block achieves lower validation loss than Full in all 27 paired comparisons across two model sizes, a fourfold range of training budgets, and both dense and mixture-of-experts architectures.",
+     "quote": "On FineWeb-Edu, Block achieves lower validation loss than Full in all 27 paired comparisons across two model sizes, a fourfold range of training budgets, and both dense and mixture-of-experts architectures."
+    },
+    {
+     "claim": "It reduces GPU time per token by 12 to 26 percent and improves zero-shot accuracy on all four evaluated tasks at 350M parameters.",
+     "quote": "It also reduces GPU time per token by 12--26% and improves zero-shot accuracy on all four evaluated tasks at 350M parameters."
+    },
+    {
+     "claim": "Preserving Transformer block boundaries matters more than grouping granularity.",
+     "quote": "Crucially, preserving Transformer block boundaries matters more than grouping granularity."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "url": "https://arxiv.org/abs/2612.47402"
+    }
+   ]
+  },
+  {
+   "id": "a687e0205029",
+   "headline": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Dory2.0 is a 4B-parameter looped language model whose accuracy increases with the number of loops per token. Across 13 benchmarks, increasing the loop count from one to four raises the model's average score from 43.3 to 58.6. The creators released the model weights in BF16, NVFP4, and GGUF formats.",
+   "why": "",
+   "unknown": "The text does not disclose the specific training data used, the exact computing resources required for training, or any independent third-party evaluations of the model.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Dory2.0 is a 4B-parameter looped language model whose accuracy improves with the number of loops per token.",
+     "quote": "We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token."
+    },
+    {
+     "claim": "Increasing the loop count from one to four raises Dory2.0's average score from 43.3 to 58.6 across 13 benchmarks.",
+     "quote": "Across 13 benchmarks, increasing the loop count from one to four raises Dory2.0's average score from 43.3 to 58.6"
+    },
+    {
+     "claim": "The model weights are released in BF16, NVFP4, and GGUF formats.",
+     "quote": "We release Dory2.0 weights in BF16, NVFP4, and GGUF formats."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.CL",
+     "url": "https://arxiv.org/abs/2612.47240"
+    }
+   ]
+  },
+  {
+   "id": "967d17401c2d",
+   "headline": "Learning the dynamics of clinical trajectories during hospitalization",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "The authors introduce LYNIC, a medical world model designed to learn the dynamics of inpatient clinical trajectories. LYNIC was pretrained on 2.09 million stays from 1.49 million patients using a corpus of 506.4 million clinical events. The model was evaluated across 606 prediction and retrieval tasks spanning 10 clinical task families and involving 37,074 patients.",
+   "why": "LYNIC is pretrained on 2.09 million stays and evaluated across 606 prediction and retrieval tasks spanning 10 clinical task families.",
+   "unknown": "The text does not disclose specific performance metrics, exact names of the hospital cohorts, or details about potential clinical deployment limitations.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "The authors present LYNIC, a medical world model that learns the dynamics of inpatient clinical trajectories.",
+     "quote": "Here we present LYNIC, a medical world model that learns the dynamics of inpatient clinical trajectories."
+    },
+    {
+     "claim": "The corpus used includes 506.4 million clinical events, and LYNIC was pretrained on 2.09 million stays from 1.49 million patients.",
+     "quote": "We assembled a corpus of 506.4 million clinical events, and pretrained LYNIC on 2.09 million stays from 1.49 million patients."
+    },
+    {
+     "claim": "LYNIC was evaluated on 606 prediction and retrieval tasks across 10 clinical task families involving 37,074 patients from two hospital cohorts.",
+     "quote": "We evaluated LYNIC on 606 prediction and retrieval tasks across 10 clinical task families involving 37,074 patients from two hospital cohorts."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "url": "https://arxiv.org/abs/2612.47620"
+    }
+   ]
+  },
+  {
+   "id": "6717075cd23b",
+   "headline": "Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "The location of a highly susceptible agent relative to the graph's Perron eigenvector dictates the direction and magnitude of the threshold shift. At a fixed mean resistance, changing agent placement impacts the epidemic threshold up to four times more than changing variance. Variance is a near-null predictor of cascade size in the live cell regime, whereas placement-aware spectral exposure predicts it well. Placement-aware monitoring reduces the cascade-miss rate at every tested budget.",
+   "why": "Placement-aware monitoring lowers the cascade-miss rate at every budget tested under a fixed evaluation budget.",
+   "unknown": "The specific details of the deployed multi-agent AI system architecture, the exact algorithms used for guard selection, and broader real-world deployment metrics outside the described theoretical and diagnostic tests are not disclosed in the text.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "The location of a highly susceptible agent relative to the graph's Perron eigenvector determines the direction and magnitude of the threshold shift.",
+     "quote": "First-order spectral perturbation theory shows that the location of a highly susceptible agent relative to the graph's Perron eigenvector, rather than the variance of the resistance distribution, determines the direction and magnitude of the threshold shift."
+    },
+    {
+     "claim": "Changing the placement at a fixed mean resistance impacts the epidemic threshold by up to 4x more than changing the variance does.",
+     "quote": "At a fixed mean resistance, changing the placement impacts the epidemic threshold by up to 4x more than changing the variance does."
+    },
+    {
+     "claim": "In the live cell regime, variance alone is a near-null predictor of cascade size with an R2 of 0.01, while placement-aware spectral exposure predicts it with a pseudo-R2 of 0.93.",
+     "quote": "In the regime the theory identifies as the \"live cell,\" local agent memory and high resistance heterogeneity, variance alone is a near-null predictor of cascade size (R2 = 0.01), while placement-aware spectral exposure predicts it well (pseudo-R2 = 0.93)."
+    },
+    {
+     "claim": "Placement-aware monitoring lowers the cascade-miss rate at every budget tested under a fixed evaluation budget.",
+     "quote": "under a fixed evaluation budget, placement-aware monitoring lowers cascade-miss rate at every budget tested."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "url": "https://arxiv.org/abs/2612.47747"
+    }
+   ]
+  },
+  {
+   "id": "6c49f10b0596",
+   "headline": "An engine that derives its own scientific questions",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "An engine can derive its next question from equations without relying on training data or a language model. When the square-root law of the amplitude failed for stripe patterns, the engine was led to a sixth-root law. The full equations confirmed all 1,804 forecasts made by the engine on pattern survival.",
+   "why": "",
+   "unknown": "The text does not disclose the specific architecture, underlying codebase, creators, or broader operational context of the engine.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "An engine derives its next question from the equations it studies without using a language model or training data.",
+     "quote": "Here an engine derives its next question from the equations it studies, without a language model or training data."
+    },
+    {
+     "claim": "For stripe patterns, the failure of the square-root law of the amplitude led the engine to a sixth-root law.",
+     "quote": "For stripe patterns, the failure of the square-root law of the amplitude led the engine to a sixth-root law."
+    },
+    {
+     "claim": "The full equations confirmed all 1,804 forecasts made by the engine regarding which patterns survive.",
+     "quote": "The full equations confirmed all 1,804 forecasts, each for one point in parameter space, of which patterns survive."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "url": "https://arxiv.org/abs/2612.47516"
+    }
+   ]
+  },
+  {
+   "id": "948e6a8ba07e",
+   "headline": "Machine Studying",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Machine Studying is introduced as a problem where an AI agent prepares for a novel domain using a raw corpus for open-book testing. StudyBench was built as an open-book benchmark across seven code repositories using three sources of asymmetry. Comparing different studying approaches showed that practice provides the clearest improvement in expertise. Because all tested methods remain far below the benchmark ceiling, Machine Studying continues to be an open problem.",
+   "why": "",
+   "unknown": "The text does not specify the exact nature of the three sources of asymmetry or the details of how the AI agent is tested open-book.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Machine Studying is a problem where an AI agent prepares to work in a novel domain using only a raw corpus and is tested open-book.",
+     "quote": "We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using nothing but a raw corpus, and is then tested open-book."
+    },
+    {
+     "claim": "StudyBench is an open-book benchmark built using three sources of asymmetry to measure expertise across seven code repositories.",
+     "quote": "We leverage three sources of asymmetry (information, structure, and compute) to automatically build StudyBench, an open-book benchmark for measuring expertise across seven code repositories."
+    },
+    {
+     "claim": "Among reading, memorization, practice, and scaffolding, practice shows the clearest improvement in expertise.",
+     "quote": "We then compare simple approaches to studying (reading, memorization, practice, and scaffolding) and find that practice shows the clearest improvement in expertise."
+    },
+    {
+     "claim": "Every tested method remains far below the ceiling of StudyBench, leaving Machine Studying an open problem.",
+     "quote": "Every tested method remains far below the ceiling of StudyBench, leaving Machine Studying an open problem."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "url": "https://arxiv.org/abs/2612.47254"
+    }
+   ]
+  },
+  {
+   "id": "537bb242e1e4",
+   "headline": "Anthropic Claude Desktop Privacy Class Action Complaint",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Several sources found, but no key claim was backed by two of them.",
+   "summary": "A privacy class action complaint titled Boswell v. Anthropic, PBC was filed against Anthropic in N.D. Cal. The 56-page filing is registered as case number 3:26-cv-17205. No findings have been made and no class has been certified yet, as the document currently contains only allegations.",
+   "why": "",
+   "unknown": "The specific factual allegations, legal arguments, and details regarding the privacy violations claimed in the complaint are not disclosed in the text.",
+   "conflict": "",
+   "differences": [],
+   "partial": true,
+   "top": 3,
+   "quotes": [
+    {
+     "claim": "A privacy class action complaint has been filed against Anthropic, PBC in N.D. Cal. under case number 3:26-cv-17205.",
+     "quote": "Anthropic Claude Desktop Privacy Class Action Complaint N.D. Cal. · No. 3:26-cv-17205 · ECF No. 1 · Filed Boswell v. Anthropic, PBC · 56 pages."
+    },
+    {
+     "claim": "The complaint contains allegations only with no findings made and no class certified.",
+     "quote": "The complaint contains allegations only; no findings have been made and no class has been certified."
+    }
+   ],
+   "sources": [
+    {
+     "name": "hallattorneys.com (via Hacker News)",
+     "url": "https://hallattorneys.com/dockets/anthropic"
+    },
+    {
+     "name": "CNBC Technology",
+     "url": "https://cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+    }
+   ]
+  }
+ ],
+ "also": [
+  {
+   "title": "LLM Agents Recover from Silent Tool Failures When Told or When They Know Better",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.47719"
+  },
+  {
+   "title": "Pedagogical RL: Teaching Models to Teach Themselves with Privileged Information",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.47284"
+  },
+  {
+   "title": "How Much Speedup Is Left for Speculative Decoding on MoE Models?",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.47734"
+  },
+  {
+   "title": "DecoDLM: Decoupled Representations and Minimax Scheduling for Continuous Diffusion Language Models",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.47820"
+  },
+  {
+   "title": "Causal Mask in One Neuron",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.47381"
+  },
+  {
+   "title": "Bayesian Optimization for Full Scaling Analysis of Foundation Models",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.47552"
+  },
+  {
+   "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.47265"
+  },
+  {
+   "title": "When to Skip the Target in LLM Agents: Reversibility-Aware Speculative Cascade for Tool Execution",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.47899"
+  },
+  {
+   "title": "Where Multilingual Rule Portability Fractures: Which Directives Survive Translation and Which Stop Binding?",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.47707"
+  },
+  {
+   "title": "Enabling LLM-Guided Algorithm Development in a Production MIP Solver",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.47670"
+  },
+  {
+   "title": "Impossible Requests: Eliciting Library Hallucinations in Python Code",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.47694"
+  },
+  {
+   "title": "Answer Every Label at Once: One-Pass Multi-Label Classification with a Pre-Filled Answer Sheet",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.47496"
+  },
+  {
+   "title": "Foresighter: Thinking Beyond the Next Token",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.47510"
+  },
+  {
+   "title": "Disagreement Is Enough: Training Cascade Routers Without Labels or Frontier Calls",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.47695"
+  },
+  {
+   "title": "Bypass, Dampen, or Amplify: The Turn-Start Reset for Mechanistic Control of Interrupted Generation",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.47611"
+  },
+  {
+   "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.47202"
+  },
+  {
+   "title": "SUTRA: Sound Upstream Trajectories Reinforce Accuracy",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.47325"
+  },
+  {
+   "title": "SQLAct: SQL as the Action Space for Web Agents",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.47759"
+  },
+  {
+   "title": "SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.47735"
+  },
+  {
+   "title": "LLM Extractor Errors Are Not Random: Protagonist Bias in Knowledge Graph Extraction",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.47326"
+  },
+  {
+   "title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.47551"
+  },
+  {
+   "title": "Recovering Pruned MoEs by Adapting Expert Outputs",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.47585"
+  },
+  {
+   "title": "Updated Facts Answer the Wrong Questions: Knowledge Editing Across Text and Speech",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.47343"
+  },
+  {
+   "title": "Enhancing Trustworthiness of Fine-Tuned LLMs via Regularized Subset Selection",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.47773"
+  },
+  {
+   "title": "Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.47560"
+  },
+  {
+   "title": "Don't Forget Where to Unmask: Continual Learning for Diffusion Language Models via Corrective Selector Imitation",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.47477"
+  },
+  {
+   "title": "BrowSA: Semantic Aware Sparse Attention for Web Agents with KV cache packing",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.47797"
+  },
+  {
+   "title": "Less Is More: Grounding Patient Simulators in Real Conversations",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.47347"
+  },
+  {
+   "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.47348"
+  },
+  {
+   "title": "Neural Transition Stitching: Offline RL without Deep Value Functions",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.47550"
+  },
+  {
+   "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.47860"
+  },
+  {
+   "title": "Sketched Influence Is Damped Influence Plus Sketch Noise: What Averaging Projections Can and Cannot Fix",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.47336"
+  },
+  {
+   "title": "Pre-generation Readout of Retrieved Answer Content in Decoder-Only Language Models",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.47696"
+  },
+  {
+   "title": "TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.47526"
+  },
+  {
+   "title": "Rotary Transformers Recognize No New Regular Languages",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.47198"
+  },
+  {
+   "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.47207"
+  },
+  {
+   "title": "SeamForge: Closing the Formal-to-Physical Seam via Automated Dimensional-Nullspace Obstruction Synthesis, Symmetry-Breaking Retraction, and Anti-Gaming Verification",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.47360"
+  },
+  {
+   "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.47277"
+  },
+  {
+   "title": "ATLAS - Actionable Topic Learning At Scale: Distilling LLM Expertise into Actionable Insights",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.47363"
+  },
+  {
+   "title": "From $\\mathcal{A}$ to $(\\mathcal{A} \\mid \\boldsymbol{s})$: State-Conditioned Optimization Algorithm Design with Large Language Models",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.47763"
+  },
+  {
+   "title": "Revisiting Cross-Lingual Alignment in the Era of Multilingual LLM Embeddings",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.47643"
+  },
+  {
+   "title": "Hardness Is Not Enough: What Contrastive Error Audits Identify",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.47423"
+  },
+  {
+   "title": "A Mathematical Theory of AI Flow for Communication",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.47569"
+  },
+  {
+   "title": "T-Audio: An Audio Large Language Model with Enhanced Tool Use",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.47781"
+  },
+  {
+   "title": "Lost in Discretization: Which Conservation Laws Survive Gradient Steps?",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.47272"
+  },
+  {
+   "title": "Neither Prefixes nor Expansions: Learning and Mixing Sparse Representations of Text Embeddings",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.47407"
+  },
+  {
+   "title": "NormGenesis-Harness: What Execution Harnesses Do Multilingual Social-Norm Synthesis, Violation Recovery, and Adaptive Agents Require?",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.47898"
+  },
+  {
+   "title": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.47351"
+  },
+  {
+   "title": "CanonSpan: Diagnosing Silent Span Failures under Unicode Equivalence",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.47637"
+  },
+  {
+   "title": "Search, Then Race: A Simulation-Optimization Approach to Hyperparameter Tuning under Evaluation Noise",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.47502"
+  },
+  {
+   "title": "A Paraconsistent Logic of Contexts for Feed-forward Neural Networks: a Kochen-Specker Analogue of Layerwise Representation and Reconciliation",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.47385"
+  },
+  {
+   "title": "EchoVerse: Learning a Probabilistic Volume-Time Analog for Echocardiographic Ejection Fraction",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.47216"
+  },
+  {
+   "title": "xSleep-RAG: Retrieval-Augmented Generation for Explainable Sleep Foundation Models",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.47513"
+  },
+  {
+   "title": "What Layer Imbalances Guarantee in Deep Linear Networks",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.47420"
+  },
+  {
+   "title": "Where Does Neural Ocean Emulator Error Live? A Depth-Resolved Decomposition",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.47530"
+  },
+  {
+   "title": "GeoModRank: A Controlled Study of Self-Supervised Spatial Embeddings for Multimodal Geospatial Interpolation",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.47387"
+  },
+  {
+   "title": "Transformer Accelerated Smoothed Particle Hydrodynamics for Friction Extrusion",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.47489"
+  },
+  {
+   "title": "AI4Plasma IV: Surrogate-Assisted Multiobjective Optimization of Capacitively Coupled Plasma Processing",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.47605"
+  },
+  {
+   "title": "CrashBoxNet and CrashBoxSim: A Neural Full-Field Surrogate and an Open Dataset for Progressive Crushing",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.47239"
+  },
+  {
+   "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.47203"
+  },
+  {
+   "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+   "source": "reddit.com (via Hacker News)",
+   "url": "https://reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another"
+  },
+  {
+   "title": "Black Box: The Chatbots | Life Raft | Ep 4 – podcast",
+   "source": "The Guardian AI",
+   "url": "https://theguardian.com/news/audio/2026/dec/31/black-box-the-chatbots-life-raft-podcast"
+  },
+  {
+   "title": "An Improved Nutcracker Optimization Algorithm with Competitive and Cooperative Strategies for Constrained Optimization Problems",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.47599"
+  },
+  {
+   "title": "Request Your Claude Data",
+   "source": "declauding.org (via Hacker News)",
+   "url": "https://declauding.org/"
+  },
+  {
+   "title": "Best of 2026: Michael Pollan on why AI will never be conscious – podcast",
+   "source": "The Guardian AI",
+   "url": "https://theguardian.com/science/audio/2026/dec/31/best-of-2026-michael-pollan-why-ai-will-never-be-conscious-podcast"
+  },
+  {
+   "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
+   "source": "The Guardian AI",
+   "url": "https://theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology"
+  },
+  {
+   "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+   "source": "The Guardian AI",
+   "url": "https://theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman"
+  }
+ ],
+ "problems": 1
+}
