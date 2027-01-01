@@ -1,6 +1,15 @@
 {
  "reports": [
   {
+   "id": "2027-01-01_afternoon",
+   "date": "2027-01-01",
+   "slot": "afternoon",
+   "generated_at": "2027-01-01T13:12+05:30",
+   "file": "2027-01-01_afternoon.json",
+   "stories": 15,
+   "top": "Newtonometry: Benchmarking AI Agents on Applied Science"
+  },
+  {
    "id": "2027-01-01_morning",
    "date": "2027-01-01",
    "slot": "morning",

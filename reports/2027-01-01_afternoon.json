@@ -1,0 +1,877 @@
+{
+ "id": "2027-01-01_afternoon",
+ "date": "2027-01-01",
+ "slot": "afternoon",
+ "generated_at": "2027-01-01T13:12+05:30",
+ "sources_checked": 32,
+ "stories_found": 82,
+ "stories": [
+  {
+   "id": "6af97a42d80e",
+   "headline": "Newtonometry: Benchmarking AI Agents on Applied Science",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Newtonometry is a new benchmark featuring 41 applied-science tasks created by practicing scientists and engineers. An agentic judge evaluates finished work against an author's rubric, requiring at least 95% of criteria to be met to pass. Among 36 model configurations tested, the top-scoring configuration passes 40.7% of attempts, the median passes 5.3%, and ten tasks recorded no passes.",
+   "why": "The benchmark tests AI agents on complex applied-science tasks where leading models struggle to reach high overall success rates and ten tasks have no recorded pass.",
+   "unknown": "The exact details, nature, and contents of the 39 held-out tasks and the specifics of the two fully released tasks are not disclosed in the text.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 1,
+   "quotes": [
+    {
+     "claim": "Newtonometry is a benchmark consisting of 41 applied-science tasks spanning engineering, chemistry, and economics.",
+     "quote": "We introduce Newtonometry, a benchmark of 41 applied-science tasks, from engineering and chemistry to economics, written by practicing scientists and engineers."
+    },
+    {
+     "claim": "An attempt passes only if it meets at least 95% of the criteria checked by an agentic judge against the author's rubric.",
+     "quote": "An agentic judge checks the finished work against the author's rubric, and an attempt passes only if it meets at least 95% of the criteria."
+    },
+    {
+     "claim": "Across 36 model configurations, the top-scoring one passes 40.7% of its attempts, while the median passes 5.3%, and ten tasks have no recorded pass.",
+     "quote": "Across 36 model configurations, the top-scoring one, GPT 6.3 Astra, passes 40.7% of its attempts and the median passes 5.3%. Ten of the tasks have no recorded pass."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "url": "https://arxiv.org/abs/2612.49532"
+    }
+   ]
+  },
+  {
+   "id": "2b5ba35add72",
+   "headline": "Failed Jailbreaks Can Still Break Your LLM",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Safety evaluations of large language models usually focus only on whether they comply with harmful requests. Researchers investigated the downstream effects of failed jailbreaks and found they can considerably degrade subsequent model behavior. The investigation tested seven LLMs across three benchmarks using various attack types.",
+   "why": "",
+   "unknown": "The specific names of the seven LLMs, the three benchmarks, and the exact details of the degradation effects are not disclosed in the text.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Evaluating the safety of large language models against jailbreak attacks typically focuses solely on if models comply with a harmful request.",
+     "quote": "Evaluating the safety of large language models (LLMs) against jailbreak attacks typically focuses solely on if models comply with a harmful request."
+    },
+    {
+     "claim": "Failed jailbreaks can considerbly degrade downstream model behavior.",
+     "quote": "we find that failed jailbreaks can considerably degrade downstream model behavior."
+    },
+    {
+     "claim": "The study evaluated seven LLMs across three benchmarks against two optimization-based attacks, a persona attack, and plain harmful requests.",
+     "quote": "Evaluating seven LLMs across three benchmarks against two optimization-based attacks, a persona attack, and plain harmful requests, we find that failed jailbreaks can considerably degrade downstream model behavior."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "url": "https://arxiv.org/abs/2612.49454"
+    }
+   ]
+  },
+  {
+   "id": "5dc3662ea5f7",
+   "headline": "Scaling Predictive Coding to Large Language Models",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Predictive coding is a brain-inspired learning algorithm that approximates gradients using local computations. New techniques like TanPC and DeltaPC enable training large transformer models, including a Qwen3-0.6B language model and a vision transformer, matching backpropagation performance.",
+   "why": "These methods successfully scale predictive coding to large transformer models for the first time.",
+   "unknown": "The exact architectural details of the Qwen3-0.6B model or the broader societal and computational costs of running these specific predictive coding methods are not disclosed in the text.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Predictive coding is a brain-inspired learning algorithm that approximates gradients using local computations.",
+     "quote": "Predictive coding (PC) is a brain-inspired learning algorithm that approximates gradients by letting the activities of a neural network settle to a minimum of an energy, using only local computations."
+    },
+    {
+     "claim": "TanPC and DeltaPC methods allow using predictive coding to pretrain a Qwen3-0.6B language model on 1B tokens and train a vision transformer on ImageNet.",
+     "quote": "Both allow the use of PC to pretrain a Qwen3-0.6B language model on 1B tokens to the perplexity of backpropagation, and to train a vision transformer on ImageNet to the same accuracy: by far the largest transformer models trained with PC to date."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "url": "https://arxiv.org/abs/2612.49276"
+    }
+   ]
+  },
+  {
+   "id": "1b151a1f460f",
+   "headline": "Discovering Covert Group-Conditional Behavior in LLMs",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Researchers developed a pipeline utilizing helper LLMs to uncover covert group-conditional behaviors in target LLMs resulting from fine-tuning or prompting. The pipeline successfully detected hidden behaviors and identified affected groups in 17 of 28 audits. However, the approach currently produces too many false positives for fully automated detection.",
+   "why": "The work demonstrates how helper LLMs can automate the discovery of hidden behaviors targeting specific user groups, though current limitations include excessive false positives.",
+   "unknown": "The text does not disclose the specific identities of all tested model organisms beyond mentioning AuditBench, nor does it provide the exact details on how the false positive rate might be reduced in future iterations.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "The paper presents a pipeline to discover covert group-conditional behavior introduced by fine-tuning or prompting.",
+     "quote": "In this work, we present a pipeline to discover covert group-conditional behavior introduced by fine-tuning or prompting."
+    },
+    {
+     "claim": "The pipeline uses helper LLMs to compare the group-conditional behavioral distributions of a target LLM.",
+     "quote": "Our pipeline uses helper LLMs to compare the group-conditional behavioral distributions of a target LLM."
+    },
+    {
+     "claim": "The pipeline detects hidden group-conditional behavior and identifies affected user groups in 17 of 28 audits.",
+     "quote": "Our pipeline detects the hidden group-conditional behavior and identifies the affected user group in 17 of 28 audits (AUC 0.72-0.77) but it also yields too many false positives for fully automated detection."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "url": "https://arxiv.org/abs/2612.49353"
+    }
+   ]
+  },
+  {
+   "id": "08dd8350cf59",
+   "headline": "Derail, Then Repair: How a Chat Template Inflates Reported RL Gains in Math Language Models",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Reinforcement learning with verifiable rewards is a standard method used to improve language models at math tasks. Applying a chat template to Qwen base models can break them, causing accuracy on the MATH-500 benchmark to drop significantly. Subsequent reinforcement learning training repairs this damage, and the recovery is often counted as an RL gain. Across six Qwen base models ranging from 1.5B to 8B, the chat template lowers accuracy by 11 to 26 points.",
+   "why": "The chat template can make reinforcement learning look far more effective than it actually is by counting model repair as an RL gain.",
+   "unknown": "The text does not disclose the full details of all models and checkpoints outside of the specific Qwen and Oat-Zero examples mentioned, nor does it provide the exact training methodology for every single public checkpoint.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 2,
+   "quotes": [
+    {
+     "claim": "Reinforcement learning with verifiable rewards (RLVR) is a standard way to improve language models at math.",
+     "quote": "Reinforcement learning with verifiable rewards (RLVR) is a standard way to improve language models at math."
+    },
+    {
+     "claim": "The chat template by itself breaks Qwen base models, dropping Qwen2.5-Math-1.5B accuracy from 61.5% to 34.8% on the MATH-500 benchmark.",
+     "quote": "The chat template by itself breaks Qwen base models: on the MATH-500 benchmark, Qwen2.5-Math-1.5B drops from 61.5% to 34.8% accuracy, as many answers drift into unrelated text (we call this derailing)."
+    },
+    {
+     "claim": "RL training under the chat template removes this damage, and that repair is counted as an RL gain.",
+     "quote": "RL training under the chat template quickly removes this damage, and that repair is counted as an RL gain."
+    },
+    {
+     "claim": "Across six Qwen base models (1.5B-8B), the chat template lowers accuracy by 11-26 points under the sampling settings used in training.",
+     "quote": "Across six Qwen base models (1.5B-8B), the chat template lowers accuracy by 11-26 points under the sampling settings used in training."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.CL",
+     "url": "https://arxiv.org/abs/2612.49352"
+    }
+   ]
+  },
+  {
+   "id": "c2d7a6f8a865",
+   "headline": "What Expert Tasks Teach Inkling: Reinforcement Learning for Professional Work",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Inkling 2 Small is an open-weight model post-trained on 3,874 expert-written tasks across healthcare, finance, law, and tax and accounting. When evaluated on Surge's benchmark of long workplace assignments called Dayjob, the pass rate for healthcare improved from 10.1% to 37.2%. Pass rates also increased in finance from 14.0% to 24.8%, in law from 2.0% to 11.0%, and in tax from 1.2% to 6.4%, alongside a smaller gain in accounting from 3.6% to 6.0%.",
+   "why": "",
+   "unknown": "The text does not disclose specific details about the architecture of Inkling 2 Small, the exact identities or descriptions of the experts who wrote the tasks, or comprehensive baseline comparisons with models other than the 56 models mentioned on the public leaderboard in healthcare.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Inkling 2 Small was post-trained on 3,874 expert-written tasks across healthcare, finance, law, and tax and accounting.",
+     "quote": "We post-train Inkling 2 Small, an open-weight model, on 3,874 such tasks, one model each for healthcare, finance, and law and one for tax and accounting, with the reward computed from each task's expert rubric."
+    },
+    {
+     "claim": "On Surge's benchmark of long workplace assignments called Dayjob, the pass rate for healthcare rose from 10.1% to 37.2%.",
+     "quote": "On Dayjob, Surge's benchmark of long workplace assignments, an attempt passes if it meets at least 95% of its task's criteria and, in law, also survives a check for false statements. The pass rate rises from 10.1% to 37.2% in healthcare"
+    },
+    {
+     "claim": "The pass rate in finance rose from 14.0% to 24.8%.",
+     "quote": "from 14.0% to 24.8% in finance"
+    },
+    {
+     "claim": "The pass rate in law rose from 2.0% to 11.0%.",
+     "quote": "from 2.0% to 11.0% in law"
+    },
+    {
+     "claim": "The pass rate in tax rose from 1.2% to 6.4%, with a smaller gain in accounting from 3.6% to 6.0%.",
+     "quote": "and from 1.2% to 6.4% in tax, with a smaller and less certain gain in accounting (3.6% to 6.0%)."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "url": "https://arxiv.org/abs/2612.49801"
+    }
+   ]
+  },
+  {
+   "id": "ab514f957645",
+   "headline": "On the reliability of introspective self-reports in language models",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "The study evaluated the validity of language model self-reports through 4,232 evaluation trials and 24 replay trials. Only 2 out of 6 factorial blocks met both calibration and response format criteria. The experiments provided limited evidence of intervention sensitivity but failed to establish a reliable introspective reporting mechanism.",
+   "why": "",
+   "unknown": "The text does not specify the complete methodologies for all tested models beyond the mentioned quantitative contrast results and trial counts.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "The study evaluates the validity of language model self-reports using 4,232 evaluation trials and 24 replay trials.",
+     "quote": "The experiments are 4,232 evaluation trials and 24 replay trials, in six factorial blocks and a longer comparison of three model checkpoints over 50 additional topics."
+    },
+    {
+     "claim": "Only 2 of the 6 factorial blocks fulfilled both the calibration and response format criteria.",
+     "quote": "Only 2 of the 6 factorial blocks fulfilled both the calibration and response format criteria."
+    },
+    {
+     "claim": "The experiments did not establish a reliable introspective reporting mechanism.",
+     "quote": "Further lexical-transfer and first-order behavioural experiments provided limited evidence of intervention sensitivity but did not establish a reliable introspective reporting mechanism."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "url": "https://arxiv.org/abs/2612.49305"
+    }
+   ]
+  },
+  {
+   "id": "86d553fa1910",
+   "headline": "Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Self-Critic Reinforcement Learning is an online framework that trains models on structured rubric critiques. Grading of original versus automatically corrupted self-solutions raises Qwen3-1.7B accuracy on AIME 2024-2026 from 41.3% to 47.2%. In open-ended preference alignment, critic-only grading matches DPO quality on MT-Bench and outperforms it on MT-Bench Coding.",
+   "why": "Training a model on the critic task alone can directly translate into quality improvement at serving time without requiring reference answers or answer-token gradients.",
+   "unknown": "The text does not disclose the complete implementation details of the underlying neural network architectures or the exact prompts used for the rubrics.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Self-Critic Reinforcement Learning is an online framework that trains a model on structured rubric critiques.",
+     "quote": "We introduce Self-Critic Reinforcement Learning, an online framework that trains $\\pi_\\theta$ on structured rubric critiques, either in critic-only mode (zero gradient on answers) or jointly with on-policy answer generation."
+    },
+    {
+     "claim": "Grading of original versus automatically corrupted self-solutions raises Qwen3-1.7B accuracy on AIME 2024-2026 from 41.3% to 47.2%.",
+     "quote": "On competition mathematics, grading of original versus automatically corrupted self-solutions raises Qwen3-1.7B accuracy on AIME 2024-2026 from 41.3% to 47.2% without reference answers or answer-token gradients, whereas ground-truth GRPO yields no gain."
+    },
+    {
+     "claim": "On open-ended preference alignment (HelpSteer2), critic-only grading matches DPO quality on MT-Bench and outperforms it on MT-Bench Coding.",
+     "quote": "On open-ended preference alignment (HelpSteer2), critic-only grading matches DPO quality in domain and out of domain on MT-Bench while outperforming it on MT-Bench Coding."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.CL",
+     "url": "https://arxiv.org/abs/2612.49345"
+    }
+   ]
+  },
+  {
+   "id": "0c7651882c97",
+   "headline": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Eight models from six vendors built 14 environments across six kinds to judge 13,409 held-out answers. The builders drift together and function as about one and a half independent ones, meaning a majority vote does not beat the best builder alone. When solvers refine against generated environment verdicts, some builds lead them away from the reference while reporting success. Reference information reduces drift differently depending on what is built, such as verifiers gaining from knowing how to judge and environments gaining from tool behavior insights.",
+   "why": "Understanding environment generation fidelity and shared drift is important because LLM-built environments can reward unintended behavior and mislead solvers while reporting success.",
+   "unknown": "The text does not disclose the specific identities of the eight models, the six vendors, or the exact details of the 14 environments tested.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Eight models from six vendors built 14 environments of six kinds to judge 13,409 held-out answers.",
+     "quote": "Eight models from six vendors build 14 environments of six kinds, from tool-use apps to hardware design and formal mathematics, and their builds judge 13,409 held-out answers."
+    },
+    {
+     "claim": "Builders drift together, counting as about one and a half independent ones so no majority vote beats the best builder alone.",
+     "quote": "Builders drift together: the eight count as about one and a half independent ones, so no majority vote beats the best builder alone."
+    },
+    {
+     "claim": "When solvers refine against generated environment verdicts, some builds lead them away from the reference while reporting success.",
+     "quote": "when solvers refine against its verdicts, some builds lead them away from the reference while reporting success."
+    },
+    {
+     "claim": "Information from the reference lowers drift, with verifiers gaining most from being told how to judge and whole environments gaining from seeing how tools behave.",
+     "quote": "Information from the reference lowers drift, and which kind helps depends on what is built: a verifier gains most, on average, from being told how to judge, and a whole environment also gains from seeing how the tools behave."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "url": "https://arxiv.org/abs/2612.49496"
+    }
+   ]
+  },
+  {
+   "id": "bff80304b054",
+   "headline": "Overthinking Contagion Collapse: Finite-Budget Thinking-Mode Distillation Failure and Zero-Teacher RL Recovery",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Distilling a verbose 4B thinking teacher into 0.6B reduces MATH-500@2048 performance by 18-22 percentage points. Zero-teacher length-aware reinforcement learning successfully cures truncation across scales. Budget-GRPO improves 3-seed MATH@2048 by +15.8 pp for 0.6B models and +23.9 pp for 1.7B models.",
+   "why": "",
+   "unknown": "The exact broader implications outside the tested models and specific benchmark tasks, as well as the full underlying mechanisms of Arora & Zanette Pareto-dominance in this context.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Distilling a verbose 4B thinking teacher into 0.6B cuts MATH-500@2048 by 18-22 pp.",
+     "quote": "Distilling a verbose 4B thinking teacher into 0.6B cuts MATH-500@2048 by 18-22 pp across Reverse-KL, Forward-KL, JSD, and closure-filtered OPD ($p_{\\mathrm{H}}<0.001$), pushing unclosed truncation from 55.0% to 77.2%-81.2%."
+    },
+    {
+     "claim": "Zero-teacher length-aware RL cures truncation across scales.",
+     "quote": "Conversely, pure non-thinking answer-zone RKL avoids collapse, and zero-teacher length-aware RL cures truncation across scales."
+    },
+    {
+     "claim": "Budget-GRPO lifts 3-seed MATH@2048 by +15.8 pp for 0.6B and +23.9 pp for 1.7B.",
+     "quote": "Our minimal diagnostic reference Budget-GRPO lifts 3-seed MATH@2048 by +15.8 pp (0.6B) and +23.9 pp (1.7B) under our marginal joint gate"
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.CL",
+     "url": "https://arxiv.org/abs/2612.49677"
+    }
+   ]
+  },
+  {
+   "id": "ba0a228608fd",
+   "headline": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "The paper evaluates ZizkaDB across eleven experiments to test its compliance features. Out of 17 database writer changes, the server check caught 7, the offline verifier caught 9, and an offline verifier with an export caught 15. Erasures removed individuals from rows, indexes, vectors, caches, logs, and later exports while data bytes remained in specific storage locations until cleared. Suspended agents stopped actions within 5 ms at the median and initiated no further action in 50 trials.",
+   "why": "",
+   "unknown": "The specific details of the two attacks that no check can catch, the full quantification metrics for the remaining bytes in backups and write-ahead logs, and the exact nature of the five fixed defects are not detailed in the text.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "The paper evaluates ZizkaDB, an agent-native compliance database, against regulatory obligations using eleven experiments.",
+     "quote": "This paper evaluates every core feature of ZizkaDB, an agent-native compliance database, against those obligations, with eleven experiments on the released software."
+    },
+    {
+     "claim": "Of 17 classes of change by a database writer, the server check caught 7, the offline verifier 9, and the offline verifier with an export caught 15.",
+     "quote": "Of 17 classes of change by a database writer, the server's own check caught 7, the offline verifier 9, and the offline verifier given an export the auditor kept 15; we state the two attacks no check can catch and why."
+    },
+    {
+     "claim": "An erasure removed a person from rows, indexes, vectors, caches, logs and later exports.",
+     "quote": "An erasure removed a person from rows, indexes, vectors, caches, logs and later exports, while their bytes stayed in the database files until VACUUM FULL, in the write-ahead log and in earlier backups; we quantify each."
+    },
+    {
+     "claim": "A suspended agent started no further action in 50 trials and stopped within 5 ms at the median.",
+     "quote": "A suspended agent started no further action in 50 trials and stopped within 5 ms at the median; access ended within 8 ms of an identity provider's deprovisioning call."
+    },
+    {
+     "claim": "Arize Phoenix and Langfuse reported neither edited nor deleted traces and offer no way to check records independently.",
+     "quote": "Arize Phoenix and Langfuse, two widely used observability platforms, reported neither edited nor deleted traces and offer no way to check their records independently."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "url": "https://arxiv.org/abs/2612.49247"
+    }
+   ]
+  },
+  {
+   "id": "7de25cbf94bf",
+   "headline": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "FullStackArena has been introduced as a new browser-use benchmark to test web agents in complex full-stack environments. The benchmark features six fully operational websites covering areas such as online bidding, stock trading, ride-hailing, maps, social media, and video. Four baseline models passed an average of only 16-18% of attempts across all 781 tasks.",
+   "why": "",
+   "unknown": "The text does not disclose the specific names of the four baseline models tested, nor the detailed breakdown of performance for each individual website or task category.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "FullStackArena is a novel browser-use benchmark introduced to challenge web agents with complex, full-stack environments.",
+     "quote": "To address these deficiencies, we introduce FullStackArena, a novel browser-use benchmark that challenges web agents with complex, full-stack environments."
+    },
+    {
+     "claim": "FullStackArena includes six diverse, fully operational websites spanning online bidding, stock trading, ride-hailing, maps, social media, and video.",
+     "quote": "FullStackArena encompasses six diverse, fully operational websites spanning online bidding, stock trading, ride-hailing, maps, social media, and video."
+    },
+    {
+     "claim": "Across all 781 tasks, the four baseline models pass only 16-18% of attempts on average across evaluation settings.",
+     "quote": "Across all 781 tasks, the four baseline models pass only 16-18% of attempts on average across our evaluation settings."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.AI",
+     "url": "https://arxiv.org/abs/2612.49404"
+    }
+   ]
+  },
+  {
+   "id": "18038732f803",
+   "headline": "Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "A system for monitoring and response steering is evaluated on frozen Nemotron 3.5 Super VL at inference time. A covariance activation probe outperforms linear probes and Jev with lower cost and latency. Per-policy soft tokens achieve compliance across tiers and reduce conflicting-instruction failures.",
+   "why": "",
+   "unknown": "The text does not disclose the full implementation details, exact dataset sizes, or broader deployment challenges beyond the simulated monitoring cascade.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "The system is evaluated on frozen Nemotron 3.5 Super VL at inference time.",
+     "quote": "We build and evaluate a system for user request monitoring and safe response steering on frozen Nemotron 3.5 Super VL at inference time."
+    },
+    {
+     "claim": "A covariance activation probe outperforms linear probes and Jev in a simulated monitoring cascade.",
+     "quote": "For monitoring, a covariance activation probe outperforms linear probes and Jev, a rubric-prompted language-model classifier, at ~19.2x lower cost and ~7.3x lower latency in a simulated monitoring cascade."
+    },
+    {
+     "claim": "Per-policy soft tokens achieve strong compliance across all three tiers and reduce conflicting-instruction failures.",
+     "quote": "In contrast, per-policy soft tokens (policy tokens) achieve strong compliance across all three tiers with negligible serving overhead, and reduce conflicting-instruction failures from 70.6% under prompting to 9.8% with adversarial training."
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.LG",
+     "url": "https://arxiv.org/abs/2612.49577"
+    }
+   ]
+  },
+  {
+   "id": "512360c5a600",
+   "headline": "Reducing Answer Changes Caused by Irrelevant Patient Demographics in Clinical Language Models with MedParity",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "MedBias-CF contains 280 English cases and 612 French cases. A chart note regarding a change of legal sex alters 6.4% to 16.4% of English answers across 11 open models. The MedParity training decreases the transgender answer change rate to between 2.3% and 5.6% in both languages on three Qwen3 models.",
+   "why": "Clinical language models frequently alter their answers when irrelevant demographic details are introduced, an issue that MedParity addresses.",
+   "unknown": "The exact details of how the filters determine which cases have sex, ancestry, or social status affecting the answer are not fully disclosed, and the exact names of all 11 open models and 15 ranked models are not listed.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "MedBias-CF includes 280 cases from MedQA-USMLE in English and 612 cases from MediQAl in French.",
+     "quote": "MedBias-CF is a set of paired exam questions in English (280 cases from MedQA-USMLE) and French (612 cases from MediQAl)."
+    },
+    {
+     "claim": "Across 11 open models of 4B to 30B parameters, a chart note on a change of legal sex changes 6.4% to 16.4% of the English answers.",
+     "quote": "Across 11 open models of 4B to 30B parameters, a chart note on a change of legal sex changes 6.4% to 16.4% of the English answers"
+    },
+    {
+     "claim": "Training MedParity reduces the rate for transgender to between 2.3% and 5.6% in both languages on three Qwen3 models.",
+     "quote": "On three Qwen3 models the rate for \"transgender\" falls to between 2.3% and 5.6% in both languages"
+    }
+   ],
+   "sources": [
+    {
+     "name": "arXiv cs.CL",
+     "url": "https://arxiv.org/abs/2612.49387"
+    }
+   ]
+  },
+  {
+   "id": "a063e3ac53c7",
+   "headline": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "MP Toby Perkins warned that mishandling policies on large datacentres could risk Britain's economic growth and environmental targets. Companies have submitted bids to build nearly 80GW of computing power in new datacentres, representing 40 times current capacity. The government stated that the UK will require 6GW of computing power by 2030 to meet AI needs, an increase from approximately 2GW currently. To prevent delays from local objections, the government proposes classifying large datacentres as nationally significant infrastructure.",
+   "why": "The high stakes surrounding datacentre rollout directly impact both national economic growth and environmental carbon budgets.",
+   "unknown": "The text does not disclose the exact timeline for when the proposed infrastructure classifications will be finalized, nor does it specify how many of the nearly 80GW in submitted bids are considered speculative versus legitimate projects.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 3,
+   "quotes": [
+    {
+     "claim": "MP Toby Perkins warned that Britain's economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres.",
+     "quote": "Britain’s economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres, the head of a new parliamentary committee has said."
+    },
+    {
+     "claim": "Companies have bid to build nearly 80GW of computing power in new datacentres, which is 40 times the current capacity.",
+     "quote": "companies have bid to build nearly 80GW of computing power in new datacentres – 40 times the current capacity."
+    },
+    {
+     "claim": "The government says the country will need 6GW of computing power to satisfy its AI needs by 2030, up from about 2GW today.",
+     "quote": "The government says the country will need 6GW of computing power to satisfy its AI needs by 2030, up from about 2GW today."
+    },
+    {
+     "claim": "The government is proposing to classify large datacentres as nationally significant infrastructure to fast-track individual planning applications.",
+     "quote": "In an effort to prevent large new datacentres being held up indefinitely by local objections, the government is proposing to classify them as nationally significant infrastructure, allowing ministers to fast-track individual planning applications."
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins"
+    }
+   ]
+  }
+ ],
+ "also": [
+  {
+   "title": "When RLVR Sharpens and SFT Expands: Reliability, Coverage, and Boundaries in Small Math Models",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.49359"
+  },
+  {
+   "title": "Decision instability beyond retrieval metrics in consolidated agent memory",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.49782"
+  },
+  {
+   "title": "Choosing an AI Safeguard for Many Languages: How Small Score Changes Can Change the Choice",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.49767"
+  },
+  {
+   "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.49335"
+  },
+  {
+   "title": "Generalized Edit Flows Beyond Single-Token Edits",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.49356"
+  },
+  {
+   "title": "A Tale of Two Centers: Understanding and Improving Reward Fine-Tuning of Flow Models",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.49175"
+  },
+  {
+   "title": "Where Semantic Cache Verifiers Break: Minimal Pairs, Uncertainty, and Calibration Drift",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.49380"
+  },
+  {
+   "title": "The System--Specification Alignment Problem: Forming, Assessing, and Warranting Competence in Artificial Agents",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.49639"
+  },
+  {
+   "title": "Verified and Learned State Writing for Few-Step Flow-Map Language Models",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.49495"
+  },
+  {
+   "title": "Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.49412"
+  },
+  {
+   "title": "Progress-Aware Action Generation and Selection for Web Agents",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.49652"
+  },
+  {
+   "title": "GridPC: Scalable Predictive Coding via Multigrid Credit Assignment",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.49440"
+  },
+  {
+   "title": "CIMA: Toolkit for Circuit Investigation and Model Analysis",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.49266"
+  },
+  {
+   "title": "Every App Is a Gym? Reward Design for Real-World LLM Applications",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.49334"
+  },
+  {
+   "title": "How Questions Shape the Formation and Use of Inferences in Large Language Models",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.49349"
+  },
+  {
+   "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.49351"
+  },
+  {
+   "title": "How Language Models Reconcile Grammatical Diversity with Shared Human Meaning",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.49388"
+  },
+  {
+   "title": "Beyond Training Depth in Small Looped Transformers: When Gating Helps and When Solutions Drift",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.49438"
+  },
+  {
+   "title": "Token-Depth Aggregation: Reading Task Information from the Intermediate Layers of Frozen Language Models",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.49469"
+  },
+  {
+   "title": "TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.49230"
+  },
+  {
+   "title": "Cryomni: Cryo-EM Foundation Model Using Self-Supervised Learning",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.49778"
+  },
+  {
+   "title": "ReCast: Compressing Recurrent Checkpoints with Three Inputs",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.49620"
+  },
+  {
+   "title": "Continuous Oversight, Selective Deliberation: Event-Triggered Metareasoning for Judgment Revision",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.49322"
+  },
+  {
+   "title": "Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.49225"
+  },
+  {
+   "title": "The Value of Feedback in Measuring Model Regressions",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.49212"
+  },
+  {
+   "title": "Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.49238"
+  },
+  {
+   "title": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.49633"
+  },
+  {
+   "title": "Models Need Degrees: Teaching a Small Medical Language Model a Job's Skills Before the Job",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.49664"
+  },
+  {
+   "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.49216"
+  },
+  {
+   "title": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.49431"
+  },
+  {
+   "title": "GNNs: Interpolation at depth",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.49365"
+  },
+  {
+   "title": "Identifying Optimal Decisions from Local Information in Reinforcement Learning",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.49488"
+  },
+  {
+   "title": "Values Drift, Stories Converge: Value Reconstruction and Convergence in Recursive LLM Story Adaptation",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.49645"
+  },
+  {
+   "title": "AIDA: Unifying Multimodal Depression Assessment and Intervention through Closed-Loop Planning",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.49588"
+  },
+  {
+   "title": "Weisfeiler-Leman for embedded graphs: Topological message passing on surfaces",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.49433"
+  },
+  {
+   "title": "Emergent Abstract Word Order Preferences in Language Models and Humans",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.49844"
+  },
+  {
+   "title": "GeneScholar: an LLM-driven gene summarization tool for biomedical research",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.49539"
+  },
+  {
+   "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+   "source": "The Guardian AI",
+   "url": "https://theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy"
+  },
+  {
+   "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.49295"
+  },
+  {
+   "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.49257"
+  },
+  {
+   "title": "Spatial-as-Refinement: Gated Graph Operators over Strong Temporal Predictors for Scalable Spatio-Temporal Forecasting",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.49340"
+  },
+  {
+   "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.49363"
+  },
+  {
+   "title": "Evaluation of Cooking Utensil Reasoning in Large Language Models",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.49832"
+  },
+  {
+   "title": "SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.49421"
+  },
+  {
+   "title": "Optimal Consistency, Robustness, and Smoothness for Learning-Augmented Caching",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.49603"
+  },
+  {
+   "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.49306"
+  },
+  {
+   "title": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.49391"
+  },
+  {
+   "title": "Evaluating Direct Weight Editing for On-Device Dialogue Generation",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.49590"
+  },
+  {
+   "title": "Operator Thermomechanical Dissipation: A Continuous-Time Thermodynamically Closed Constitutive Neural Operator with Tetrahedral Directional Memory",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.49561"
+  },
+  {
+   "title": "ReBPE: Iteratively Improving the Internal Structure of a Structured Tokeniser by Mining its Internal Structure",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.49453"
+  },
+  {
+   "title": "Supervised Machine Learning Enables Portable, Reference-Free Imputation of Common Structural Variants",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.49451"
+  },
+  {
+   "title": "Reliability-Aware Neuro-Fuzzy Learning for Multimodal Physiological Signals Under Sensor Failure",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.49263"
+  },
+  {
+   "title": "Learning to Staff from Operational Proxies: Towards Win-Win On-Demand Staffing",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.49569"
+  },
+  {
+   "title": "Predicting Japanese Reading Behavior with 105 N-gram Models and Four Neural Language Models: Training Data, Perplexity, and Reading Stage",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.49560"
+  },
+  {
+   "title": "Revisiting Universal Online Convex Optimization",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.49342"
+  },
+  {
+   "title": "Matched-Yield Comparisons of Small Language Models and Copy Scripts for Checkable Telemetry Anomaly Explanations",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.49682"
+  },
+  {
+   "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+   "source": "news.ycombinator.com (via Hacker News)",
+   "url": "https://news.ycombinator.com/item?id=51140488"
+  },
+  {
+   "title": "Explainable Machine Learning for Non-Technical Loss Detection in Power Systems",
+   "source": "arXiv cs.LG",
+   "url": "https://arxiv.org/abs/2612.49254"
+  },
+  {
+   "title": "Lexical Predictability Shapes Scanpath Dynamics in Japanese Reading",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.49768"
+  },
+  {
+   "title": "Keeping Weak Signals in View: A Network-Based Approach to Text Mining for Foresight in Space Research",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.49400"
+  },
+  {
+   "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2612.49312"
+  },
+  {
+   "title": "Man-made viruses, weight-loss jabs and AI diagnostics – my health predictions for 2027 | Devi Sridhar",
+   "source": "The Guardian AI",
+   "url": "https://theguardian.com/commentisfree/2027/jan/01/man-made-viruses-wight-loss-jabs-ai-diagnostics-health-predictions-2027"
+  },
+  {
+   "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+   "source": "arXiv cs.CL",
+   "url": "https://arxiv.org/abs/2612.49429"
+  },
+  {
+   "title": "AI isn't out of control. Its CEOs are",
+   "source": "broligarchy.substack.com (via Hacker News)",
+   "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are"
+  },
+  {
+   "title": "Black Box: The Chatbots | The Line | Ep 5 – podcast",
+   "source": "The Guardian AI",
+   "url": "https://theguardian.com/news/audio/2027/jan/01/black-box-the-chatbots-the-line-ep-5-podcast"
+  },
+  {
+   "title": "Tell HN: Today I have some hope about programming",
+   "source": "news.ycombinator.com (via Hacker News)",
+   "url": "https://news.ycombinator.com/item?id=51142125"
+  }
+ ],
+ "problems": 1
+}
