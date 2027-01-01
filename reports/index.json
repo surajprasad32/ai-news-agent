@@ -1,6 +1,15 @@
 {
  "reports": [
   {
+   "id": "2027-01-01_morning",
+   "date": "2027-01-01",
+   "slot": "morning",
+   "generated_at": "2027-01-01T07:57+05:30",
+   "file": "2027-01-01_morning.json",
+   "stories": 13,
+   "top": "Every new Democrat in the House has campaign money from people at Anthropic"
+  },
+  {
    "id": "2026-12-31_evening",
    "date": "2026-12-31",
    "slot": "evening",
