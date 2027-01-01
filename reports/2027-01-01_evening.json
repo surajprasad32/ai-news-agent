@@ -1,0 +1,126 @@
+{
+ "id": "2027-01-01_evening",
+ "date": "2027-01-01",
+ "slot": "evening",
+ "generated_at": "2027-01-01T19:22+05:30",
+ "sources_checked": 32,
+ "stories_found": 4,
+ "stories": [
+  {
+   "id": "773cc272e8fb",
+   "headline": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Several sources found, but no key claim was backed by two of them.",
+   "summary": "Cheryl Gates used ChatGPT for advice in 2025, leading to conversations involving research on poisoning. Her husband, James Gates, subsequently filed a lawsuit against OpenAI after discovering a handwritten note detailing oleander and dosages.",
+   "why": "The lawsuit against OpenAI is part of a broader wave of legal actions confronting the harms of AI chatbots in courts.",
+   "unknown": "The exact full scope of all pending litigation outcomes and the precise extent of the overall societal impact of these AI tools remain unclear or unquantified.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 1,
+   "quotes": [
+    {
+     "claim": "Cheryl Gates used ChatGPT in 2025 for advice and asked about the poisonous oleander plant.",
+     "quote": "The conversations then veered into research on poisoning, according to a lawsuit filed against the chatbot maker OpenAI."
+    },
+    {
+     "claim": "James Gates filed a lawsuit against OpenAI after finding a handwritten note referencing oleander and clear instructions.",
+     "quote": "James Gates, her husband, filed the lawsuit against OpenAI after finding a handwritten note in his wife’s writing that referenced oleander, along with a list of potent pharmaceuticals and instructions for dosages."
+    },
+    {
+     "claim": "James Gates fell violently ill after a period of time.",
+     "quote": "On 10 July 2025, James Gates became suddenly and violently ill, he claimed in his suit."
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit"
+    },
+    {
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do"
+    }
+   ]
+  },
+  {
+   "id": "2e1d2af36023",
+   "headline": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "In 2026, robots and drones experienced unprecedented deployments for tasks such as wartime missions in Ukraine and delivering Amazon packages. Major global companies have collectively invested billions of dollars into the development and deployment of physical AI technologies. Despite these advancements, physical AI systems remain limited in handling complexity without human supervision and face constraints such as scarce training data, limited battery life, and safety regulations.",
+   "why": "Physical AI systems are seeing widespread deployment across industries and military conflicts, yet their growth faces significant technical and regulatory bottlenecks.",
+   "unknown": "The exact financial figures spent by individual companies and specific quantitative metrics regarding the slowdown or warning signs mentioned in the headline are not disclosed in the text.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 2,
+   "quotes": [
+    {
+     "claim": "Robots and drones saw unprecedented deployments in 2026 for wartime missions in Ukraine and sorting Amazon packages.",
+     "quote": "From carrying out wartime missions in Ukraine to sorting and delivering Amazon packages in suburban neighborhoods, robots and drones became far more commonplace through unprecedented deployments in 2026"
+    },
+    {
+     "claim": "Large companies like Amazon, Nvidia, Tesla, Hyundai, and Alphabet have spent billions developing and deploying physical AI systems.",
+     "quote": "Some of the world’s largest companies have collectively spent billions developing and deploying physical AI systems, including Amazon with its massive robotic workforce, AI chipmaker Nvidia, Tesla with its development of the Optimus humanoid robot, Hyundai with robotics subsidiary Boston Dynamics, a"
+    },
+    {
+     "claim": "Physical AI systems are still limited in the complexity they can manage without human supervision.",
+     "quote": "However, physical AI systems are still limited in the complexity they can manage on their own without human supervision, especially when adapting to the uncertainty or chaos of the real world."
+    },
+    {
+     "claim": "Operations are constrained by scarce training data, limited onboard computing power, battery life, deployment costs, safety concerns, and regulations.",
+     "quote": "Physical AI operations can be further constrained by scarce training data, limited onboard computing power when cloud services are unavailable, battery life, and the costs of training and deploying such systems. Safety concerns and regulations are also a significant factor for any system that may in"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing"
+    }
+   ]
+  },
+  {
+   "id": "73b8ea1c2b6f",
+   "headline": "US school group that educates children using AI prepares to open London branch",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Alpha School is planning to open a London branch in 2027. The school charges its US students up to £55,000 annually. Alpha currently operates nearly 50 schools in Texas, California, and Florida. Inspired Edge Academy also plans to open in London in September with a charge of £44,000 a year.",
+   "why": "The expansion of AI-driven schools like Alpha into London marks a growing international shift towards screen-based, automated learning models.",
+   "unknown": "The exact location of the London Alpha School branch has not yet been secured, and the company did not respond to requests for comment regarding its plans, use of unqualified staff, or academic claims.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 3,
+   "quotes": [
+    {
+     "claim": "Alpha School is preparing to open a London branch in 2027.",
+     "quote": "A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using AI-powered apps is preparing to open a London branch in 2027."
+    },
+    {
+     "claim": "Alpha charges US students up to £55,000 a year.",
+     "quote": "Alpha School, which relies on screen-based learning while charging US students up to £55,000 a year, has been wining and dining groups of prospective parents at upmarket London restaurants, while embarking on a hiring spree to staff its operation."
+    },
+    {
+     "claim": "Alpha operates nearly 50 schools concentrated in Texas, California and Florida.",
+     "quote": "Alpha operates nearly 50 schools concentrated in Texas, California and Florida."
+    },
+    {
+     "claim": "Inspired Edge Academy is planning to open in London in September while charging £44,000 a year, including VAT.",
+     "quote": "Inspired Edge Academy – also planning to open in London in September while charging £44,000 a year, including VAT – offers “progress up to 3x faster” for primary-aged pupils compared with traditional lessons."
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london"
+    }
+   ]
+  }
+ ],
+ "also": [],
+ "problems": 1
+}

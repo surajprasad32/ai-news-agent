@@ -1,6 +1,15 @@
 {
  "reports": [
   {
+   "id": "2027-01-01_evening",
+   "date": "2027-01-01",
+   "slot": "evening",
+   "generated_at": "2027-01-01T19:22+05:30",
+   "file": "2027-01-01_evening.json",
+   "stories": 3,
+   "top": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026"
+  },
+  {
    "id": "2027-01-01_afternoon",
    "date": "2027-01-01",
    "slot": "afternoon",
