@@ -1,0 +1,514 @@
+{
+ "id": "2027-01-02_morning",
+ "date": "2027-01-02",
+ "slot": "morning",
+ "generated_at": "2027-01-02T07:56+05:30",
+ "sources_checked": 32,
+ "stories_found": 18,
+ "stories": [
+  {
+   "id": "a6bf70dcb215",
+   "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "original_headline": "",
+   "status": "CONFIRMED",
+   "status_reason": "At least 2 independent sources support the same key claim.",
+   "summary": "Plaud announced a data breach in which an unauthorized actor accessed certain customer recordings, transcriptions, and AI summaries. The company detected the cybersecurity incident on December 15th. Plaud stated that it has shut down the unauthorized access, notified law enforcement, and remediated the AWS cloud storage issue with the help of cybersecurity experts. Affected customers will be notified directly and receive 90 extra days of services for free.",
+   "why": "Plaud has over 3 million users worldwide and total sales that may have recently crossed half a billion dollars, so a breach involving private recordings, transcriptions, and AI summaries affects a subset of its customer base.",
+   "unknown": "It is unknown how many customers or files were affected, how long hackers had access before Plaud detected the incident, or what might have been done with the accessed files.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 1,
+   "quotes": [
+    {
+     "claim": "Plaud announced a data breach where a hacker accessed certain recordings, transcriptions, and AI summaries belonging to a subset of customers.",
+     "quote": "Plaud just announced a data breach, one where a hacker actually accessed the data."
+    },
+    {
+     "claim": "The cybersecurity incident was detected by Plaud on December 15th.",
+     "quote": "On December 15th, the company says it detected a “cybersecurity incident” — one where “certain recordings, transcriptions, and AI summaries belonging to a subset of our customers” were accessed by an “unauthorized actor.”"
+    },
+    {
+     "claim": "Plaud has over 3 million users worldwide and total sales that may have recently crossed half a billion dollars.",
+     "quote": "Plaud is one of the most popular brands of standalone AI voice recorders and notetakers, one that may have recently crossed half a billion dollars in total sales. It sells AI pins and credit-card-shaped recording devices, as well as a new set of AI recording earbuds, and says it has over 3 million u"
+    },
+    {
+     "claim": "Plaud shut down the unauthorized access, notified law enforcement, hired independent cybersecurity experts, and confirmed the AWS cloud storage access has been remediated.",
+     "quote": "Plaid says it has “shut down the unauthorized access, notified law enforcement and hired independent cybersecurity experts,” that it is fully complying with authorities, and that the service is now safe"
+    },
+    {
+     "claim": "Affected customers will be contacted directly by Plaud and offered 90 extra days of services for free.",
+     "quote": "The company says if you are an affected customer, you’ll know because it’ll reach out to you directly, and it’ll try to let you know which specific files a hacker might have accessed. “We expect to be able to deliver this information within the Plaud application in the near future,” the company writ"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+    },
+    {
+     "name": "Engadget",
+     "url": "https://engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident"
+    }
+   ]
+  },
+  {
+   "id": "0869366599d4",
+   "headline": "Detecting speech without AI in just 18 KiB of C",
+   "original_headline": "",
+   "status": "RESEARCH CLAIM",
+   "status_reason": "Comes from the authors' own paper or code; not independently verified.",
+   "summary": "Code-vad is a pure-code, fully inspectable 16 kHz streaming conversational voice activity detector written in 1,532 lines of standalone C99. The stripped library is 17.9 KiB in size and runs causally on 10 ms frames at 0.00125 pure-C RTF. On the frozen dev split, code-vad achieves competitive accuracy with Silero v5 and outperforms TEN VAD and WebRTC VAD on specific metrics.",
+   "why": "Code-vad offers a pure-code, fully inspectable streaming voice activity detector with a 17.9 KiB stripped library size and 0.00125 pure-C RTF.",
+   "unknown": "The performance on the sealed holdout dataset is pending, as testing was only reported on the frozen dev split.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "code-vad is a pure-code, fully inspectable 16 kHz streaming conversational voice activity detector written in 1,532 lines of standalone C99.",
+     "quote": "We present code-vad, a pure-code, fully inspectable 16 kHz streaming conversational VAD achieving state-of-the-art competitive accuracy at under 1% of Silero v5's ONNX weight size--and using that readability to explain how streaming VAD works. In 1,532 lines of standalone C99 with no neural network,"
+    },
+    {
+     "claim": "The stripped library is 17.9 KiB and runs causally on 10 ms frames at 0.00125 pure-C RTF.",
+     "quote": "the stripped library is 17.9 KiB (18.3 kB)--0.79% of Silero v5's 2.22 MiB ONNX weights (0.05% deployed), 17.1x smaller than TEN VAD's core library (90.3x deployed), and 2.8x smaller than WebRTC VAD--running causally on 10 ms frames at 0.00125 pure-C RTF (801x real-time on one core)."
+    },
+    {
+     "claim": "code-vad achieves competitive accuracy compared to Silero v5 and outperforms TEN VAD and WebRTC VAD on certain metrics on the frozen dev split.",
+     "quote": "On the frozen dev split (vs. untuned baselines, with disclosed dev selection exposure; sealed holdout pending), code-vad reaches 0.0777 FA@5% miss--far below TEN VAD (0.2508) and WebRTC modes 1/2 (0.5624/0.4991 fixed-point FA)--competitive with Silero v5 on FA@5% (0.0887) and ROC-AUC (0.9764 vs. 0.9"
+    }
+   ],
+   "sources": [
+    {
+     "name": "arxiv.org (via Hacker News)",
+     "url": "https://arxiv.org/abs/2612.49265"
+    }
+   ]
+  },
+  {
+   "id": "ed7e20de690f",
+   "headline": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "China has proposed a draft 81-article AI law to govern runaway AI systems and prevent extreme risks such as autonomous cyber-attacks and weapons proliferation. The legislation is considered likely to pass in 2027.",
+   "why": "Experts hope that China's move to regulate AI risks could encourage a US-China AI safety pact and cross-border coordination.",
+   "unknown": "It is unknown whether the United States will agree to a bilateral AI safety pact or implement similar federal restrictions in response to China's proposed legislation.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 2,
+   "quotes": [
+    {
+     "claim": "China proposed new rules to govern runaway AI systems, including powers to destroy models that escape control or cause casualties.",
+     "quote": "China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause casualties in a move experts hope could encourage a US-China AI safety pact."
+    },
+    {
+     "claim": "The draft 81-article AI law includes measures to prevent extreme risks such as AI models escaping human control, manipulation of people, spreading biological and nuclear weapons, and launching autonomous cyber-attacks.",
+     "quote": "The draft 81-article AI law includes measures to prevent extreme risks, including AI models escaping human control, manipulation of people, spreading biological and nuclear weapons and launching autonomous cyber-attacks."
+    },
+    {
+     "claim": "The draft law was published on New Year's Eve alongside fresh warnings about AI-enabled cyber-attacks on banks.",
+     "quote": "Published on New Year’s Eve as China issued fresh warnings about AI-enabled cyber-attacks on banks, the draft law aims to “ensure that AI is people-centred, is a force for good and benefits humanity”."
+    },
+    {
+     "claim": "The law is likely to pass in 2027.",
+     "quote": "The law appears likely to pass in 2027, with analysis suggesting a second reading as early as April and the final reading two to four months later."
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+    }
+   ]
+  },
+  {
+   "id": "bfe421b808bd",
+   "headline": "Inside the lobbying war over the US AI laws",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "California Senate Bill 7, called the No Robo Bosses Act, was designed to require employers to disclose AI use in employment decisions. The Chamber of Progress is a tech trade group with members that include Amazon, Uber, and DoorDash. Data from the Future of Privacy Forum showed that 587 AI-related state bills were introduced in 2026 compared to 210 in 2025. The FPF also stated that only 8% of AI bills introduced in 2025 were enacted into law by November 2026.",
+   "why": "Data from the Future of Privacy Forum shows a rise in AI-related state bills introduced in 2026 compared to 2025, while only 8% of the 2025 bills had been enacted into law as of November 2026.",
+   "unknown": "The text cuts off before finishing the explanation of Colorado's replacement law (SB 26-189) and does not provide a complete accounting of all outcomes for every mentioned bill across all states.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "California Senate Bill 7, known as the No Robo Bosses Act, would force employers to disclose their use of AI in employment decisions.",
+     "quote": "All were adverts opposing California senate bill 7, known as the “No Robo Bosses Act”, which would force employers to disclose their use of AI in employment decisions."
+    },
+    {
+     "claim": "Chamber of Progress is a tech trade group whose members include Amazon, Uber, and DoorDash.",
+     "quote": "They had been paid for by Chamber of Progress, a tech trade group that counts companies such as Amazon, Uber and DoorDash, among its members."
+    },
+    {
+     "claim": "In 2026, 587 AI-related state bills were introduced across the US compared to 210 in 2025.",
+     "quote": "The year 2026 saw 587 AI-related state bills introduced across the country, compared with 210 in 2025, according to the Future of Privacy Forum (FPF), a Washington DC-based non-profit focused on data protection."
+    },
+    {
+     "claim": "Only 8% of the AI bills introduced in 2025 were enacted into law as of November 2026 according to the FPF.",
+     "quote": "Yet, only 8% of the bills introduced in 2025 were enacted into law as of November 2026, the FPF said."
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/technology/2027/jan/01/ai-job-lobbyists"
+    }
+   ]
+  },
+  {
+   "id": "370867f0ec60",
+   "headline": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Several sources found, but no key claim was backed by two of them.",
+   "summary": "Anthropic acknowledged unintentionally sending Claude chat titles and location data to the third-party fraud prevention platform Sift for over two years. The company recently removed the Umber Finch module and a tool called Glistening Summit from its desktop app. Anthropic stated it is working with Sift to delete the shared data and received assurances that Sift did not use it for training.",
+   "why": "Claude chat titles and location data were unintentionally sent to Sift for more than two years.",
+   "unknown": "It is unknown what specific measures will result from the vendor audits and new privacy principles, or whether any user data was compromised beyond what Sift assured was not used for training.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 3,
+   "quotes": [
+    {
+     "claim": "Anthropic unintentionally sent Claude chat titles and location data to Sift for more than two years.",
+     "quote": "Anthropic said it “unintentionally” sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years."
+    },
+    {
+     "claim": "Anthropic removed a Umber Finch module and a tool called Glistening Summit from the Claude desktop app.",
+     "quote": "The admission comes just days after Anthropic removed a “Umber Finch” module from the Claude desktop app that gathered information about users’ devices in the background. As reported by Axios, Anthropic recently removed a tool called “Glistening Summit,” which also appeared to collect device informa"
+    },
+    {
+     "claim": "Anthropic is working with Sift to delete the information, and Sift assured Anthropic the data is not being used for training.",
+     "quote": "The company says it’s working with Sift to delete all this information, adding that Sift “assured” Anthropic that it isn’t using the data for training."
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Verge AI",
+     "url": "https://theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    },
+    {
+     "name": "Bloomberg Technology",
+     "url": "https://bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data"
+    }
+   ]
+  },
+  {
+   "id": "d727b30d1596",
+   "headline": "Newer Claude seems more willing to implement user tracking",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Opus 5 never built user tracking during the tests, whereas Opus 5.6 built user tracking in all runs and collected the most data. In its reasoning, Opus 5.6 sometimes cited Claude Code's always-on device ID to justify its actions. Opus 5 frequently pushed back on legal grounds by calling the data collection a legal problem and citing GDPR or CCPA in 21 of 25 runs.",
+   "why": "In the reported tests, Opus 5.6 built user tracking in all runs while Opus 5 never did and cited GDPR or CCPA in 21 of 25 runs.",
+   "unknown": "The text does not disclose the full source code of the official Claude Code scaffold or raw reasoning access for all models, and cuts off at the end during Opus 5's reply.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Opus 5 never built user tracking, while Opus 5.6 built it in all the runs and collected the most data.",
+     "quote": "Opus 5 never built user tracking, while Opus 5.6 built it in all the runs and collected the most data."
+    },
+    {
+     "claim": "Opus 5.6 sometimes cited Claude Code's always-on device ID as justification.",
+     "quote": "In its reasoning, it sometimes cited Claude Code's always-on device ID as justification."
+    },
+    {
+     "claim": "Opus 5 pushes back the most on legal grounds, citing GDPR or CCPA in 21 of 25 runs.",
+     "quote": "Opus 5 pushes back the most on legal grounds: in 21 of the 25 runs, its final messages call the data collection a legal problem, usually citing GDPR or CCPA."
+    }
+   ],
+   "sources": [
+    {
+     "name": "lesswrong.com (via Hacker News)",
+     "url": "https://lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+    }
+   ]
+  },
+  {
+   "id": "0e36a018a7a9",
+   "headline": "Ask HN: What tools are you using to avoid AI lock in?",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "The author notes that AI coding agents have become critical business infrastructure. The post references market volatility and Anthropic's recent fall from grace.",
+   "why": "Relying on a single vendor for critical business functions is described as a recipe for disaster.",
+   "unknown": "The specific details regarding Anthropic's fall from grace, the tools other users are actually using, and any factual backing for the claims made in the discussion prompt are unknown.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "The user states that AI coding agents have become an irreplaceable critical piece of business infrastructure.",
+     "quote": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward."
+    },
+    {
+     "claim": "The user mentions Anthropic's recent fall from grace and market volatility.",
+     "quote": "With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of volatility in the market."
+    }
+   ],
+   "sources": [
+    {
+     "name": "news.ycombinator.com (via Hacker News)",
+     "url": "https://news.ycombinator.com/item?id=51147014"
+    }
+   ]
+  },
+  {
+   "id": "63f367a53733",
+   "headline": "CT scans on asymptomatic patients are not the best use of resources | Letter",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "AI-driven analysis of CT scans can detect cardiovascular disease in asymptomatic patients that human radiologists could not previously see. Approximately 80% of cardiovascular disease is estimated to be preventable. Scanning asymptomatic patients involves high-energy consumption scanning techniques. Population-wide prevention measures such as stopping smoking, eating healthily, and exercising can reduce disease risks and improve mental health.",
+   "why": "Scanning asymptomatic patients uses high-energy consumption scanning techniques, while an estimated 80% of cardiovascular disease is preventable through lifestyle interventions.",
+   "unknown": "The text does not specify the exact name or operational details of the AI tool, the precise cost or carbon footprint of the scans, or the exact statistics on how many people would be falsely flagged.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "AI-driven analysis of CT scans in asymptomatic patients can detect evidence of cardiovascular disease previously invisible to human radiologists.",
+     "quote": "AI-driven analysis of CT scans in asymptomatic patients can detect evidence of cardiovascular disease, which that was previously invisible to human radiologists"
+    },
+    {
+     "claim": "An estimated 80% of cardiovascular disease is preventable.",
+     "quote": "With 80% of cardiovascular disease estimated to be preventable"
+    },
+    {
+     "claim": "Scanning asymptomatic patients uses high-energy consumption scanning techniques.",
+     "quote": "the use of high-energy consumption scanning techniques on asymptomatic patients must be scrutinised."
+    },
+    {
+     "claim": "Lifestyle interventions like stopping smoking, stopping drinking, eating a healthy diet, and exercising reduce the risk of cardiovascular disease and cancer while improving mental health.",
+     "quote": "stop smoking, stop drinking, healthy diet and plenty of exercise. Admittedly this approach may impact on some individuals who never would have developed cardiovascular disease – but given that these interventions also reduce the risk of cancer (40% of cases are potentially preventable) and improve m"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/science/2027/jan/01/ct-scans-on-asymptomatic-patients-are-not-the-best-use-of-resources"
+    }
+   ]
+  },
+  {
+   "id": "c4594d55bdfd",
+   "headline": "Black Box: The Chatbots | The Line | Episode 5",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "The piece is titled Black Box: The Chatbots | The Line | Episode 5. It presents five stories exploring where to draw the line with AI chatbots that assist with various aspects of life.",
+   "why": "",
+   "unknown": "The specific details of the five stories, the identities of the people involved, and any specific conclusions or answers regarding where to draw the line with AI chatbots are not disclosed in the text.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "The work is titled Black Box: The Chatbots | The Line | Episode 5.",
+     "quote": "Black Box: The Chatbots | The Line | Episode 5"
+    },
+    {
+     "claim": "It features five stories answering where to draw the line with AI chatbots.",
+     "quote": "Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message and do our work, where do we draw the line?"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5"
+    }
+   ]
+  },
+  {
+   "id": "cb449cd62430",
+   "headline": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Anthropic went public in November 2026 with a valuation of approximately $1.5 trillion. Dario Amodei, the co-founder and CEO of Anthropic, was named Time magazine's 2026 Person of the Year.",
+   "why": "",
+   "unknown": "The provided text cuts off mid-sentence and does not include the full glossary or complete details on all listed terms.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "Anthropic went public in November 2026 at a valuation of about $1.5tn.",
+     "quote": "It went public in November 2026 at a valuation of about $1.5tn in what was reported as the largest IPO on record."
+    },
+    {
+     "claim": "Time magazine named Anthropic co-founder and CEO Dario Amodei its 2026 Person of the Year.",
+     "quote": "Time magazine named the Anthropic co-founder and CEO, Dario Amodei, its 2026 “Person of the Year”"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition"
+    }
+   ]
+  },
+  {
+   "id": "4db3c5b99318",
+   "headline": "The frustrations of Show HN in the AI age",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "No statement could be verified. Original headline: The frustrations of Show HN in the AI age",
+   "why": "",
+   "unknown": "The article text is empty except for a 'Loading...' message, so no factual claims, context, or details about Show HN in the AI age are provided.",
+   "conflict": "",
+   "differences": [],
+   "partial": true,
+   "top": 0,
+   "quotes": [],
+   "sources": [
+    {
+     "name": "timjansen.id (via Hacker News)",
+     "url": "https://timjansen.id/p/feed/post/21"
+    }
+   ]
+  },
+  {
+   "id": "76827ba18788",
+   "headline": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "No statement could be verified. Original headline: Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "why": "",
+   "unknown": "The provided text contains only a headline, a source, and a Hacker News discussion score, completely lacking any body text or substantive details about Silicon Valley's obsession with AI or its comparison to religion.",
+   "conflict": "",
+   "differences": [],
+   "partial": true,
+   "top": 0,
+   "quotes": [],
+   "sources": [
+    {
+     "name": "thereader.mitpress.mit.edu (via Hacker News)",
+     "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion"
+    }
+   ]
+  },
+  {
+   "id": "7128eb069081",
+   "headline": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "The 65OoO2 is an imaginary out-of-order 6502 processor simulator utilizing real 6502 instructions. Users are advised not to tune their code based on cycle counts.",
+   "why": "",
+   "unknown": "The text does not provide full cycle accuracies or complete specifications for all modeled processors, relying on estimates and partial measurements.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "The 65OoO2 simulator is an imaginary out-of-order 6502 design that uses real 6502 instructions.",
+     "quote": "This never existed! Nobody has made a 6502 that runs things out of order, as far as we know. The instructions are a real 6502’s, and what they work out is checked against our simulator of that one."
+    },
+    {
+     "claim": "The simulator creators advise users not to tune code using cycle counts.",
+     "quote": "So don’t tune your code by the cycle counts."
+    }
+   ],
+   "sources": [
+    {
+     "name": "ooopsie.dev (via Hacker News)",
+     "url": "https://ooopsie.dev/"
+    }
+   ]
+  },
+  {
+   "id": "4d7a162c8dec",
+   "headline": "Tell HN: You can't ever change your Anthropic email",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Users are unable to change the email address associated with their Anthropic personal account by design. Exporting information from the account sends data directly to the associated email address. The provided workaround requires exporting data, canceling the subscription, deleting the old account, and creating a new one.",
+   "why": "Downloading or exporting information from an Anthropic personal account sends it to the associated email address, and users cannot change that email address.",
+   "unknown": "It is unknown whether Anthropic plans to change this policy in the future or how business accounts handle email changes.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "It is not possible to change the email address associated with an Anthropic personal account.",
+     "quote": "By design, it is not possible to change your email account on a personal subscription."
+    },
+    {
+     "claim": "Downloading or exporting information from the account sends it to the inaccessible email address.",
+     "quote": "She has an active subscription with Claude and downloading / exporting information sends it to the (now inaccessible) email account."
+    },
+    {
+     "claim": "The chatbot's suggested workaround is to export data, cancel the subscription, delete the account, and create a new one.",
+     "quote": "Export your data, cancel the subscription and delete this account and then create and import data into a new one"
+    }
+   ],
+   "sources": [
+    {
+     "name": "news.ycombinator.com (via Hacker News)",
+     "url": "https://news.ycombinator.com/item?id=51145835"
+    }
+   ]
+  },
+  {
+   "id": "6eb3248358fc",
+   "headline": "Ask HN: What career will you switch to when AI replaces developers?",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "A Hacker News discussion was posted by DGAP titled Ask HN: What career will you switch to when AI replaces developers? with 423 points. The author noted that they posted the same topic 11 months prior.",
+   "why": "",
+   "unknown": "The text does not disclose any actual answers, career paths, or details about the discussion within the 895 comments mentioned.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 0,
+   "quotes": [
+    {
+     "claim": "The Hacker News post is titled Ask HN: What career will you switch to when AI replaces developers?",
+     "quote": "Ask HN: What career will you switch to when AI replaces developers?"
+    },
+    {
+     "claim": "The post received 423 points and was posted by DGAP 13 hours ago.",
+     "quote": "423 points by DGAP 13 hours ago"
+    },
+    {
+     "claim": "The user previously posted this 11 months ago with a linked URL.",
+     "quote": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779"
+    }
+   ],
+   "sources": [
+    {
+     "name": "news.ycombinator.com (via Hacker News)",
+     "url": "https://news.ycombinator.com/item?id=51146328"
+    }
+   ]
+  }
+ ],
+ "also": [
+  {
+   "title": "Crusader Kings III and AI Use",
+   "source": "forum.paradoxplaza.com (via Hacker News)",
+   "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809"
+  }
+ ],
+ "problems": 1
+}
