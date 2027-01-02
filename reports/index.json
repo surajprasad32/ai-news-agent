@@ -1,6 +1,15 @@
 {
  "reports": [
   {
+   "id": "2027-01-02_evening",
+   "date": "2027-01-02",
+   "slot": "evening",
+   "generated_at": "2027-01-02T19:21+05:30",
+   "file": "2027-01-02_evening.json",
+   "stories": 3,
+   "top": "Meet Nova, the AI guard dog designed to keep vulnerable people safe"
+  },
+  {
    "id": "2027-01-02_afternoon",
    "date": "2027-01-02",
    "slot": "afternoon",

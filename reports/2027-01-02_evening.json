@@ -1,0 +1,130 @@
+{
+ "id": "2027-01-02_evening",
+ "date": "2027-01-02",
+ "slot": "evening",
+ "generated_at": "2027-01-02T19:21+05:30",
+ "sources_checked": 32,
+ "stories_found": 3,
+ "stories": [
+  {
+   "id": "dca1e917d620",
+   "headline": "Meet Nova, the AI guard dog designed to keep vulnerable people safe",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Nova is an AI-powered robot developed by Swift Robotics and the Open University to monitor individuals in care homes and homes. The robot can detect unusual behavior, trip hazards, and open flames, providing warnings and notifying staff. Developers are collaborating with universities to potentially expand Nova's capabilities to detect sepsis, delirium, and cognitive decline. While local authorities like Milton Keynes explore using these robots, researchers warn about potential impacts on human care relationships and increased workloads.",
+   "why": "Nova aims to warn owners of dangerous behavior, potential falls, open flames, and trip hazards while notifying staff, though experts express concerns that carebots could replace human care relationships and add workloads or new tasks for caregivers.",
+   "unknown": "The exact timeline for when Nova will be commercially available for individual purchase, the specific subscription cost, and the final outcomes of the university funding proposals and council commissioning discussions are not disclosed in the text.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 1,
+   "quotes": [
+    {
+     "claim": "Nova is an AI-powered robot developed by Swift Robotics in collaboration with the Open University to keep watch over people in care homes and private houses.",
+     "quote": "Although she looks like a cartoon dog, Nova is a robot keeping watch over people in care homes – and eventually, their own houses."
+    },
+    {
+     "claim": "Nova can warn owners of dangerous behavior, potential falls, open flames, and trip hazards, while also notifying staff.",
+     "quote": "Nova can see whether someone is behaving in an unusual way, for example, standing on their bed or bending over, or identify trip hazards and warn them, as well as notifying staff."
+    },
+    {
+     "claim": "The team is working on funding proposals with medical researchers at Oxford, Cambridge, Imperial College, and UCL to develop a model that can identify sepsis, delirium, and cognitive decline.",
+     "quote": "The team is working with medical researchers at Oxford and Cambridge universities, Imperial College and University College London on funding proposals to develop a model that could identify the signs of sepsis, delirium and cognitive decline"
+    },
+    {
+     "claim": "Experts express concerns that carebots could replace human care relationships and add workloads or new tasks for caregivers.",
+     "quote": "There are concerns, however, that “carebots” could replace people and have an impact on human care relationships."
+    },
+    {
+     "claim": "Milton Keynes city council is in discussions with Swift Robotics to commission them for local authority-run social care.",
+     "quote": "Swift Robotics was in discussions with Milton Keynes city council’s robotics and social care team about commissioning them for local authority-run social care."
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/technology/2027/jan/02/ai-guard-dog-keep-people-safe-care-homes-watch-danger"
+    }
+   ]
+  },
+  {
+   "id": "a090181cdb85",
+   "headline": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "Ajax is a fine-tuned Qwen 3.5 9B model created by pewdiepie. The model has 9B parameters, allowing it to run entirely on a single GPU. Its GAIA score improved from 26.2% to 54.7% through the use of the Odysseus harness and training. A 4-bit smaller version achieves a 52.2% GAIA score, 35.3% on BrowseComp, and 49.3 on WideSearch.",
+   "why": "",
+   "unknown": "The text does not disclose release dates, licensing terms, exact hardware requirements beyond a single GPU, or details regarding the training data used.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 2,
+   "quotes": [
+    {
+     "claim": "Ajax is a fine-tuned Qwen 3.5 9B model from pewdiepie.",
+     "quote": "Ajax is a fine-tuned Qwen 3.5 9B."
+    },
+    {
+     "claim": "Ajax has 9B parameters and can run on a single GPU.",
+     "quote": "9B parameters, small enough to serve from a single GPU"
+    },
+    {
+     "claim": "The GAIA score increased from 26.2 to 54.7% with the Odysseus harness and training.",
+     "quote": "26.2 → 54.7% GAIA score, from the untuned base in the stock OpenClaw harness to Ajax: +13.5 points from the Odysseus harness (26.2 → 39.7%), then +15.0 from training (39.7 → 54.7%)"
+    },
+    {
+     "claim": "A 4-bit smaller version scores 52.2% on GAIA, 35.3% on BrowseComp, and 49.3 on WideSearch.",
+     "quote": "A smaller version with little loss: 52.2% on GAIA, against 54.7% at full size (−2.5 ±4.3, within the margin of error). BrowseComp 35.3%, WideSearch 49.3"
+    }
+   ],
+   "sources": [
+    {
+     "name": "data.pewdiepie.com (via Hacker News)",
+     "url": "https://data.pewdiepie.com/"
+    }
+   ]
+  },
+  {
+   "id": "badf1f26c78a",
+   "headline": "The human touch: AI backlash fuels trend for hand-crafted ‘love-worn’ look",
+   "original_headline": "",
+   "status": "NOT CONFIRMED YET",
+   "status_reason": "Only one source available; not independently corroborated yet.",
+   "summary": "For 2027, clothing that appears lived-in and features an unvarnished realness is anticipated to be a major fashion trend. This fashion trend is being fueled by a broader backlash against AI. The human touch was named as one of the key industry themes for 2027 in the annual State of Fashion report by McKinsey & Company and Business of Fashion Insights. Craftsmanship is considered one of the three deciding factors when shopping from a brand by nearly a third of shoppers in the US, UK, and China.",
+   "why": "Nearly a third of shoppers in the US, UK, and China rank craftsmanship as one of their three deciding factors when shopping from a brand, and industry reports have named the human touch a key theme for 2027.",
+   "unknown": "The text does not disclose the exact survey methodology used to determine that nearly a third of shoppers in the US, UK, and China rank craftsmanship as a deciding factor, nor does it provide quantitative sales data proving the commercial success of the 2027 trends described.",
+   "conflict": "",
+   "differences": [],
+   "partial": false,
+   "top": 3,
+   "quotes": [
+    {
+     "claim": "For 2027, clothes that look lived in rather than pristine are expected to be a major fashion trend.",
+     "quote": "For 2027, clothes that look lived in rather than pristine are gearing up to be one of fashion’s biggest trends."
+    },
+    {
+     "claim": "The trend of clothing with a sense of unvarnished realness is being fueled by a wider backlash to AI.",
+     "quote": "The trend is being fuelled by a wider backlash to AI."
+    },
+    {
+     "claim": "McKinsey & Company and Business of Fashion Insights named the human touch as one of 2027's key industry themes in their State of Fashion report.",
+     "quote": "In its annual State of Fashion report, McKinsey & Company and Business of Fashion Insights named the “human touch” as one of 2027’s key industry themes."
+    },
+    {
+     "claim": "Nearly a third of shoppers in the US, UK and China rank craftsmanship as one of their three deciding factors when shopping from a brand.",
+     "quote": "Nearly a third of shoppers in the US, UK and China now rank craftsmanship as one of their three deciding factors when shopping from a brand."
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian AI",
+     "url": "https://theguardian.com/fashion/2027/jan/03/ai-backlash-fashion-trend-human"
+    }
+   ]
+  }
+ ],
+ "also": [],
+ "problems": 1
+}
